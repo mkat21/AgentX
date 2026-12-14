@@ -1,0 +1,3291 @@
+{
+  "total_channels": 40,
+  "booming_channels": 10,
+  "channels": [
+    {
+      "channel_id": "@VeylornStudios",
+      "channel_name": "VeylornStudios",
+      "channel_url": "https://www.youtube.com/@VeylornStudios",
+      "subscribers": 80500,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 5,
+      "total_recent_views": 16907000,
+      "avg_views_per_video": 3381400,
+      "hits_500k_count": 3,
+      "hit_rate_500k_pct": 60.0,
+      "median_duration_minutes": 32.3,
+      "est_recent_revenue_low_usd": 43450.99,
+      "est_recent_revenue_mid_usd": 84704.07,
+      "est_recent_revenue_high_usd": 157235.1,
+      "avg_revenue_per_video_usd": 16940.81,
+      "est_monthly_revenue_usd": 33881.63,
+      "dominant_art_style": "dark-fantasy-gothic",
+      "dominant_art_style_label": "Dark Fantasy & Gothic Lore",
+      "style_consistency_pct": 100.0,
+      "content_type": "Full-Length AI Movies & Compilations (30m+)",
+      "replication_formula": "Release 15–30 min serialized chapters/parts, then stitch them into 60–100m 'FULL MOVIE' compilations to maximize mid-roll RPM and session watch time.",
+      "booming_status": "booming",
+      "booming_score": 68.8,
+      "latest_known_upload": "20261114",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-dark-fantasy-gothic/SKILL.md",
+      "prompt_skeleton": "1978 dark fantasy film still shot on 35mm Panavision, [knight/sorcerer/eldritch creature], [misty gothic cathedral or cursed forest], chiaroscuro torchlight, muted earthy palette, heavy film grain, soft vintage halation, eerie mythic atmosphere",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6 (--sref vintage fantasy stills) / Flux Dark Fantasy LoRA",
+        "Video: Kling / Runway Gen-3 / Luma with low motion-scale (0.2–0.4) to preserve painterly texture",
+        "Music: Suno / Udio ('1980s dungeon synth dark ambient tape saturation')",
+        "Post: DaVinci Resolve / Premiere with 16mm grain overlay + VHS/CRT softening"
+      ],
+      "top_videos": [
+        {
+          "video_id": "6pbhGtHRTwA",
+          "url": "https://www.youtube.com/watch?v=6pbhGtHRTwA",
+          "title": "THE LOST KIND | FULL MOVIE | 4K Epic Dark Fantasy Film (Complete Story)",
+          "views": 15000000,
+          "duration_seconds": 6483,
+          "estimated_mid_usd": 75150.0,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "S9MIrREjW2U",
+          "url": "https://www.youtube.com/watch?v=S9MIrREjW2U",
+          "title": "THE LOST KIND: SON OF MONSTERS | 4K Epic Fantasy Film | Part 1",
+          "views": 950000,
+          "duration_seconds": 1743,
+          "estimated_mid_usd": 4759.5,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "RDOXMIC_w3A",
+          "url": "https://www.youtube.com/watch?v=RDOXMIC_w3A",
+          "title": "THE LOST KIND: SINS OF MEN | 4K Original Epic Fantasy Film | Part 2",
+          "views": 538000,
+          "duration_seconds": 2058,
+          "estimated_mid_usd": 2695.38,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "JzZhz1vU_Cs",
+          "url": "https://www.youtube.com/watch?v=JzZhz1vU_Cs",
+          "title": "THE LOST KIND: HEART OF THE LOST | 4K Original Epic Fantasy Film | Part 3",
+          "views": 344000,
+          "duration_seconds": 1939,
+          "estimated_mid_usd": 1723.44,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "-sZgqxjVyR0",
+          "url": "https://www.youtube.com/watch?v=-sZgqxjVyR0",
+          "title": "Three Nights, Three Monsters, One Queen | Original Epic Fantasy AI Film (4K) Part 1",
+          "views": 75000,
+          "duration_seconds": 1160,
+          "estimated_mid_usd": 375.75,
+          "art_style": "dark-fantasy-gothic"
+        }
+      ]
+    },
+    {
+      "channel_id": "@Teermovi",
+      "channel_name": "Teer",
+      "channel_url": "https://www.youtube.com/@Teermovi",
+      "subscribers": 32400,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 11,
+      "total_recent_views": 8542000,
+      "avg_views_per_video": 776545,
+      "hits_500k_count": 5,
+      "hit_rate_500k_pct": 45.5,
+      "median_duration_minutes": 20.6,
+      "est_recent_revenue_low_usd": 24692.06,
+      "est_recent_revenue_mid_usd": 47959.98,
+      "est_recent_revenue_high_usd": 89027.52,
+      "avg_revenue_per_video_usd": 4360.0,
+      "est_monthly_revenue_usd": 11990.0,
+      "dominant_art_style": "cyberpunk-sci-fi",
+      "dominant_art_style_label": "Cyberpunk & Sci-Fi Futurism",
+      "style_consistency_pct": 90.9,
+      "content_type": "Serialized AI Narrative Episodes (8–25m)",
+      "replication_formula": "Produce cliffhanger-driven episodic stories (Part 1, 2, 3) in a consistent art style so viewers binge the entire playlist.",
+      "booming_status": "booming",
+      "booming_score": 23.1,
+      "latest_known_upload": "20261011",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-cyberpunk-sci-fi/SKILL.md",
+      "prompt_skeleton": "Cinematic cyberpunk sci-fi film still, [android/explorer in futuristic techwear], [colossal rain-soaked neon megacity or orbital station], volumetric holographic fog, cyan and amber neon reflections, anamorphic lens flare, Blade Runner 2049 cinematography",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6.1 / Flux.1 Dev+Pro (architectural & sci-fi precision)",
+        "Video: Sora / Veo / Kling / Runway Gen-3 Alpha Turbo",
+        "Audio: Suno/Udio cyberpunk score + ElevenLabs + sci-fi SFX pack",
+        "Post: DaVinci Resolve halation + optical flare + subtle glitch transitions"
+      ],
+      "top_videos": [
+        {
+          "video_id": "VBlxAP8hGZ8",
+          "url": "https://www.youtube.com/watch?v=VBlxAP8hGZ8",
+          "title": "End of Humanity | Short AI Film",
+          "views": 4500000,
+          "duration_seconds": 1081,
+          "estimated_mid_usd": 25605.0,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "dbblfeT8jxs",
+          "url": "https://www.youtube.com/watch?v=dbblfeT8jxs",
+          "title": "THE LAST FIGHT - Part 1 | Full Film | AI Cinematic Action-Thriller",
+          "views": 1400000,
+          "duration_seconds": 3767,
+          "estimated_mid_usd": 7322.0,
+          "art_style": "cinematic-photorealism"
+        },
+        {
+          "video_id": "PJZhfX5uZuY",
+          "url": "https://www.youtube.com/watch?v=PJZhfX5uZuY",
+          "title": "World War 3 | Full AI Movie",
+          "views": 836000,
+          "duration_seconds": 2071,
+          "estimated_mid_usd": 4756.84,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "hhtKuHlaxuE",
+          "url": "https://www.youtube.com/watch?v=hhtKuHlaxuE",
+          "title": "The Serpent's Final Gift | Episode 01",
+          "views": 674000,
+          "duration_seconds": 541,
+          "estimated_mid_usd": 3835.06,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "bEN8ZggUvAA",
+          "url": "https://www.youtube.com/watch?v=bEN8ZggUvAA",
+          "title": "The Serpent's Final Gift | Episode 02",
+          "views": 557000,
+          "duration_seconds": 1178,
+          "estimated_mid_usd": 3169.33,
+          "art_style": "cyberpunk-sci-fi"
+        }
+      ]
+    },
+    {
+      "channel_id": "@Vincent_Perez_Films",
+      "channel_name": "Vincent Perez  Films",
+      "channel_url": "https://www.youtube.com/@Vincent_Perez_Films",
+      "subscribers": 39900,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 6738800,
+      "avg_views_per_video": 449253,
+      "hits_500k_count": 4,
+      "hit_rate_500k_pct": 26.7,
+      "median_duration_minutes": 9.5,
+      "est_recent_revenue_low_usd": 16629.87,
+      "est_recent_revenue_mid_usd": 32398.55,
+      "est_recent_revenue_high_usd": 60144.67,
+      "avg_revenue_per_video_usd": 2159.9,
+      "est_monthly_revenue_usd": 8099.64,
+      "dominant_art_style": "dark-fantasy-gothic",
+      "dominant_art_style_label": "Dark Fantasy & Gothic Lore",
+      "style_consistency_pct": 73.3,
+      "content_type": "Full-Length AI Movies & Compilations (30m+)",
+      "replication_formula": "Release 15–30 min serialized chapters/parts, then stitch them into 60–100m 'FULL MOVIE' compilations to maximize mid-roll RPM and session watch time.",
+      "booming_status": "booming",
+      "booming_score": 14.3,
+      "latest_known_upload": "20260923",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-dark-fantasy-gothic/SKILL.md",
+      "prompt_skeleton": "1978 dark fantasy film still shot on 35mm Panavision, [knight/sorcerer/eldritch creature], [misty gothic cathedral or cursed forest], chiaroscuro torchlight, muted earthy palette, heavy film grain, soft vintage halation, eerie mythic atmosphere",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6 (--sref vintage fantasy stills) / Flux Dark Fantasy LoRA",
+        "Video: Kling / Runway Gen-3 / Luma with low motion-scale (0.2–0.4) to preserve painterly texture",
+        "Music: Suno / Udio ('1980s dungeon synth dark ambient tape saturation')",
+        "Post: DaVinci Resolve / Premiere with 16mm grain overlay + VHS/CRT softening"
+      ],
+      "top_videos": [
+        {
+          "video_id": "elxkk5_8nbI",
+          "url": "https://www.youtube.com/watch?v=elxkk5_8nbI",
+          "title": "The Hunt - Full Movie | The Hunter Becomes the Hunted | Dark Fantasy AI Film",
+          "views": 2500000,
+          "duration_seconds": 2440,
+          "estimated_mid_usd": 12525.0,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "xc6DLSnNIbA",
+          "url": "https://www.youtube.com/watch?v=xc6DLSnNIbA",
+          "title": "The Hunt - Origin: The Champion of Khar'mud | Prequel to The Games | Epic AI Fantasy Film",
+          "views": 1200000,
+          "duration_seconds": 1354,
+          "estimated_mid_usd": 6012.0,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "QyzL5kzw6ng",
+          "url": "https://www.youtube.com/watch?v=QyzL5kzw6ng",
+          "title": "The Hunt - Prologue 3 - The Games of Khar'mud | Epic Dark Fantasy AI Film",
+          "views": 1100000,
+          "duration_seconds": 438,
+          "estimated_mid_usd": 4235.0,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "fAB6GdzV7WI",
+          "url": "https://www.youtube.com/watch?v=fAB6GdzV7WI",
+          "title": "The Hunt - Prologue 2 - The last Queen - A Fight for Survival Against the Impossible",
+          "views": 536000,
+          "duration_seconds": 570,
+          "estimated_mid_usd": 2685.36,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "QAlTtzoTPoM",
+          "url": "https://www.youtube.com/watch?v=QAlTtzoTPoM",
+          "title": "The Hunt - Full Movie 4K | 1M Warriors Sent to Hunt One Girl | Dark Fantasy 2026",
+          "views": 438000,
+          "duration_seconds": 2486,
+          "estimated_mid_usd": 2194.38,
+          "art_style": "dark-fantasy-gothic"
+        }
+      ]
+    },
+    {
+      "channel_id": "@aelyonstudio",
+      "channel_name": "Aelyon",
+      "channel_url": "https://www.youtube.com/@aelyonstudio",
+      "subscribers": 33500,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 4798000,
+      "avg_views_per_video": 319866,
+      "hits_500k_count": 4,
+      "hit_rate_500k_pct": 26.7,
+      "median_duration_minutes": 8.9,
+      "est_recent_revenue_low_usd": 12204.95,
+      "est_recent_revenue_mid_usd": 23779.64,
+      "est_recent_revenue_high_usd": 44135.13,
+      "avg_revenue_per_video_usd": 1585.31,
+      "est_monthly_revenue_usd": 5944.91,
+      "dominant_art_style": "dark-fantasy-gothic",
+      "dominant_art_style_label": "Dark Fantasy & Gothic Lore",
+      "style_consistency_pct": 53.3,
+      "content_type": "Serialized AI Narrative Episodes (8–25m)",
+      "replication_formula": "Produce cliffhanger-driven episodic stories (Part 1, 2, 3) in a consistent art style so viewers binge the entire playlist.",
+      "booming_status": "booming",
+      "booming_score": 10.5,
+      "latest_known_upload": "20261014",
+      "detected_tools": [
+        "Seedance"
+      ],
+      "re_skill_path": ".agents/skills/re-style-dark-fantasy-gothic/SKILL.md",
+      "prompt_skeleton": "1978 dark fantasy film still shot on 35mm Panavision, [knight/sorcerer/eldritch creature], [misty gothic cathedral or cursed forest], chiaroscuro torchlight, muted earthy palette, heavy film grain, soft vintage halation, eerie mythic atmosphere",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6 (--sref vintage fantasy stills) / Flux Dark Fantasy LoRA",
+        "Video: Kling / Runway Gen-3 / Luma with low motion-scale (0.2–0.4) to preserve painterly texture",
+        "Music: Suno / Udio ('1980s dungeon synth dark ambient tape saturation')",
+        "Post: DaVinci Resolve / Premiere with 16mm grain overlay + VHS/CRT softening"
+      ],
+      "top_videos": [
+        {
+          "video_id": "ttYXFA2IsQY",
+          "url": "https://www.youtube.com/watch?v=ttYXFA2IsQY",
+          "title": "SHADOWBORNE - The Werewolf | Chapter Two | Epic Dark Fantasy Short Film 4K 2026",
+          "views": 1000000,
+          "duration_seconds": 1059,
+          "estimated_mid_usd": 5010.0,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "84eRcBewD54",
+          "url": "https://www.youtube.com/watch?v=84eRcBewD54",
+          "title": "SHADOWBORNE - Where the Hunt Begins | Chapter One | Epic Dark Fantasy Short Film 4k",
+          "views": 818000,
+          "duration_seconds": 490,
+          "estimated_mid_usd": 4098.18,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "UZPAOD6VMx8",
+          "url": "https://www.youtube.com/watch?v=UZPAOD6VMx8",
+          "title": "SHADOWBORNE - The Vampire Lord Awakens | Chapter Four | Epic Dark Fantasy Short Film 4K",
+          "views": 612000,
+          "duration_seconds": 1036,
+          "estimated_mid_usd": 3066.12,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "MFBdD2JkyDk",
+          "url": "https://www.youtube.com/watch?v=MFBdD2JkyDk",
+          "title": "SHADOWBORNE - Welcome to the Nightmare | Chapter Three | Epic Dark Fantasy Short Film 2026",
+          "views": 561000,
+          "duration_seconds": 980,
+          "estimated_mid_usd": 2810.61,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "d4dwLU1dlpI",
+          "url": "https://www.youtube.com/watch?v=d4dwLU1dlpI",
+          "title": "TITAN PROTOCOL - Giant Robot vs Kaiju | Episode One | Epic Action Sci-Fi Short Film",
+          "views": 459000,
+          "duration_seconds": 372,
+          "estimated_mid_usd": 2010.42,
+          "art_style": "cyberpunk-sci-fi"
+        }
+      ]
+    },
+    {
+      "channel_id": "@mostafamost-w4d",
+      "channel_name": "mostafa most",
+      "channel_url": "https://www.youtube.com/@mostafamost-w4d",
+      "subscribers": 3660,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 2,
+      "total_recent_views": 4004800,
+      "avg_views_per_video": 2002400,
+      "hits_500k_count": 1,
+      "hit_rate_500k_pct": 50.0,
+      "median_duration_minutes": 7.2,
+      "est_recent_revenue_low_usd": 8289.94,
+      "est_recent_revenue_mid_usd": 16099.3,
+      "est_recent_revenue_high_usd": 29915.86,
+      "avg_revenue_per_video_usd": 8049.65,
+      "est_monthly_revenue_usd": 6439.72,
+      "dominant_art_style": "cinematic-photorealism",
+      "dominant_art_style_label": "Cinematic Photorealism",
+      "style_consistency_pct": 100.0,
+      "content_type": "Cinematic AI Micro-Short Films (2–8m)",
+      "replication_formula": "Publish high-polish 3–6 min narrative AI short films centered on one bold 'What If' premise with festival-grade sound design.",
+      "booming_status": "booming",
+      "booming_score": 10.4,
+      "latest_known_upload": "20261127",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-cinematic-photorealism/SKILL.md",
+      "prompt_skeleton": "[Shot Type + Lens e.g. 35mm anamorphic medium close-up], [Subject + wardrobe + expression], [Environment + atmospheric weather], [Lighting e.g. dramatic volumetric rim light], [Camera movement e.g. slow dolly-in], photorealistic cinema still, 24fps film grain, --ar 21:9",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6.1 / Flux.1 Pro / Imagen 3",
+        "Image-to-Video: Kling 1.6/2.0, Runway Gen-3/4, Google Veo 2/3, OpenAI Sora, Seedance",
+        "Face/Lip-Sync: LivePortrait, HeyGen, Sync Labs, Kling Lip-Sync",
+        "Post/Upscale: Topaz Video AI (4K + 24fps), DaVinci Resolve (LUT + halation + grain)"
+      ],
+      "top_videos": [
+        {
+          "video_id": "kJi_Z4IeE_A",
+          "url": "https://www.youtube.com/watch?v=kJi_Z4IeE_A",
+          "title": "LEVIATHAN | AI Short Film | Higgsfield Talent Contest",
+          "views": 4000000,
+          "duration_seconds": 431,
+          "estimated_mid_usd": 16080.0,
+          "art_style": "cinematic-photorealism"
+        },
+        {
+          "video_id": "6USW1P_b9wQ",
+          "url": "https://www.youtube.com/watch?v=6USW1P_b9wQ",
+          "title": "leviathan",
+          "views": 4800,
+          "duration_seconds": 421,
+          "estimated_mid_usd": 19.3,
+          "art_style": "cinematic-photorealism"
+        }
+      ]
+    },
+    {
+      "channel_id": "@Crepel_Studio",
+      "channel_name": "CREPEL STUDIO",
+      "channel_url": "https://www.youtube.com/@Crepel_Studio",
+      "subscribers": 15100,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 7,
+      "total_recent_views": 4371900,
+      "avg_views_per_video": 624557,
+      "hits_500k_count": 2,
+      "hit_rate_500k_pct": 28.6,
+      "median_duration_minutes": 7.0,
+      "est_recent_revenue_low_usd": 12776.42,
+      "est_recent_revenue_mid_usd": 24812.05,
+      "est_recent_revenue_high_usd": 46047.95,
+      "avg_revenue_per_video_usd": 3544.58,
+      "est_monthly_revenue_usd": 6203.01,
+      "dominant_art_style": "cyberpunk-sci-fi",
+      "dominant_art_style_label": "Cyberpunk & Sci-Fi Futurism",
+      "style_consistency_pct": 100.0,
+      "content_type": "Serialized AI Narrative Episodes (8–25m)",
+      "replication_formula": "Produce cliffhanger-driven episodic stories (Part 1, 2, 3) in a consistent art style so viewers binge the entire playlist.",
+      "booming_status": "booming",
+      "booming_score": 8.9,
+      "latest_known_upload": "20260914",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-cyberpunk-sci-fi/SKILL.md",
+      "prompt_skeleton": "Cinematic cyberpunk sci-fi film still, [android/explorer in futuristic techwear], [colossal rain-soaked neon megacity or orbital station], volumetric holographic fog, cyan and amber neon reflections, anamorphic lens flare, Blade Runner 2049 cinematography",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6.1 / Flux.1 Dev+Pro (architectural & sci-fi precision)",
+        "Video: Sora / Veo / Kling / Runway Gen-3 Alpha Turbo",
+        "Audio: Suno/Udio cyberpunk score + ElevenLabs + sci-fi SFX pack",
+        "Post: DaVinci Resolve halation + optical flare + subtle glitch transitions"
+      ],
+      "top_videos": [
+        {
+          "video_id": "DnJaEHzMy_4",
+          "url": "https://www.youtube.com/watch?v=DnJaEHzMy_4",
+          "title": "THE LAST DELIVERY | Post-Apocalyptic Sci-Fi Short Film",
+          "views": 3300000,
+          "duration_seconds": 691,
+          "estimated_mid_usd": 18777.0,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "HO-7AXBLZHo",
+          "url": "https://www.youtube.com/watch?v=HO-7AXBLZHo",
+          "title": "THE LAST DELIVERY | Higgsfield Global Film Festival",
+          "views": 777000,
+          "duration_seconds": 739,
+          "estimated_mid_usd": 4421.13,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "RdbTI8Vv0I4",
+          "url": "https://www.youtube.com/watch?v=RdbTI8Vv0I4",
+          "title": "RED RISING — Episode 1 | Fan Adaptation",
+          "views": 246000,
+          "duration_seconds": 1147,
+          "estimated_mid_usd": 1399.74,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "Gp5dyRaqiRc",
+          "url": "https://www.youtube.com/watch?v=Gp5dyRaqiRc",
+          "title": "It’s a Long Way to Go to Nowhere | The Last Delivery Original Soundtrack",
+          "views": 24000,
+          "duration_seconds": 208,
+          "estimated_mid_usd": 105.12,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "OV74nrBnI80",
+          "url": "https://www.youtube.com/watch?v=OV74nrBnI80",
+          "title": "EURYDICE | An Original Sci-Fi Thriller Short Film (4K)",
+          "views": 19000,
+          "duration_seconds": 419,
+          "estimated_mid_usd": 83.22,
+          "art_style": "cyberpunk-sci-fi"
+        }
+      ]
+    },
+    {
+      "channel_id": "@Unbox14Media",
+      "channel_name": "Unbox14 | Creative AI FilmMaking Studio",
+      "channel_url": "https://www.youtube.com/@Unbox14Media",
+      "subscribers": 8790,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 8,
+      "total_recent_views": 2596600,
+      "avg_views_per_video": 324575,
+      "hits_500k_count": 2,
+      "hit_rate_500k_pct": 25.0,
+      "median_duration_minutes": 8.1,
+      "est_recent_revenue_low_usd": 7513.21,
+      "est_recent_revenue_mid_usd": 14591.89,
+      "est_recent_revenue_high_usd": 27079.76,
+      "avg_revenue_per_video_usd": 1823.99,
+      "est_monthly_revenue_usd": 3647.97,
+      "dominant_art_style": "cyberpunk-sci-fi",
+      "dominant_art_style_label": "Cyberpunk & Sci-Fi Futurism",
+      "style_consistency_pct": 87.5,
+      "content_type": "Long-Form AI Short Films (8–20m)",
+      "replication_formula": "Craft 8–15 min high-concept AI films (sci-fi, fantasy, or drama) with strong 3-act hooks to unlock mid-roll ads at $4–$6 RPM.",
+      "booming_status": "booming",
+      "booming_score": 6.6,
+      "latest_known_upload": "20261021",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-cyberpunk-sci-fi/SKILL.md",
+      "prompt_skeleton": "Cinematic cyberpunk sci-fi film still, [android/explorer in futuristic techwear], [colossal rain-soaked neon megacity or orbital station], volumetric holographic fog, cyan and amber neon reflections, anamorphic lens flare, Blade Runner 2049 cinematography",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6.1 / Flux.1 Dev+Pro (architectural & sci-fi precision)",
+        "Video: Sora / Veo / Kling / Runway Gen-3 Alpha Turbo",
+        "Audio: Suno/Udio cyberpunk score + ElevenLabs + sci-fi SFX pack",
+        "Post: DaVinci Resolve halation + optical flare + subtle glitch transitions"
+      ],
+      "top_videos": [
+        {
+          "video_id": "-1iJob_X-Rk",
+          "url": "https://www.youtube.com/watch?v=-1iJob_X-Rk",
+          "title": "Zombie Robots | Sands of Steel (2026) | AI Short Film by Unbox14 Group",
+          "views": 1600000,
+          "duration_seconds": 567,
+          "estimated_mid_usd": 9104.0,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "9vMl-DirugE",
+          "url": "https://www.youtube.com/watch?v=9vMl-DirugE",
+          "title": "AI ELIMINATES THE HUMANITY? | THE LAST COMMAND | AI SCI-FI SHORT FILM",
+          "views": 526000,
+          "duration_seconds": 565,
+          "estimated_mid_usd": 2992.94,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "rKDjAcYNAVE",
+          "url": "https://www.youtube.com/watch?v=rKDjAcYNAVE",
+          "title": "The Interpret (2026) | AI Sci-Fi Short Film by Unbox14 Group",
+          "views": 322000,
+          "duration_seconds": 483,
+          "estimated_mid_usd": 1832.18,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "1QrmUeGsBvE",
+          "url": "https://www.youtube.com/watch?v=1QrmUeGsBvE",
+          "title": "Why Humanity Never Returned from Mars | AI Sci-Fi Short Film 2026",
+          "views": 129000,
+          "duration_seconds": 449,
+          "estimated_mid_usd": 565.02,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "Rr8b4HpxVNE",
+          "url": "https://www.youtube.com/watch?v=Rr8b4HpxVNE",
+          "title": "Humanity's Final Tear (2026) | AI Sci-Fi Short Film By Unbox14 Group",
+          "views": 14000,
+          "duration_seconds": 674,
+          "estimated_mid_usd": 79.66,
+          "art_style": "cyberpunk-sci-fi"
+        }
+      ]
+    },
+    {
+      "channel_id": "@TheoreticallyMedia",
+      "channel_name": "Theoretically Media",
+      "channel_url": "https://www.youtube.com/@TheoreticallyMedia",
+      "subscribers": 205000,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 1772000,
+      "avg_views_per_video": 118133,
+      "hits_500k_count": 1,
+      "hit_rate_500k_pct": 6.7,
+      "median_duration_minutes": 15.6,
+      "est_recent_revenue_low_usd": 4413.02,
+      "est_recent_revenue_mid_usd": 8578.76,
+      "est_recent_revenue_high_usd": 15918.14,
+      "avg_revenue_per_video_usd": 571.92,
+      "est_monthly_revenue_usd": 3431.5,
+      "dominant_art_style": "cyberpunk-sci-fi",
+      "dominant_art_style_label": "Cyberpunk & Sci-Fi Futurism",
+      "style_consistency_pct": 80.0,
+      "content_type": "Long-Form AI Short Films (8–20m)",
+      "replication_formula": "Craft 8–15 min high-concept AI films (sci-fi, fantasy, or drama) with strong 3-act hooks to unlock mid-roll ads at $4–$6 RPM.",
+      "booming_status": "booming",
+      "booming_score": 5.5,
+      "latest_known_upload": "20261102",
+      "detected_tools": [
+        "Google Veo",
+        "Midjourney",
+        "OpenAI Sora",
+        "Runway Gen-3/4",
+        "Seedance",
+        "Suno / Udio"
+      ],
+      "re_skill_path": ".agents/skills/re-style-cyberpunk-sci-fi/SKILL.md",
+      "prompt_skeleton": "Cinematic cyberpunk sci-fi film still, [android/explorer in futuristic techwear], [colossal rain-soaked neon megacity or orbital station], volumetric holographic fog, cyan and amber neon reflections, anamorphic lens flare, Blade Runner 2049 cinematography",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6.1 / Flux.1 Dev+Pro (architectural & sci-fi precision)",
+        "Video: Sora / Veo / Kling / Runway Gen-3 Alpha Turbo",
+        "Audio: Suno/Udio cyberpunk score + ElevenLabs + sci-fi SFX pack",
+        "Post: DaVinci Resolve halation + optical flare + subtle glitch transitions"
+      ],
+      "top_videos": [
+        {
+          "video_id": "1yLAbK5F3E8",
+          "url": "https://www.youtube.com/watch?v=1yLAbK5F3E8",
+          "title": "The Most Insane AI Film You'll See Today (Seedance 2.5)",
+          "views": 631000,
+          "duration_seconds": 315,
+          "estimated_mid_usd": 2763.78,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "ELwBuZq2dbo",
+          "url": "https://www.youtube.com/watch?v=ELwBuZq2dbo",
+          "title": "The Wildest AI Film Trailer You'll See Today: Terminator Dragon (HappyWan)",
+          "views": 339000,
+          "duration_seconds": 154,
+          "estimated_mid_usd": 1305.15,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "mpqgn9DMld4",
+          "url": "https://www.youtube.com/watch?v=mpqgn9DMld4",
+          "title": "AI Video Just Stepped Into the Real World!",
+          "views": 122000,
+          "duration_seconds": 862,
+          "estimated_mid_usd": 694.18,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "sFlaQb9MKao",
+          "url": "https://www.youtube.com/watch?v=sFlaQb9MKao",
+          "title": "Seedance Goes VR & ByteDance Drops a Vision Pro Killer!",
+          "views": 92000,
+          "duration_seconds": 690,
+          "estimated_mid_usd": 523.48,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "Q0eTGIT3QDo",
+          "url": "https://www.youtube.com/watch?v=Q0eTGIT3QDo",
+          "title": "ByteDance Drops Seed Audio 1.5 & Seedance 3.0 Leaks Are Wild!",
+          "views": 78000,
+          "duration_seconds": 935,
+          "estimated_mid_usd": 443.82,
+          "art_style": "cyberpunk-sci-fi"
+        }
+      ]
+    },
+    {
+      "channel_id": "@dorisxchi",
+      "channel_name": "dorisxchi",
+      "channel_url": "https://www.youtube.com/@dorisxchi",
+      "subscribers": 1180000,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 9373000,
+      "avg_views_per_video": 624866,
+      "hits_500k_count": 6,
+      "hit_rate_500k_pct": 40.0,
+      "median_duration_minutes": 29.1,
+      "est_recent_revenue_low_usd": 24088.61,
+      "est_recent_revenue_mid_usd": 46958.73,
+      "est_recent_revenue_high_usd": 87168.9,
+      "avg_revenue_per_video_usd": 3130.58,
+      "est_monthly_revenue_usd": 5869.84,
+      "dominant_art_style": "2d-illustrated-storybook",
+      "dominant_art_style_label": "2D Illustrated & Storybook Motion",
+      "style_consistency_pct": 100.0,
+      "content_type": "Long-Form AI Short Films (8–20m)",
+      "replication_formula": "Craft 8–15 min high-concept AI films (sci-fi, fantasy, or drama) with strong 3-act hooks to unlock mid-roll ads at $4–$6 RPM.",
+      "booming_status": "dormant",
+      "booming_score": 4.8,
+      "latest_known_upload": "20251218",
+      "detected_tools": [
+        "OpenAI Sora"
+      ],
+      "re_skill_path": ".agents/skills/re-style-2d-illustrated-storybook/SKILL.md",
+      "prompt_skeleton": "Hand-painted [watercolor and ink / oil-on-canvas] storybook illustration, [subject and symbolic scene], visible textured brushwork on cold-press paper, warm harmonious limited palette, luminous painterly lighting, classic picture-book composition, consistent style",
+      "typical_toolchain": [
+        "Keyframes: Midjourney (--sref style lock) / Flux Style LoRA / Leonardo AI",
+        "Video: Kling / Runway / Hailuo with low motion intensity OR CapCut/AE 2.5D depth parallax",
+        "Voice & Music: ElevenLabs warm narrator + Suno acoustic/ambient score"
+      ],
+      "top_videos": [
+        {
+          "video_id": "zeJM9h56hPg",
+          "url": "https://www.youtube.com/watch?v=zeJM9h56hPg",
+          "title": "I fear the Mukbangers are losing it…",
+          "views": 2800000,
+          "duration_seconds": 1885,
+          "estimated_mid_usd": 14028.0,
+          "art_style": "2d-illustrated-storybook"
+        },
+        {
+          "video_id": "tvov3k10Yog",
+          "url": "https://www.youtube.com/watch?v=tvov3k10Yog",
+          "title": "i tried to understand Rahul Rai…",
+          "views": 1100000,
+          "duration_seconds": 2116,
+          "estimated_mid_usd": 5511.0,
+          "art_style": "2d-illustrated-storybook"
+        },
+        {
+          "video_id": "EKkZuEjWJmE",
+          "url": "https://www.youtube.com/watch?v=EKkZuEjWJmE",
+          "title": "Sorority Life Makes the Military Look Like Daycare",
+          "views": 729000,
+          "duration_seconds": 1823,
+          "estimated_mid_usd": 3652.29,
+          "art_style": "2d-illustrated-storybook"
+        },
+        {
+          "video_id": "A9sr3reTBTk",
+          "url": "https://www.youtube.com/watch?v=A9sr3reTBTk",
+          "title": "the Jerry Springer Show was 40 mins of public humiliation",
+          "views": 668000,
+          "duration_seconds": 2010,
+          "estimated_mid_usd": 3346.68,
+          "art_style": "2d-illustrated-storybook"
+        },
+        {
+          "video_id": "8BXw4O5-Z-c",
+          "url": "https://www.youtube.com/watch?v=8BXw4O5-Z-c",
+          "title": "He Made His Trad Wife Wear a Mask…. get him before I do",
+          "views": 608000,
+          "duration_seconds": 2114,
+          "estimated_mid_usd": 3046.08,
+          "art_style": "2d-illustrated-storybook"
+        }
+      ]
+    },
+    {
+      "channel_id": "@LatentDiffusion",
+      "channel_name": "LatentDiffusion",
+      "channel_url": "https://www.youtube.com/@LatentDiffusion",
+      "subscribers": 247000,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 9929000,
+      "avg_views_per_video": 661933,
+      "hits_500k_count": 10,
+      "hit_rate_500k_pct": 66.7,
+      "median_duration_minutes": 15.2,
+      "est_recent_revenue_low_usd": 23828.95,
+      "est_recent_revenue_mid_usd": 46424.37,
+      "est_recent_revenue_high_usd": 86186.4,
+      "avg_revenue_per_video_usd": 3094.96,
+      "est_monthly_revenue_usd": 5803.05,
+      "dominant_art_style": "dark-fantasy-gothic",
+      "dominant_art_style_label": "Dark Fantasy & Gothic Lore",
+      "style_consistency_pct": 100.0,
+      "content_type": "Serialized AI Narrative Episodes (8–25m)",
+      "replication_formula": "Produce cliffhanger-driven episodic stories (Part 1, 2, 3) in a consistent art style so viewers binge the entire playlist.",
+      "booming_status": "growing",
+      "booming_score": 4.7,
+      "latest_known_upload": "20260601",
+      "detected_tools": [
+        "Runway Gen-3/4"
+      ],
+      "re_skill_path": ".agents/skills/re-style-dark-fantasy-gothic/SKILL.md",
+      "prompt_skeleton": "1978 dark fantasy film still shot on 35mm Panavision, [knight/sorcerer/eldritch creature], [misty gothic cathedral or cursed forest], chiaroscuro torchlight, muted earthy palette, heavy film grain, soft vintage halation, eerie mythic atmosphere",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6 (--sref vintage fantasy stills) / Flux Dark Fantasy LoRA",
+        "Video: Kling / Runway Gen-3 / Luma with low motion-scale (0.2–0.4) to preserve painterly texture",
+        "Music: Suno / Udio ('1980s dungeon synth dark ambient tape saturation')",
+        "Post: DaVinci Resolve / Premiere with 16mm grain overlay + VHS/CRT softening"
+      ],
+      "top_videos": [
+        {
+          "video_id": "zX-e9LRR_ko",
+          "url": "https://www.youtube.com/watch?v=zX-e9LRR_ko",
+          "title": "CRAFT (1979): The First Night | Episode 1",
+          "views": 2600000,
+          "duration_seconds": 445,
+          "estimated_mid_usd": 10010.0,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "Ua2D-PM97xc",
+          "url": "https://www.youtube.com/watch?v=Ua2D-PM97xc",
+          "title": "CRAFT (1979): The Cove | Episode 2",
+          "views": 995000,
+          "duration_seconds": 542,
+          "estimated_mid_usd": 4984.95,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "t7Y2038DgV4",
+          "url": "https://www.youtube.com/watch?v=t7Y2038DgV4",
+          "title": "CRAFT (1979): The Movie — A LatentDiffusion Film",
+          "views": 916000,
+          "duration_seconds": 8365,
+          "estimated_mid_usd": 4589.16,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "xtwql52UJuU",
+          "url": "https://www.youtube.com/watch?v=xtwql52UJuU",
+          "title": "CRAFT (1979): The Point | Episode 3",
+          "views": 766000,
+          "duration_seconds": 611,
+          "estimated_mid_usd": 3837.66,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "7MVrjJxNZkY",
+          "url": "https://www.youtube.com/watch?v=7MVrjJxNZkY",
+          "title": "CRAFT (1979): The Voyage Begins | Episode 4",
+          "views": 675000,
+          "duration_seconds": 738,
+          "estimated_mid_usd": 3381.75,
+          "art_style": "dark-fantasy-gothic"
+        }
+      ]
+    },
+    {
+      "channel_id": "@WhenCrownsBleed",
+      "channel_name": "When Crowns Bleed",
+      "channel_url": "https://www.youtube.com/@WhenCrownsBleed",
+      "subscribers": 13100,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 2471500,
+      "avg_views_per_video": 164766,
+      "hits_500k_count": 2,
+      "hit_rate_500k_pct": 13.3,
+      "median_duration_minutes": 17.2,
+      "est_recent_revenue_low_usd": 6347.92,
+      "est_recent_revenue_mid_usd": 12374.68,
+      "est_recent_revenue_high_usd": 22970.98,
+      "avg_revenue_per_video_usd": 824.98,
+      "est_monthly_revenue_usd": 3093.67,
+      "dominant_art_style": "dark-fantasy-gothic",
+      "dominant_art_style_label": "Dark Fantasy & Gothic Lore",
+      "style_consistency_pct": 100.0,
+      "content_type": "Long-Form AI Short Films (8–20m)",
+      "replication_formula": "Craft 8–15 min high-concept AI films (sci-fi, fantasy, or drama) with strong 3-act hooks to unlock mid-roll ads at $4–$6 RPM.",
+      "booming_status": "booming",
+      "booming_score": 4.4,
+      "latest_known_upload": "20261002",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-dark-fantasy-gothic/SKILL.md",
+      "prompt_skeleton": "1978 dark fantasy film still shot on 35mm Panavision, [knight/sorcerer/eldritch creature], [misty gothic cathedral or cursed forest], chiaroscuro torchlight, muted earthy palette, heavy film grain, soft vintage halation, eerie mythic atmosphere",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6 (--sref vintage fantasy stills) / Flux Dark Fantasy LoRA",
+        "Video: Kling / Runway Gen-3 / Luma with low motion-scale (0.2–0.4) to preserve painterly texture",
+        "Music: Suno / Udio ('1980s dungeon synth dark ambient tape saturation')",
+        "Post: DaVinci Resolve / Premiere with 16mm grain overlay + VHS/CRT softening"
+      ],
+      "top_videos": [
+        {
+          "video_id": "7FuiN9rr4qM",
+          "url": "https://www.youtube.com/watch?v=7FuiN9rr4qM",
+          "title": "The Chronicles of Bone: The Last Assassin II | Dark Fantasy Full AI Film",
+          "views": 667000,
+          "duration_seconds": 2319,
+          "estimated_mid_usd": 3341.67,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "0XyIGiUqhMs",
+          "url": "https://www.youtube.com/watch?v=0XyIGiUqhMs",
+          "title": "The Chronicles of Bone: The Last Assassin | Dark Fantasy Full AI Film",
+          "views": 585000,
+          "duration_seconds": 1979,
+          "estimated_mid_usd": 2930.85,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "20DPONdtcQQ",
+          "url": "https://www.youtube.com/watch?v=20DPONdtcQQ",
+          "title": "The Chronicles of Bone: The Monster's Bond | Dark Fantasy AI Film",
+          "views": 309000,
+          "duration_seconds": 1353,
+          "estimated_mid_usd": 1548.09,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "bT61W66PS7c",
+          "url": "https://www.youtube.com/watch?v=bT61W66PS7c",
+          "title": "The Chronicles of Bone: The Last Assassin IV | Dark Fantasy Full AI Film",
+          "views": 203000,
+          "duration_seconds": 2288,
+          "estimated_mid_usd": 1017.03,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "hqlQQcv2fVE",
+          "url": "https://www.youtube.com/watch?v=hqlQQcv2fVE",
+          "title": "The Chronicles of Bone: The Pale Rider | The Last Assassin World | Dark Fantasy Full AI Film",
+          "views": 136000,
+          "duration_seconds": 2239,
+          "estimated_mid_usd": 681.36,
+          "art_style": "dark-fantasy-gothic"
+        }
+      ]
+    },
+    {
+      "channel_id": "@ByMosx",
+      "channel_name": "ByMosX",
+      "channel_url": "https://www.youtube.com/@ByMosx",
+      "subscribers": 11700,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 11,
+      "total_recent_views": 2549000,
+      "avg_views_per_video": 231727,
+      "hits_500k_count": 1,
+      "hit_rate_500k_pct": 9.1,
+      "median_duration_minutes": 6.4,
+      "est_recent_revenue_low_usd": 6239.81,
+      "est_recent_revenue_mid_usd": 12136.64,
+      "est_recent_revenue_high_usd": 22508.36,
+      "avg_revenue_per_video_usd": 1103.33,
+      "est_monthly_revenue_usd": 3034.16,
+      "dominant_art_style": "cyberpunk-sci-fi",
+      "dominant_art_style_label": "Cyberpunk & Sci-Fi Futurism",
+      "style_consistency_pct": 100.0,
+      "content_type": "Cinematic AI Micro-Short Films (2–8m)",
+      "replication_formula": "Publish high-polish 3–6 min narrative AI short films centered on one bold 'What If' premise with festival-grade sound design.",
+      "booming_status": "booming",
+      "booming_score": 3.8,
+      "latest_known_upload": "20260906",
+      "detected_tools": [
+        "Seedance"
+      ],
+      "re_skill_path": ".agents/skills/re-style-cyberpunk-sci-fi/SKILL.md",
+      "prompt_skeleton": "Cinematic cyberpunk sci-fi film still, [android/explorer in futuristic techwear], [colossal rain-soaked neon megacity or orbital station], volumetric holographic fog, cyan and amber neon reflections, anamorphic lens flare, Blade Runner 2049 cinematography",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6.1 / Flux.1 Dev+Pro (architectural & sci-fi precision)",
+        "Video: Sora / Veo / Kling / Runway Gen-3 Alpha Turbo",
+        "Audio: Suno/Udio cyberpunk score + ElevenLabs + sci-fi SFX pack",
+        "Post: DaVinci Resolve halation + optical flare + subtle glitch transitions"
+      ],
+      "top_videos": [
+        {
+          "video_id": "1Pyp9dXleUE",
+          "url": "https://www.youtube.com/watch?v=1Pyp9dXleUE",
+          "title": "It Woke Up After 1,000 Years | Dystopian Sci-Fi Short Film",
+          "views": 1000000,
+          "duration_seconds": 371,
+          "estimated_mid_usd": 4380.0,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "Rt7gnbb-2Mg",
+          "url": "https://www.youtube.com/watch?v=Rt7gnbb-2Mg",
+          "title": "DEADWEIGHT | Sci-Fi Short Film (Cosmic Horror)",
+          "views": 499000,
+          "duration_seconds": 366,
+          "estimated_mid_usd": 2185.62,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "tHYP1OeBYwY",
+          "url": "https://www.youtube.com/watch?v=tHYP1OeBYwY",
+          "title": "It Looked Directly at Him | Dystopian Sci-Fi Short Film",
+          "views": 389000,
+          "duration_seconds": 608,
+          "estimated_mid_usd": 2213.41,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "1ur_6Q2lCPk",
+          "url": "https://www.youtube.com/watch?v=1ur_6Q2lCPk",
+          "title": "THE DRYS | Sci-Fi Short Film",
+          "views": 202000,
+          "duration_seconds": 354,
+          "estimated_mid_usd": 884.76,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "NFLzrj-e5tA",
+          "url": "https://www.youtube.com/watch?v=NFLzrj-e5tA",
+          "title": "THE CALL | Dystopian Sci-Fi Short Film",
+          "views": 109000,
+          "duration_seconds": 737,
+          "estimated_mid_usd": 620.21,
+          "art_style": "cyberpunk-sci-fi"
+        }
+      ]
+    },
+    {
+      "channel_id": "@GrimoireHorror",
+      "channel_name": "Grimoire Horror",
+      "channel_url": "https://www.youtube.com/@GrimoireHorror",
+      "subscribers": 202000,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 6,
+      "total_recent_views": 25474000,
+      "avg_views_per_video": 4245666,
+      "hits_500k_count": 3,
+      "hit_rate_500k_pct": 50.0,
+      "median_duration_minutes": 6.6,
+      "est_recent_revenue_low_usd": 51679.86,
+      "est_recent_revenue_mid_usd": 100564.32,
+      "est_recent_revenue_high_usd": 186635.42,
+      "avg_revenue_per_video_usd": 16760.72,
+      "est_monthly_revenue_usd": 5586.91,
+      "dominant_art_style": "surreal-horror-liminal",
+      "dominant_art_style_label": "Surreal Horror & Liminal Spaces",
+      "style_consistency_pct": 100.0,
+      "content_type": "AI Surreal Horror / Found Footage (3–12m)",
+      "replication_formula": "Combine eerie found-footage/analog-horror aesthetics with slow-burn dread and 8m+ pacing for strong retention and high like-to-view engagement.",
+      "booming_status": "dormant",
+      "booming_score": 3.6,
+      "latest_known_upload": "20240719",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-surreal-horror-liminal/SKILL.md",
+      "prompt_skeleton": "Found footage 2004 camcorder frame, [eerie liminal space or colossal shadowed entity], harsh direct flashlight beam cutting through thick fog, sickly fluorescent cast, uncanny unsettling atmosphere, low-res VHS compression artifacts, first-person POV",
+      "typical_toolchain": [
+        "Keyframes: Midjourney (--weird / --chaos parameters) / Flux",
+        "Video: Runway Gen-3 / Kling / Luma (morphing between keyframes for nightmare transitions)",
+        "Audio: Freesound/ElevenLabs SFX + pitched-down reverb ambience",
+        "Post: Camcorder/bodycam OSD overlay, chromatic aberration, tape glitch cuts"
+      ],
+      "top_videos": [
+        {
+          "video_id": "hs3paMLb9Qg",
+          "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg",
+          "title": "Ignore It - Short Horror Film ( Award Winning )",
+          "views": 13000000,
+          "duration_seconds": 394,
+          "estimated_mid_usd": 47840.0,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "mUXpTAdu_8U",
+          "url": "https://www.youtube.com/watch?v=mUXpTAdu_8U",
+          "title": "MORA - Short Horror Film",
+          "views": 6200000,
+          "duration_seconds": 726,
+          "estimated_mid_usd": 29636.0,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "SdS15vKWsHo",
+          "url": "https://www.youtube.com/watch?v=SdS15vKWsHo",
+          "title": "The Changing Room - Short Horror Film",
+          "views": 5700000,
+          "duration_seconds": 266,
+          "estimated_mid_usd": 20976.0,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "YxPoLtsse2c",
+          "url": "https://www.youtube.com/watch?v=YxPoLtsse2c",
+          "title": "The Veil - Short Horror Film",
+          "views": 237000,
+          "duration_seconds": 261,
+          "estimated_mid_usd": 872.16,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "THlqd9RcU_E",
+          "url": "https://www.youtube.com/watch?v=THlqd9RcU_E",
+          "title": "The Mirror Box: Making of The Changing Room",
+          "views": 230000,
+          "duration_seconds": 375,
+          "estimated_mid_usd": 846.4,
+          "art_style": "surreal-horror-liminal"
+        }
+      ]
+    },
+    {
+      "channel_id": "@farrellmcguire",
+      "channel_name": "Farrell McGuire",
+      "channel_url": "https://www.youtube.com/@farrellmcguire",
+      "subscribers": 729000,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 16593000,
+      "avg_views_per_video": 1106200,
+      "hits_500k_count": 14,
+      "hit_rate_500k_pct": 93.3,
+      "median_duration_minutes": 26.3,
+      "est_recent_revenue_low_usd": 40818.78,
+      "est_recent_revenue_mid_usd": 79314.54,
+      "est_recent_revenue_high_usd": 147179.91,
+      "avg_revenue_per_video_usd": 5287.64,
+      "est_monthly_revenue_usd": 4406.36,
+      "dominant_art_style": "surreal-horror-liminal",
+      "dominant_art_style_label": "Surreal Horror & Liminal Spaces",
+      "style_consistency_pct": 100.0,
+      "content_type": "AI Surreal Horror / Found Footage (3–12m)",
+      "replication_formula": "Combine eerie found-footage/analog-horror aesthetics with slow-burn dread and 8m+ pacing for strong retention and high like-to-view engagement.",
+      "booming_status": "dormant",
+      "booming_score": 3.6,
+      "latest_known_upload": "20241018",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-surreal-horror-liminal/SKILL.md",
+      "prompt_skeleton": "Found footage 2004 camcorder frame, [eerie liminal space or colossal shadowed entity], harsh direct flashlight beam cutting through thick fog, sickly fluorescent cast, uncanny unsettling atmosphere, low-res VHS compression artifacts, first-person POV",
+      "typical_toolchain": [
+        "Keyframes: Midjourney (--weird / --chaos parameters) / Flux",
+        "Video: Runway Gen-3 / Kling / Luma (morphing between keyframes for nightmare transitions)",
+        "Audio: Freesound/ElevenLabs SFX + pitched-down reverb ambience",
+        "Post: Camcorder/bodycam OSD overlay, chromatic aberration, tape glitch cuts"
+      ],
+      "top_videos": [
+        {
+          "video_id": "UGADk0COlxk",
+          "url": "https://www.youtube.com/watch?v=UGADk0COlxk",
+          "title": "Horrors on Israel’s Internet",
+          "views": 2300000,
+          "duration_seconds": 2477,
+          "estimated_mid_usd": 10994.0,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "cjmgmYZAD-A",
+          "url": "https://www.youtube.com/watch?v=cjmgmYZAD-A",
+          "title": "Horrors Revealed on Podcasts",
+          "views": 1800000,
+          "duration_seconds": 1974,
+          "estimated_mid_usd": 8604.0,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "zT9NKPFBqeo",
+          "url": "https://www.youtube.com/watch?v=zT9NKPFBqeo",
+          "title": "Instagram Ads That Killed People",
+          "views": 1400000,
+          "duration_seconds": 1354,
+          "estimated_mid_usd": 6692.0,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "2cmBvyAD8qc",
+          "url": "https://www.youtube.com/watch?v=2cmBvyAD8qc",
+          "title": "Horrors Found on School Laptops",
+          "views": 1300000,
+          "duration_seconds": 1089,
+          "estimated_mid_usd": 6214.0,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "dkWSp8gadV0",
+          "url": "https://www.youtube.com/watch?v=dkWSp8gadV0",
+          "title": "The Internet Unknowingly Created a Demon",
+          "views": 1100000,
+          "duration_seconds": 1803,
+          "estimated_mid_usd": 5258.0,
+          "art_style": "surreal-horror-liminal"
+        }
+      ]
+    },
+    {
+      "channel_id": "@SwordSpeed",
+      "channel_name": "Sword Speed",
+      "channel_url": "https://www.youtube.com/@SwordSpeed",
+      "subscribers": 17500,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 11,
+      "total_recent_views": 1883700,
+      "avg_views_per_video": 171245,
+      "hits_500k_count": 1,
+      "hit_rate_500k_pct": 9.1,
+      "median_duration_minutes": 4.5,
+      "est_recent_revenue_low_usd": 4006.01,
+      "est_recent_revenue_mid_usd": 7778.75,
+      "est_recent_revenue_high_usd": 14446.77,
+      "avg_revenue_per_video_usd": 707.16,
+      "est_monthly_revenue_usd": 1944.69,
+      "dominant_art_style": "cyberpunk-sci-fi",
+      "dominant_art_style_label": "Cyberpunk & Sci-Fi Futurism",
+      "style_consistency_pct": 63.6,
+      "content_type": "Serialized AI Narrative Episodes (8–25m)",
+      "replication_formula": "Produce cliffhanger-driven episodic stories (Part 1, 2, 3) in a consistent art style so viewers binge the entire playlist.",
+      "booming_status": "growing",
+      "booming_score": 2.5,
+      "latest_known_upload": "20260824",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-cyberpunk-sci-fi/SKILL.md",
+      "prompt_skeleton": "Cinematic cyberpunk sci-fi film still, [android/explorer in futuristic techwear], [colossal rain-soaked neon megacity or orbital station], volumetric holographic fog, cyan and amber neon reflections, anamorphic lens flare, Blade Runner 2049 cinematography",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6.1 / Flux.1 Dev+Pro (architectural & sci-fi precision)",
+        "Video: Sora / Veo / Kling / Runway Gen-3 Alpha Turbo",
+        "Audio: Suno/Udio cyberpunk score + ElevenLabs + sci-fi SFX pack",
+        "Post: DaVinci Resolve halation + optical flare + subtle glitch transitions"
+      ],
+      "top_videos": [
+        {
+          "video_id": "H-1x66MkQuU",
+          "url": "https://www.youtube.com/watch?v=H-1x66MkQuU",
+          "title": "THE SIGNAL | Sci-Fi Anime Short Film",
+          "views": 954000,
+          "duration_seconds": 232,
+          "estimated_mid_usd": 3167.28,
+          "art_style": "anime-ghibli"
+        },
+        {
+          "video_id": "9GpxbH47FHs",
+          "url": "https://www.youtube.com/watch?v=9GpxbH47FHs",
+          "title": "IRON HEAVEN: EPISODE 4 | Unit 17 - THE COST OF WAR | AI Animated Sci-Fi Original Series",
+          "views": 283000,
+          "duration_seconds": 796,
+          "estimated_mid_usd": 1610.27,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "E9Rpbtm9vCE",
+          "url": "https://www.youtube.com/watch?v=E9Rpbtm9vCE",
+          "title": "IRON HEAVEN | Episode 1| A Sword Speed Original Series",
+          "views": 257000,
+          "duration_seconds": 373,
+          "estimated_mid_usd": 853.24,
+          "art_style": "anime-ghibli"
+        },
+        {
+          "video_id": "nrt7jaXjygY",
+          "url": "https://www.youtube.com/watch?v=nrt7jaXjygY",
+          "title": "IRON HEAVEN: Episode 2 | Animated Sci-Fi Original Series",
+          "views": 233000,
+          "duration_seconds": 486,
+          "estimated_mid_usd": 1325.77,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "AtTw8zOdekM",
+          "url": "https://www.youtube.com/watch?v=AtTw8zOdekM",
+          "title": "THE TOWER | AI Animated Sci-Fi Original Series",
+          "views": 70000,
+          "duration_seconds": 1312,
+          "estimated_mid_usd": 398.3,
+          "art_style": "cyberpunk-sci-fi"
+        }
+      ]
+    },
+    {
+      "channel_id": "@Markaiguy",
+      "channel_name": "Mark Ai Guy",
+      "channel_url": "https://www.youtube.com/@Markaiguy",
+      "subscribers": 105000,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 3105000,
+      "avg_views_per_video": 207000,
+      "hits_500k_count": 2,
+      "hit_rate_500k_pct": 13.3,
+      "median_duration_minutes": 15.8,
+      "est_recent_revenue_low_usd": 6906.58,
+      "est_recent_revenue_mid_usd": 13439.62,
+      "est_recent_revenue_high_usd": 24981.23,
+      "avg_revenue_per_video_usd": 895.97,
+      "est_monthly_revenue_usd": 1679.95,
+      "dominant_art_style": "anime-ghibli",
+      "dominant_art_style_label": "Anime & Studio Ghibli",
+      "style_consistency_pct": 86.7,
+      "content_type": "Long-Form AI Short Films (8–20m)",
+      "replication_formula": "Craft 8–15 min high-concept AI films (sci-fi, fantasy, or drama) with strong 3-act hooks to unlock mid-roll ads at $4–$6 RPM.",
+      "booming_status": "growing",
+      "booming_score": 2.4,
+      "latest_known_upload": "20260807",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-anime-ghibli/SKILL.md",
+      "prompt_skeleton": "2D Japanese anime film still, [Studio Ghibli painterly / modern MAPPA sakuga] style, [character design + dynamic pose], [detailed hand-painted background], dramatic cel shading, volumetric sunlight, crisp linework, 1990s/modern anime aesthetic",
+      "typical_toolchain": [
+        "Keyframes: Niji 6 (Midjourney) / Pony/Illustrious SDXL / Flux Anime LoRAs",
+        "Video: Kling AI (anime mode), Vidu, Hailuo, Runway, AnimateDiff/ComfyUI",
+        "Post: Frame-rate decimation to 12fps/15fps + After Effects glow/shake/impact frames"
+      ],
+      "top_videos": [
+        {
+          "video_id": "-fgNFJCQZGk",
+          "url": "https://www.youtube.com/watch?v=-fgNFJCQZGk",
+          "title": "How to Make Viral Stickman Animated Shorts Using FREE AI TOOLS (NO CLAUDE CODE)",
+          "views": 1600000,
+          "duration_seconds": 745,
+          "estimated_mid_usd": 6912.0,
+          "art_style": "anime-ghibli"
+        },
+        {
+          "video_id": "H8FAaKeCguA",
+          "url": "https://www.youtube.com/watch?v=H8FAaKeCguA",
+          "title": "How to Create Stickman Animation with AI 100% FREE",
+          "views": 687000,
+          "duration_seconds": 952,
+          "estimated_mid_usd": 2967.84,
+          "art_style": "anime-ghibli"
+        },
+        {
+          "video_id": "6fbO6X0K-Ug",
+          "url": "https://www.youtube.com/watch?v=6fbO6X0K-Ug",
+          "title": "How to Create Stickman Animation with AI 100% FREE | NO CODE",
+          "views": 171000,
+          "duration_seconds": 1290,
+          "estimated_mid_usd": 738.72,
+          "art_style": "anime-ghibli"
+        },
+        {
+          "video_id": "AjWMHoB7MYE",
+          "url": "https://www.youtube.com/watch?v=AjWMHoB7MYE",
+          "title": "Create this NEW Ai NICHE and go VIRAL in 48 hours | Using 100% FREE Tools",
+          "views": 158000,
+          "duration_seconds": 1319,
+          "estimated_mid_usd": 682.56,
+          "art_style": "anime-ghibli"
+        },
+        {
+          "video_id": "4xR7zUu0xAw",
+          "url": "https://www.youtube.com/watch?v=4xR7zUu0xAw",
+          "title": "Create This SECRET Niche & Go VIRAL In 48hrs | With Artlist",
+          "views": 94000,
+          "duration_seconds": 946,
+          "estimated_mid_usd": 406.08,
+          "art_style": "anime-ghibli"
+        }
+      ]
+    },
+    {
+      "channel_id": "@NebulaNexusFilms",
+      "channel_name": "Nebula Nexus Global Entertainment",
+      "channel_url": "https://www.youtube.com/@NebulaNexusFilms",
+      "subscribers": 2440,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 1226599,
+      "avg_views_per_video": 81773,
+      "hits_500k_count": 1,
+      "hit_rate_500k_pct": 6.7,
+      "median_duration_minutes": 7.1,
+      "est_recent_revenue_low_usd": 2980.52,
+      "est_recent_revenue_mid_usd": 5799.23,
+      "est_recent_revenue_high_usd": 10757.68,
+      "avg_revenue_per_video_usd": 386.62,
+      "est_monthly_revenue_usd": 1449.81,
+      "dominant_art_style": "cyberpunk-sci-fi",
+      "dominant_art_style_label": "Cyberpunk & Sci-Fi Futurism",
+      "style_consistency_pct": 73.3,
+      "content_type": "Cinematic AI Micro-Short Films (2–8m)",
+      "replication_formula": "Publish high-polish 3–6 min narrative AI short films centered on one bold 'What If' premise with festival-grade sound design.",
+      "booming_status": "growing",
+      "booming_score": 2.3,
+      "latest_known_upload": "20261024",
+      "detected_tools": [
+        "Google Veo"
+      ],
+      "re_skill_path": ".agents/skills/re-style-cyberpunk-sci-fi/SKILL.md",
+      "prompt_skeleton": "Cinematic cyberpunk sci-fi film still, [android/explorer in futuristic techwear], [colossal rain-soaked neon megacity or orbital station], volumetric holographic fog, cyan and amber neon reflections, anamorphic lens flare, Blade Runner 2049 cinematography",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6.1 / Flux.1 Dev+Pro (architectural & sci-fi precision)",
+        "Video: Sora / Veo / Kling / Runway Gen-3 Alpha Turbo",
+        "Audio: Suno/Udio cyberpunk score + ElevenLabs + sci-fi SFX pack",
+        "Post: DaVinci Resolve halation + optical flare + subtle glitch transitions"
+      ],
+      "top_videos": [
+        {
+          "video_id": "EI3vjvR6cu4",
+          "url": "https://www.youtube.com/watch?v=EI3vjvR6cu4",
+          "title": "2500 Years Back in Time! A Man Accidentally Lands His Jet in 500 BC | AI Time Travel Short Film",
+          "views": 708000,
+          "duration_seconds": 446,
+          "estimated_mid_usd": 3101.04,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "kjhQoNrmSVM",
+          "url": "https://www.youtube.com/watch?v=kjhQoNrmSVM",
+          "title": "A Hunter Traveled 3,000 Years Into the Past And Became the Prince of Egypt|Ai Short film",
+          "views": 206000,
+          "duration_seconds": 510,
+          "estimated_mid_usd": 1264.84,
+          "art_style": "historical-epic-documentary"
+        },
+        {
+          "video_id": "z75yLa9nmZ4",
+          "url": "https://www.youtube.com/watch?v=z75yLa9nmZ4",
+          "title": "His Bugatti jumped in 500BC Into the Past! 😱 | Time Travel Sci-Fi Story",
+          "views": 131000,
+          "duration_seconds": 381,
+          "estimated_mid_usd": 573.78,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "cGCF8shqQro",
+          "url": "https://www.youtube.com/watch?v=cGCF8shqQro",
+          "title": "A WWII Tank Traveled 1,300 Years Into the Past | The Battle That Changed History|Ai Short film partI",
+          "views": 56000,
+          "duration_seconds": 393,
+          "estimated_mid_usd": 264.88,
+          "art_style": "historical-epic-documentary"
+        },
+        {
+          "video_id": "HLpsfnLUJlM",
+          "url": "https://www.youtube.com/watch?v=HLpsfnLUJlM",
+          "title": "From a loser Farmer to a KING! 👑 | Epic Time Travel Adventure Movie|Ai Short Film",
+          "views": 49000,
+          "duration_seconds": 417,
+          "estimated_mid_usd": 214.62,
+          "art_style": "cyberpunk-sci-fi"
+        }
+      ]
+    },
+    {
+      "channel_id": "UChORU2IsCymjeGOyDEsJI3w",
+      "channel_name": "MeowToonsOfficial",
+      "channel_url": "https://www.youtube.com/channel/UChORU2IsCymjeGOyDEsJI3w",
+      "subscribers": 9930,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 1707105,
+      "avg_views_per_video": 113807,
+      "hits_500k_count": 1,
+      "hit_rate_500k_pct": 6.7,
+      "median_duration_minutes": 10.8,
+      "est_recent_revenue_low_usd": 3405.91,
+      "est_recent_revenue_mid_usd": 6623.45,
+      "est_recent_revenue_high_usd": 12288.5,
+      "avg_revenue_per_video_usd": 441.56,
+      "est_monthly_revenue_usd": 1655.86,
+      "dominant_art_style": "3d-pixar-disney",
+      "dominant_art_style_label": "3D Pixar / Disney Animation",
+      "style_consistency_pct": 93.3,
+      "content_type": "3D Pixar Animal / Cat Stories (8–15m)",
+      "replication_formula": "Build a recurring 3D Pixar-style animal character (--cref locked) with silent/simple emotional rags-to-riches arcs timed to 8–12m for mid-roll ads.",
+      "booming_status": "growing",
+      "booming_score": 2.1,
+      "latest_known_upload": "20260823",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-3d-pixar-disney/SKILL.md",
+      "prompt_skeleton": "3D Pixar Disney style CGI render, [cute expressive character with consistent outfit/markings], [clear emotional pose and action], [cozy or dramatic miniature environment], soft subsurface scattering, studio rim lighting, Octane/RenderMan quality, 8k, --ar 9:16",
+      "typical_toolchain": [
+        "Character Sheets & Keyframes: Midjourney (--cref / --sref) or Flux LoRA for character consistency",
+        "Animation: Kling AI / Hailuo MiniMax / Runway Gen-3 / Luma Dream Machine",
+        "Audio: ElevenLabs SFX + Suno / Udio emotional instrumental score",
+        "Editing: CapCut / Premiere Pro with speed ramps and subtle zoom keyframes"
+      ],
+      "top_videos": [
+        {
+          "video_id": "3hfxfW_gC1U",
+          "url": "https://www.youtube.com/watch?v=3hfxfW_gC1U",
+          "title": "I Built a Supercar from MUD! 😱🚗🟤 | Heartwarming 3D Cat Story (A1-A2 Level)",
+          "views": 974000,
+          "duration_seconds": 652,
+          "estimated_mid_usd": 3769.38,
+          "art_style": "3d-pixar-disney"
+        },
+        {
+          "video_id": "04G6R5VOm5c",
+          "url": "https://www.youtube.com/watch?v=04G6R5VOm5c",
+          "title": "I Built a Supercar from Raw Wood! 😱🚗🪵 | Superman Kitten's 3D Story (A1-A2 Level)",
+          "views": 300000,
+          "duration_seconds": 612,
+          "estimated_mid_usd": 1161.0,
+          "art_style": "3d-pixar-disney"
+        },
+        {
+          "video_id": "X1nZnGJKBQg",
+          "url": "https://www.youtube.com/watch?v=X1nZnGJKBQg",
+          "title": "The Kitten’s Dolphin Adventure: Easy English Listening Story for Beginners (A1-A2 Level) 🐬🐈🌊✨",
+          "views": 254000,
+          "duration_seconds": 695,
+          "estimated_mid_usd": 982.98,
+          "art_style": "3d-pixar-disney"
+        },
+        {
+          "video_id": "1xKH0xApIIw",
+          "url": "https://www.youtube.com/watch?v=1xKH0xApIIw",
+          "title": "The Kitten’s Lost Toys: Easy English Listening Story for Beginners (A1-A2 Level) 🐈🚔🐰✨",
+          "views": 157000,
+          "duration_seconds": 651,
+          "estimated_mid_usd": 607.59,
+          "art_style": "3d-pixar-disney"
+        },
+        {
+          "video_id": "JCJNoeaM0z4",
+          "url": "https://www.youtube.com/watch?v=JCJNoeaM0z4",
+          "title": "A Scary Day at the Bridge | Learn English with the Heroic Rescue Story (A2 Level) 📖✨🐾",
+          "views": 19000,
+          "duration_seconds": 706,
+          "estimated_mid_usd": 90.82,
+          "art_style": "surreal-horror-liminal"
+        }
+      ]
+    },
+    {
+      "channel_id": "@MaxBarskih",
+      "channel_name": "Max Barskih",
+      "channel_url": "https://www.youtube.com/@MaxBarskih",
+      "subscribers": 1050000,
+      "language": "ru",
+      "language_tier": "tier2_global",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 2284400,
+      "avg_views_per_video": 152293,
+      "hits_500k_count": 1,
+      "hit_rate_500k_pct": 6.7,
+      "median_duration_minutes": 3.7,
+      "est_recent_revenue_low_usd": 3335.22,
+      "est_recent_revenue_mid_usd": 6487.7,
+      "est_recent_revenue_high_usd": 12061.63,
+      "avg_revenue_per_video_usd": 432.51,
+      "est_monthly_revenue_usd": 1621.92,
+      "dominant_art_style": "cyberpunk-sci-fi",
+      "dominant_art_style_label": "Cyberpunk & Sci-Fi Futurism",
+      "style_consistency_pct": 100.0,
+      "content_type": "Cinematic AI Micro-Short Films (2–8m)",
+      "replication_formula": "Publish high-polish 3–6 min narrative AI short films centered on one bold 'What If' premise with festival-grade sound design.",
+      "booming_status": "growing",
+      "booming_score": 2.1,
+      "latest_known_upload": "20260909",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-cyberpunk-sci-fi/SKILL.md",
+      "prompt_skeleton": "Cinematic cyberpunk sci-fi film still, [android/explorer in futuristic techwear], [colossal rain-soaked neon megacity or orbital station], volumetric holographic fog, cyan and amber neon reflections, anamorphic lens flare, Blade Runner 2049 cinematography",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6.1 / Flux.1 Dev+Pro (architectural & sci-fi precision)",
+        "Video: Sora / Veo / Kling / Runway Gen-3 Alpha Turbo",
+        "Audio: Suno/Udio cyberpunk score + ElevenLabs + sci-fi SFX pack",
+        "Post: DaVinci Resolve halation + optical flare + subtle glitch transitions"
+      ],
+      "top_videos": [
+        {
+          "video_id": "Ppr3JoJq_YI",
+          "url": "https://www.youtube.com/watch?v=Ppr3JoJq_YI",
+          "title": "Max Barskih – Невчасно | Фабрика зірок на SWEETTV",
+          "views": 1000000,
+          "duration_seconds": 294,
+          "estimated_mid_usd": 2840.0,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "9YoPNhmD1Yc",
+          "url": "https://www.youtube.com/watch?v=9YoPNhmD1Yc",
+          "title": "Max Barskih - Сьогодні має сенс | Official audio",
+          "views": 488000,
+          "duration_seconds": 202,
+          "estimated_mid_usd": 1385.92,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "M2eWxQ4Qlto",
+          "url": "https://www.youtube.com/watch?v=M2eWxQ4Qlto",
+          "title": "Max Barskih - What is love? | Audio",
+          "views": 238000,
+          "duration_seconds": 203,
+          "estimated_mid_usd": 675.92,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "WCIcBKe1K0A",
+          "url": "https://www.youtube.com/watch?v=WCIcBKe1K0A",
+          "title": "Max Barskih - Don't Tell Anyone | Audio",
+          "views": 231000,
+          "duration_seconds": 177,
+          "estimated_mid_usd": 656.04,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "-LXmq7t0Wd4",
+          "url": "https://www.youtube.com/watch?v=-LXmq7t0Wd4",
+          "title": "Max Barskih - Without Malice | Audio",
+          "views": 116000,
+          "duration_seconds": 228,
+          "estimated_mid_usd": 329.44,
+          "art_style": "cyberpunk-sci-fi"
+        }
+      ]
+    },
+    {
+      "channel_id": "@FILMCRUX",
+      "channel_name": "FILM CRUX",
+      "channel_url": "https://www.youtube.com/@FILMCRUX",
+      "subscribers": 752000,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 11518000,
+      "avg_views_per_video": 767866,
+      "hits_500k_count": 10,
+      "hit_rate_500k_pct": 66.7,
+      "median_duration_minutes": 5.3,
+      "est_recent_revenue_low_usd": 20883.78,
+      "est_recent_revenue_mid_usd": 40560.76,
+      "est_recent_revenue_high_usd": 75367.06,
+      "avg_revenue_per_video_usd": 2704.05,
+      "est_monthly_revenue_usd": 2253.38,
+      "dominant_art_style": "anime-ghibli",
+      "dominant_art_style_label": "Anime & Studio Ghibli",
+      "style_consistency_pct": 73.3,
+      "content_type": "Cinematic AI Micro-Short Films (2–8m)",
+      "replication_formula": "Publish high-polish 3–6 min narrative AI short films centered on one bold 'What If' premise with festival-grade sound design.",
+      "booming_status": "dormant",
+      "booming_score": 1.8,
+      "latest_known_upload": "20241130",
+      "detected_tools": [
+        "Kling AI",
+        "Seedance",
+        "Wan / Vidu"
+      ],
+      "re_skill_path": ".agents/skills/re-style-anime-ghibli/SKILL.md",
+      "prompt_skeleton": "2D Japanese anime film still, [Studio Ghibli painterly / modern MAPPA sakuga] style, [character design + dynamic pose], [detailed hand-painted background], dramatic cel shading, volumetric sunlight, crisp linework, 1990s/modern anime aesthetic",
+      "typical_toolchain": [
+        "Keyframes: Niji 6 (Midjourney) / Pony/Illustrious SDXL / Flux Anime LoRAs",
+        "Video: Kling AI (anime mode), Vidu, Hailuo, Runway, AnimateDiff/ComfyUI",
+        "Post: Frame-rate decimation to 12fps/15fps + After Effects glow/shake/impact frames"
+      ],
+      "top_videos": [
+        {
+          "video_id": "-2a7p8BwwMs",
+          "url": "https://www.youtube.com/watch?v=-2a7p8BwwMs",
+          "title": "13 Creative AI Hacks for Filmmakers (Using Genspark)",
+          "views": 1500000,
+          "duration_seconds": 286,
+          "estimated_mid_usd": 4980.0,
+          "art_style": "anime-ghibli"
+        },
+        {
+          "video_id": "04ukGcE11kM",
+          "url": "https://www.youtube.com/watch?v=04ukGcE11kM",
+          "title": "A Most Elegant Crime | Dreamina Octo AI Anime",
+          "views": 1400000,
+          "duration_seconds": 328,
+          "estimated_mid_usd": 4648.0,
+          "art_style": "anime-ghibli"
+        },
+        {
+          "video_id": "Z7hmXj8PxA4",
+          "url": "https://www.youtube.com/watch?v=Z7hmXj8PxA4",
+          "title": "Mindblowing New Tools for Filmmakers",
+          "views": 1300000,
+          "duration_seconds": 457,
+          "estimated_mid_usd": 4316.0,
+          "art_style": "anime-ghibli"
+        },
+        {
+          "video_id": "pQGQ9ZTjAKI",
+          "url": "https://www.youtube.com/watch?v=pQGQ9ZTjAKI",
+          "title": "13 Genspark AI Tricks That Save Filmmakers Hours",
+          "views": 1300000,
+          "duration_seconds": 300,
+          "estimated_mid_usd": 4316.0,
+          "art_style": "anime-ghibli"
+        },
+        {
+          "video_id": "PzOH1v5GaW0",
+          "url": "https://www.youtube.com/watch?v=PzOH1v5GaW0",
+          "title": "Kling AI 4.0 Tutorial | How to Make Cinematic AI Videos",
+          "views": 1100000,
+          "duration_seconds": 235,
+          "estimated_mid_usd": 4422.0,
+          "art_style": "cinematic-photorealism"
+        }
+      ]
+    },
+    {
+      "channel_id": "@annromancelibrary",
+      "channel_name": "Ann's Romance Stories",
+      "channel_url": "https://www.youtube.com/@annromancelibrary",
+      "subscribers": 18800,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 4,
+      "total_recent_views": 2215600,
+      "avg_views_per_video": 553900,
+      "hits_500k_count": 1,
+      "hit_rate_500k_pct": 25.0,
+      "median_duration_minutes": 23.6,
+      "est_recent_revenue_low_usd": 5958.97,
+      "est_recent_revenue_mid_usd": 11585.65,
+      "est_recent_revenue_high_usd": 21532.03,
+      "avg_revenue_per_video_usd": 2896.41,
+      "est_monthly_revenue_usd": 1448.21,
+      "dominant_art_style": "cinematic-photorealism",
+      "dominant_art_style_label": "Cinematic Photorealism",
+      "style_consistency_pct": 100.0,
+      "content_type": "Full-Length AI Movies & Compilations (30m+)",
+      "replication_formula": "Release 15–30 min serialized chapters/parts, then stitch them into 60–100m 'FULL MOVIE' compilations to maximize mid-roll RPM and session watch time.",
+      "booming_status": "growing",
+      "booming_score": 1.8,
+      "latest_known_upload": "20260726",
+      "detected_tools": [
+        "ElevenLabs"
+      ],
+      "re_skill_path": ".agents/skills/re-style-cinematic-photorealism/SKILL.md",
+      "prompt_skeleton": "[Shot Type + Lens e.g. 35mm anamorphic medium close-up], [Subject + wardrobe + expression], [Environment + atmospheric weather], [Lighting e.g. dramatic volumetric rim light], [Camera movement e.g. slow dolly-in], photorealistic cinema still, 24fps film grain, --ar 21:9",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6.1 / Flux.1 Pro / Imagen 3",
+        "Image-to-Video: Kling 1.6/2.0, Runway Gen-3/4, Google Veo 2/3, OpenAI Sora, Seedance",
+        "Face/Lip-Sync: LivePortrait, HeyGen, Sync Labs, Kling Lip-Sync",
+        "Post/Upscale: Topaz Video AI (4K + 24fps), DaVinci Resolve (LUT + halation + grain)"
+      ],
+      "top_videos": [
+        {
+          "video_id": "ffiUowqCdkg",
+          "url": "https://www.youtube.com/watch?v=ffiUowqCdkg",
+          "title": "[ AI MOVIE ] The Alpha King Rejected the Wrong Bride… Now He Can't Let Her Go [PART 1]",
+          "views": 1300000,
+          "duration_seconds": 1417,
+          "estimated_mid_usd": 6799.0,
+          "art_style": "cinematic-photorealism"
+        },
+        {
+          "video_id": "SzqWZzdK93U",
+          "url": "https://www.youtube.com/watch?v=SzqWZzdK93U",
+          "title": "The Alpha King Married the One Bride No Wolf Would Touch (FULL AI MOVIE)",
+          "views": 478000,
+          "duration_seconds": 1663,
+          "estimated_mid_usd": 2499.94,
+          "art_style": "cinematic-photorealism"
+        },
+        {
+          "video_id": "EDlBy3jX060",
+          "url": "https://www.youtube.com/watch?v=EDlBy3jX060",
+          "title": "[FULL MOVIE] Her Pack Offered Her to the Beast... But He Refused to Let Her Go[FULL]",
+          "views": 436000,
+          "duration_seconds": 1356,
+          "estimated_mid_usd": 2280.28,
+          "art_style": "cinematic-photorealism"
+        },
+        {
+          "video_id": "0rzf4qMc4Vo",
+          "url": "https://www.youtube.com/watch?v=0rzf4qMc4Vo",
+          "title": "Behind the Scenes of Ann's Romance Stories & Upload Schedules",
+          "views": 1600,
+          "duration_seconds": 203,
+          "estimated_mid_usd": 6.43,
+          "art_style": "cinematic-photorealism"
+        }
+      ]
+    },
+    {
+      "channel_id": "@demonflyingfox",
+      "channel_name": "demonflyingfox",
+      "channel_url": "https://www.youtube.com/@demonflyingfox",
+      "subscribers": 508000,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 9162000,
+      "avg_views_per_video": 610800,
+      "hits_500k_count": 5,
+      "hit_rate_500k_pct": 33.3,
+      "median_duration_minutes": 3.1,
+      "est_recent_revenue_low_usd": 20061.4,
+      "est_recent_revenue_mid_usd": 38972.12,
+      "est_recent_revenue_high_usd": 72419.88,
+      "avg_revenue_per_video_usd": 2598.14,
+      "est_monthly_revenue_usd": 2165.12,
+      "dominant_art_style": "retro-80s-vhs-synthwave",
+      "dominant_art_style_label": "Retro 80s / VHS / Synthwave",
+      "style_consistency_pct": 93.3,
+      "content_type": "Cinematic AI Micro-Short Films (2–8m)",
+      "replication_formula": "Publish high-polish 3–6 min narrative AI short films centered on one bold 'What If' premise with festival-grade sound design.",
+      "booming_status": "dormant",
+      "booming_score": 1.7,
+      "latest_known_upload": "20240510",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-retro-80s-vhs-synthwave/SKILL.md",
+      "prompt_skeleton": "[1950s Super Panavision 70 film still / 1986 VHS commercial frame], [reimagined modern pop-culture subject], period-accurate practical costumes and set design, [Technicolor / studio tungsten] lighting, authentic optical grain, slight lens softness, vintage color science",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6 ('1950s Super Panavision 70' / '1984 VHS screenshot')",
+        "Video: Runway Gen-3 / Kling / Hailuo / Sora",
+        "Audio: ElevenLabs (vintage narrator) + EQ/tape-saturation filter + Suno retro track",
+        "Post: NTSC-RS / After Effects VHS plugin for authentic analog signal degradation"
+      ],
+      "top_videos": [
+        {
+          "video_id": "PUKa7tHbrFA",
+          "url": "https://www.youtube.com/watch?v=PUKa7tHbrFA",
+          "title": "Canadian Resistance Army - Lake Ontario (Official Music Video)",
+          "views": 3500000,
+          "duration_seconds": 150,
+          "estimated_mid_usd": 14070.0,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "6SUAdxU9CDE",
+          "url": "https://www.youtube.com/watch?v=6SUAdxU9CDE",
+          "title": "Canadian Resistance Army - Trade War (Official Music Video)",
+          "views": 1300000,
+          "duration_seconds": 187,
+          "estimated_mid_usd": 5226.0,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "0FmGgMewBSk",
+          "url": "https://www.youtube.com/watch?v=0FmGgMewBSk",
+          "title": "Canadian Resistance Army - Dollar for Dollar (Official Music Video)",
+          "views": 934000,
+          "duration_seconds": 131,
+          "estimated_mid_usd": 3754.68,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "fvfp9L-qU7k",
+          "url": "https://www.youtube.com/watch?v=fvfp9L-qU7k",
+          "title": "Harry Potter by Balenciaga 2 (2026)",
+          "views": 672000,
+          "duration_seconds": 500,
+          "estimated_mid_usd": 3514.56,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "Vt8jTbWJfdM",
+          "url": "https://www.youtube.com/watch?v=Vt8jTbWJfdM",
+          "title": "Breaking Bad by Balenciaga (2026)",
+          "views": 659000,
+          "duration_seconds": 527,
+          "estimated_mid_usd": 3446.57,
+          "art_style": "retro-80s-vhs-synthwave"
+        }
+      ]
+    },
+    {
+      "channel_id": "@JaydaddyYT",
+      "channel_name": "Jaydaddy",
+      "channel_url": "https://www.youtube.com/@JaydaddyYT",
+      "subscribers": 1760000,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 11076000,
+      "avg_views_per_video": 738400,
+      "hits_500k_count": 9,
+      "hit_rate_500k_pct": 60.0,
+      "median_duration_minutes": 2.8,
+      "est_recent_revenue_low_usd": 19438.98,
+      "est_recent_revenue_mid_usd": 37815.88,
+      "est_recent_revenue_high_usd": 70183.56,
+      "avg_revenue_per_video_usd": 2521.06,
+      "est_monthly_revenue_usd": 2100.88,
+      "dominant_art_style": "surreal-horror-liminal",
+      "dominant_art_style_label": "Surreal Horror & Liminal Spaces",
+      "style_consistency_pct": 100.0,
+      "content_type": "AI Surreal Horror / Found Footage (3–12m)",
+      "replication_formula": "Combine eerie found-footage/analog-horror aesthetics with slow-burn dread and 8m+ pacing for strong retention and high like-to-view engagement.",
+      "booming_status": "dormant",
+      "booming_score": 1.7,
+      "latest_known_upload": "20250625",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-surreal-horror-liminal/SKILL.md",
+      "prompt_skeleton": "Found footage 2004 camcorder frame, [eerie liminal space or colossal shadowed entity], harsh direct flashlight beam cutting through thick fog, sickly fluorescent cast, uncanny unsettling atmosphere, low-res VHS compression artifacts, first-person POV",
+      "typical_toolchain": [
+        "Keyframes: Midjourney (--weird / --chaos parameters) / Flux",
+        "Video: Runway Gen-3 / Kling / Luma (morphing between keyframes for nightmare transitions)",
+        "Audio: Freesound/ElevenLabs SFX + pitched-down reverb ambience",
+        "Post: Camcorder/bodycam OSD overlay, chromatic aberration, tape glitch cuts"
+      ],
+      "top_videos": [
+        {
+          "video_id": "3_KuEc0qP7s",
+          "url": "https://www.youtube.com/watch?v=3_KuEc0qP7s",
+          "title": "You’re in a John Wick movie",
+          "views": 2400000,
+          "duration_seconds": 170,
+          "estimated_mid_usd": 8832.0,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "4fxnOR43Wzc",
+          "url": "https://www.youtube.com/watch?v=4fxnOR43Wzc",
+          "title": "You’re in Scary Movie (HALLOWEEN SPECIAL)",
+          "views": 1100000,
+          "duration_seconds": 121,
+          "estimated_mid_usd": 4048.0,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "bk9ztv8U7IQ",
+          "url": "https://www.youtube.com/watch?v=bk9ztv8U7IQ",
+          "title": "You’re not allowed to play GTA 6",
+          "views": 1000000,
+          "duration_seconds": 31,
+          "estimated_mid_usd": 84.0,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "JsVe8g5RMb4",
+          "url": "https://www.youtube.com/watch?v=JsVe8g5RMb4",
+          "title": "Jaydaddy: The Best of Action",
+          "views": 852000,
+          "duration_seconds": 486,
+          "estimated_mid_usd": 4072.56,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "J6gUwfWCXj0",
+          "url": "https://www.youtube.com/watch?v=J6gUwfWCXj0",
+          "title": "Jaydaddy: The Best of Jimmy",
+          "views": 804000,
+          "duration_seconds": 559,
+          "estimated_mid_usd": 3843.12,
+          "art_style": "surreal-horror-liminal"
+        }
+      ]
+    },
+    {
+      "channel_id": "@Brain_BotAi",
+      "channel_name": "BrainBot",
+      "channel_url": "https://www.youtube.com/@Brain_BotAi",
+      "subscribers": 260000,
+      "language": "hi",
+      "language_tier": "tier3_regional",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 7572300,
+      "avg_views_per_video": 504820,
+      "hits_500k_count": 6,
+      "hit_rate_500k_pct": 40.0,
+      "median_duration_minutes": 46.0,
+      "est_recent_revenue_low_usd": 8404.13,
+      "est_recent_revenue_mid_usd": 16278.29,
+      "est_recent_revenue_high_usd": 30209.52,
+      "avg_revenue_per_video_usd": 1085.22,
+      "est_monthly_revenue_usd": 2034.79,
+      "dominant_art_style": "historical-epic-documentary",
+      "dominant_art_style_label": "Historical Epic & Documentary POV",
+      "style_consistency_pct": 100.0,
+      "content_type": "AI Historical / Documentary Epics (10m+)",
+      "replication_formula": "Narrate immersive ancient history or 'POV: Day in the Life' documentaries at 10–30m length to capture high educational/documentary RPM.",
+      "booming_status": "dormant",
+      "booming_score": 1.6,
+      "latest_known_upload": "20260212",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-historical-epic-documentary/SKILL.md",
+      "prompt_skeleton": "First-person POV documentary film still, [walking through bustling Ancient Rome market in 110 AD], historically accurate wool tunics and sandstone stalls, dusty golden Mediterranean sunlight, naturalistic skin and fabric textures, 35mm documentary realism, candid unposed crowd",
+      "typical_toolchain": [
+        "Research & Script: Historical accuracy pass + beat-by-beat visual shot list",
+        "Keyframes: Midjourney v6.1 / Flux.1 Pro (period-accurate costume & architecture prompts)",
+        "Video: Kling / Veo / Sora / Runway (first-person POV motion prompts)",
+        "Voice & Sound: ElevenLabs documentary voice + layered ambient crowd/nature stems"
+      ],
+      "top_videos": [
+        {
+          "video_id": "QgLTqscd4SA",
+          "url": "https://www.youtube.com/watch?v=QgLTqscd4SA",
+          "title": "All Governor General & Viceroys ONE SHOT || सभी गवर्नर-जनरल और वायसराय ||  #modernhistory #aihistory",
+          "views": 2000000,
+          "duration_seconds": 5837,
+          "estimated_mid_usd": 4300.0,
+          "art_style": "historical-epic-documentary"
+        },
+        {
+          "video_id": "ZLlWFt_Cv78",
+          "url": "https://www.youtube.com/watch?v=ZLlWFt_Cv78",
+          "title": "Complete Mughal Empire One Shot || पूरा मुगल काल || History For UPSC/SSC #aihistory #ai #viral",
+          "views": 1300000,
+          "duration_seconds": 3824,
+          "estimated_mid_usd": 2795.0,
+          "art_style": "historical-epic-documentary"
+        },
+        {
+          "video_id": "Q3fXAEUuN5w",
+          "url": "https://www.youtube.com/watch?v=Q3fXAEUuN5w",
+          "title": "Complete Medieval India History ONE SHOT || मध्यकालीन भारत का इतिहास | Ai Movie #historyofindia",
+          "views": 909000,
+          "duration_seconds": 10500,
+          "estimated_mid_usd": 1954.35,
+          "art_style": "historical-epic-documentary"
+        },
+        {
+          "video_id": "BTKHsXvS_Q4",
+          "url": "https://www.youtube.com/watch?v=BTKHsXvS_Q4",
+          "title": "Complete Delhi Sultanate One Shot || Ai Movie || पूरा दिल्ली सल्तनत काल एक ही विडिओ में ! #historyai",
+          "views": 871000,
+          "duration_seconds": 2762,
+          "estimated_mid_usd": 1872.65,
+          "art_style": "historical-epic-documentary"
+        },
+        {
+          "video_id": "-XXU5_LZnoM",
+          "url": "https://www.youtube.com/watch?v=-XXU5_LZnoM",
+          "title": "गांधी जी के सभी आंदोलन एक ही बार मे ONE SHOT || Complete Gandhian Movements || Ai Modern History",
+          "views": 618000,
+          "duration_seconds": 3511,
+          "estimated_mid_usd": 1328.7,
+          "art_style": "historical-epic-documentary"
+        }
+      ]
+    },
+    {
+      "channel_id": "@andrew_permikin",
+      "channel_name": "Andrew Permikin",
+      "channel_url": "https://www.youtube.com/@andrew_permikin",
+      "subscribers": 16700,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 902423,
+      "avg_views_per_video": 60161,
+      "hits_500k_count": 1,
+      "hit_rate_500k_pct": 6.7,
+      "median_duration_minutes": 12.2,
+      "est_recent_revenue_low_usd": 2212.0,
+      "est_recent_revenue_mid_usd": 4298.21,
+      "est_recent_revenue_high_usd": 7975.98,
+      "avg_revenue_per_video_usd": 286.55,
+      "est_monthly_revenue_usd": 1074.55,
+      "dominant_art_style": "surreal-horror-liminal",
+      "dominant_art_style_label": "Surreal Horror & Liminal Spaces",
+      "style_consistency_pct": 100.0,
+      "content_type": "AI Surreal Horror / Found Footage (3–12m)",
+      "replication_formula": "Combine eerie found-footage/analog-horror aesthetics with slow-burn dread and 8m+ pacing for strong retention and high like-to-view engagement.",
+      "booming_status": "growing",
+      "booming_score": 1.4,
+      "latest_known_upload": "20260902",
+      "detected_tools": [
+        "Kling AI",
+        "Midjourney",
+        "Suno / Udio"
+      ],
+      "re_skill_path": ".agents/skills/re-style-surreal-horror-liminal/SKILL.md",
+      "prompt_skeleton": "Found footage 2004 camcorder frame, [eerie liminal space or colossal shadowed entity], harsh direct flashlight beam cutting through thick fog, sickly fluorescent cast, uncanny unsettling atmosphere, low-res VHS compression artifacts, first-person POV",
+      "typical_toolchain": [
+        "Keyframes: Midjourney (--weird / --chaos parameters) / Flux",
+        "Video: Runway Gen-3 / Kling / Luma (morphing between keyframes for nightmare transitions)",
+        "Audio: Freesound/ElevenLabs SFX + pitched-down reverb ambience",
+        "Post: Camcorder/bodycam OSD overlay, chromatic aberration, tape glitch cuts"
+      ],
+      "top_videos": [
+        {
+          "video_id": "odUiyPKVOOQ",
+          "url": "https://www.youtube.com/watch?v=odUiyPKVOOQ",
+          "title": "MARCO POLO | Short AI movie| Higgsfield Film Festival",
+          "views": 749000,
+          "duration_seconds": 631,
+          "estimated_mid_usd": 3580.22,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "L6FWRiXJ63A",
+          "url": "https://www.youtube.com/watch?v=L6FWRiXJ63A",
+          "title": "How to create a free cartoon using neural networks? A complete guide.",
+          "views": 78000,
+          "duration_seconds": 1055,
+          "estimated_mid_usd": 372.84,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "8P6jAkSi42g",
+          "url": "https://www.youtube.com/watch?v=8P6jAkSi42g",
+          "title": "How I Made the AI Film MARCO POLO for the Higgsfield Festival and Monetized It (FULL BREAKDOWN)",
+          "views": 48000,
+          "duration_seconds": 733,
+          "estimated_mid_usd": 229.44,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "DpbEpQ29cb4",
+          "url": "https://www.youtube.com/watch?v=DpbEpQ29cb4",
+          "title": "REVE AI - The Best Free AI Image Editor",
+          "views": 6700,
+          "duration_seconds": 806,
+          "estimated_mid_usd": 32.03,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "mShzL0kyCFM",
+          "url": "https://www.youtube.com/watch?v=mShzL0kyCFM",
+          "title": "Did the new Seedream 4.0 destroy Nano Banana? 🍌 AI Photoshop comparison",
+          "views": 3400,
+          "duration_seconds": 1190,
+          "estimated_mid_usd": 16.25,
+          "art_style": "surreal-horror-liminal"
+        }
+      ]
+    },
+    {
+      "channel_id": "@digidoc.studio",
+      "channel_name": "Dair",
+      "channel_url": "https://www.youtube.com/@digidoc.studio",
+      "subscribers": 13600,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 2732191,
+      "avg_views_per_video": 182146,
+      "hits_500k_count": 2,
+      "hit_rate_500k_pct": 13.3,
+      "median_duration_minutes": 4.5,
+      "est_recent_revenue_low_usd": 7172.16,
+      "est_recent_revenue_mid_usd": 13933.08,
+      "est_recent_revenue_high_usd": 25856.16,
+      "avg_revenue_per_video_usd": 928.87,
+      "est_monthly_revenue_usd": 1741.63,
+      "dominant_art_style": "cyberpunk-sci-fi",
+      "dominant_art_style_label": "Cyberpunk & Sci-Fi Futurism",
+      "style_consistency_pct": 66.7,
+      "content_type": "Cinematic AI Micro-Short Films (2–8m)",
+      "replication_formula": "Publish high-polish 3–6 min narrative AI short films centered on one bold 'What If' premise with festival-grade sound design.",
+      "booming_status": "growing",
+      "booming_score": 1.0,
+      "latest_known_upload": "20260701",
+      "detected_tools": [
+        "Seedance"
+      ],
+      "re_skill_path": ".agents/skills/re-style-cyberpunk-sci-fi/SKILL.md",
+      "prompt_skeleton": "Cinematic cyberpunk sci-fi film still, [android/explorer in futuristic techwear], [colossal rain-soaked neon megacity or orbital station], volumetric holographic fog, cyan and amber neon reflections, anamorphic lens flare, Blade Runner 2049 cinematography",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6.1 / Flux.1 Dev+Pro (architectural & sci-fi precision)",
+        "Video: Sora / Veo / Kling / Runway Gen-3 Alpha Turbo",
+        "Audio: Suno/Udio cyberpunk score + ElevenLabs + sci-fi SFX pack",
+        "Post: DaVinci Resolve halation + optical flare + subtle glitch transitions"
+      ],
+      "top_videos": [
+        {
+          "video_id": "rk-qiHH41Ns",
+          "url": "https://www.youtube.com/watch?v=rk-qiHH41Ns",
+          "title": "GOOD BOY (2026) | Post-Apocalyptic AI Horror Film",
+          "views": 1700000,
+          "duration_seconds": 3076,
+          "estimated_mid_usd": 8126.0,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "q98WM0Gta0A",
+          "url": "https://www.youtube.com/watch?v=q98WM0Gta0A",
+          "title": "JACKPOT (2026) | Sci-Fi Comedy AI Short Film",
+          "views": 1000000,
+          "duration_seconds": 776,
+          "estimated_mid_usd": 5690.0,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "_F576ZXrrk4",
+          "url": "https://www.youtube.com/watch?v=_F576ZXrrk4",
+          "title": "LAST SIGNAL. EP.1 | AI Zombie Horror Series",
+          "views": 5300,
+          "duration_seconds": 152,
+          "estimated_mid_usd": 19.5,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "kJXRkbxlIIg",
+          "url": "https://www.youtube.com/watch?v=kJXRkbxlIIg",
+          "title": "GOOD BOY | Official Clip (2026)",
+          "views": 4400,
+          "duration_seconds": 41,
+          "estimated_mid_usd": 0.44,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "H8EccLPnn1o",
+          "url": "https://www.youtube.com/watch?v=H8EccLPnn1o",
+          "title": "LAST SIGNAL. EP.2 | Post-Apocalyptic AI Series",
+          "views": 4200,
+          "duration_seconds": 409,
+          "estimated_mid_usd": 18.4,
+          "art_style": "cyberpunk-sci-fi"
+        }
+      ]
+    },
+    {
+      "channel_id": "@Hasbroki",
+      "channel_name": "Hasbroki",
+      "channel_url": "https://www.youtube.com/@Hasbroki",
+      "subscribers": 2230,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 2,
+      "total_recent_views": 735600,
+      "avg_views_per_video": 367800,
+      "hits_500k_count": 1,
+      "hit_rate_500k_pct": 50.0,
+      "median_duration_minutes": 6.4,
+      "est_recent_revenue_low_usd": 1649.37,
+      "est_recent_revenue_mid_usd": 3210.78,
+      "est_recent_revenue_high_usd": 5952.41,
+      "avg_revenue_per_video_usd": 1605.39,
+      "est_monthly_revenue_usd": 802.69,
+      "dominant_art_style": "retro-80s-vhs-synthwave",
+      "dominant_art_style_label": "Retro 80s / VHS / Synthwave",
+      "style_consistency_pct": 50.0,
+      "content_type": "Cinematic AI Micro-Short Films (2–8m)",
+      "replication_formula": "Publish high-polish 3–6 min narrative AI short films centered on one bold 'What If' premise with festival-grade sound design.",
+      "booming_status": "growing",
+      "booming_score": 1.0,
+      "latest_known_upload": "20260914",
+      "detected_tools": [
+        "Seedance"
+      ],
+      "re_skill_path": ".agents/skills/re-style-retro-80s-vhs-synthwave/SKILL.md",
+      "prompt_skeleton": "[1950s Super Panavision 70 film still / 1986 VHS commercial frame], [reimagined modern pop-culture subject], period-accurate practical costumes and set design, [Technicolor / studio tungsten] lighting, authentic optical grain, slight lens softness, vintage color science",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6 ('1950s Super Panavision 70' / '1984 VHS screenshot')",
+        "Video: Runway Gen-3 / Kling / Hailuo / Sora",
+        "Audio: ElevenLabs (vintage narrator) + EQ/tape-saturation filter + Suno retro track",
+        "Post: NTSC-RS / After Effects VHS plugin for authentic analog signal degradation"
+      ],
+      "top_videos": [
+        {
+          "video_id": "KQ9BvfMwXYQ",
+          "url": "https://www.youtube.com/watch?v=KQ9BvfMwXYQ",
+          "title": "OTTO |  Higgsfield Global Film Festival | AI Short Film",
+          "views": 733000,
+          "duration_seconds": 385,
+          "estimated_mid_usd": 3210.54,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "B_FNYniiE2w",
+          "url": "https://www.youtube.com/watch?v=B_FNYniiE2w",
+          "title": "OTTO - OtherLife® Commercial | AI Short Film x Higgsfield Global Film Festival",
+          "views": 2600,
+          "duration_seconds": 20,
+          "estimated_mid_usd": 0.24,
+          "art_style": "retro-80s-vhs-synthwave"
+        }
+      ]
+    },
+    {
+      "channel_id": "@WaltersPuppetBox",
+      "channel_name": "Walter’s Puppet Box",
+      "channel_url": "https://www.youtube.com/@WaltersPuppetBox",
+      "subscribers": 41300,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 2885200,
+      "avg_views_per_video": 192346,
+      "hits_500k_count": 1,
+      "hit_rate_500k_pct": 6.7,
+      "median_duration_minutes": 8.6,
+      "est_recent_revenue_low_usd": 6653.34,
+      "est_recent_revenue_mid_usd": 12933.91,
+      "est_recent_revenue_high_usd": 24001.75,
+      "avg_revenue_per_video_usd": 862.26,
+      "est_monthly_revenue_usd": 1616.74,
+      "dominant_art_style": "surreal-horror-liminal",
+      "dominant_art_style_label": "Surreal Horror & Liminal Spaces",
+      "style_consistency_pct": 100.0,
+      "content_type": "AI Surreal Horror / Found Footage (3–12m)",
+      "replication_formula": "Combine eerie found-footage/analog-horror aesthetics with slow-burn dread and 8m+ pacing for strong retention and high like-to-view engagement.",
+      "booming_status": "growing",
+      "booming_score": 0.8,
+      "latest_known_upload": "20260519",
+      "detected_tools": [
+        "Google Veo",
+        "Midjourney",
+        "Suno / Udio"
+      ],
+      "re_skill_path": ".agents/skills/re-style-surreal-horror-liminal/SKILL.md",
+      "prompt_skeleton": "Found footage 2004 camcorder frame, [eerie liminal space or colossal shadowed entity], harsh direct flashlight beam cutting through thick fog, sickly fluorescent cast, uncanny unsettling atmosphere, low-res VHS compression artifacts, first-person POV",
+      "typical_toolchain": [
+        "Keyframes: Midjourney (--weird / --chaos parameters) / Flux",
+        "Video: Runway Gen-3 / Kling / Luma (morphing between keyframes for nightmare transitions)",
+        "Audio: Freesound/ElevenLabs SFX + pitched-down reverb ambience",
+        "Post: Camcorder/bodycam OSD overlay, chromatic aberration, tape glitch cuts"
+      ],
+      "top_videos": [
+        {
+          "video_id": "FgHIeDsyifw",
+          "url": "https://www.youtube.com/watch?v=FgHIeDsyifw",
+          "title": "Surreal AI Film • Where the Heart Finds Peace (4K)",
+          "views": 1700000,
+          "duration_seconds": 630,
+          "estimated_mid_usd": 8126.0,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "pXGaomytuLw",
+          "url": "https://www.youtube.com/watch?v=pXGaomytuLw",
+          "title": "Surreal AI Film • Where The Soul Rests In The Mountains (4K)",
+          "views": 464000,
+          "duration_seconds": 436,
+          "estimated_mid_usd": 1707.52,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "TBNzsjrG6Vs",
+          "url": "https://www.youtube.com/watch?v=TBNzsjrG6Vs",
+          "title": "Surreal AI Film • Leave a Little Light On (4K)",
+          "views": 262000,
+          "duration_seconds": 669,
+          "estimated_mid_usd": 1252.36,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "Kv__yQVSqx0",
+          "url": "https://www.youtube.com/watch?v=Kv__yQVSqx0",
+          "title": "Surreal AI Film • The Light Beyond The Familiar (4K)",
+          "views": 136000,
+          "duration_seconds": 408,
+          "estimated_mid_usd": 500.48,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "QzGRerr9zYY",
+          "url": "https://www.youtube.com/watch?v=QzGRerr9zYY",
+          "title": "Surreal AI Film • A Town That Forgot to Hurry (4K)",
+          "views": 71000,
+          "duration_seconds": 434,
+          "estimated_mid_usd": 261.28,
+          "art_style": "surreal-horror-liminal"
+        }
+      ]
+    },
+    {
+      "channel_id": "@AmaraPictures",
+      "channel_name": "Amara Pictures",
+      "channel_url": "https://www.youtube.com/@AmaraPictures",
+      "subscribers": 7250,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 1,
+      "total_recent_views": 2600000,
+      "avg_views_per_video": 2600000,
+      "hits_500k_count": 1,
+      "hit_rate_500k_pct": 100.0,
+      "median_duration_minutes": 3.0,
+      "est_recent_revenue_low_usd": 5850.0,
+      "est_recent_revenue_mid_usd": 11388.0,
+      "est_recent_revenue_high_usd": 21112.0,
+      "avg_revenue_per_video_usd": 11388.0,
+      "est_monthly_revenue_usd": 632.67,
+      "dominant_art_style": "cyberpunk-sci-fi",
+      "dominant_art_style_label": "Cyberpunk & Sci-Fi Futurism",
+      "style_consistency_pct": 100.0,
+      "content_type": "Cinematic AI Micro-Short Films (2–8m)",
+      "replication_formula": "Publish high-polish 3–6 min narrative AI short films centered on one bold 'What If' premise with festival-grade sound design.",
+      "booming_status": "dormant",
+      "booming_score": 0.3,
+      "latest_known_upload": "20221127",
+      "detected_tools": [
+        "ComfyUI / Stable Diffusion",
+        "Midjourney"
+      ],
+      "re_skill_path": ".agents/skills/re-style-cyberpunk-sci-fi/SKILL.md",
+      "prompt_skeleton": "Cinematic cyberpunk sci-fi film still, [android/explorer in futuristic techwear], [colossal rain-soaked neon megacity or orbital station], volumetric holographic fog, cyan and amber neon reflections, anamorphic lens flare, Blade Runner 2049 cinematography",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6.1 / Flux.1 Dev+Pro (architectural & sci-fi precision)",
+        "Video: Sora / Veo / Kling / Runway Gen-3 Alpha Turbo",
+        "Audio: Suno/Udio cyberpunk score + ElevenLabs + sci-fi SFX pack",
+        "Post: DaVinci Resolve halation + optical flare + subtle glitch transitions"
+      ],
+      "top_videos": [
+        {
+          "video_id": "-UBaW1OIgTo",
+          "url": "https://www.youtube.com/watch?v=-UBaW1OIgTo",
+          "title": "THE FUTURE OF HUMANITY: A.I Predicts 400 Years In 3 Minutes (4K)",
+          "views": 2600000,
+          "duration_seconds": 180,
+          "estimated_mid_usd": 11388.0,
+          "art_style": "cyberpunk-sci-fi"
+        }
+      ]
+    },
+    {
+      "channel_id": "@iichnizza",
+      "channel_name": "ИИчница | Нейросети и ИИ",
+      "channel_url": "https://www.youtube.com/@iichnizza",
+      "subscribers": 7070,
+      "language": "ru",
+      "language_tier": "tier2_global",
+      "recent_videos_analyzed": 8,
+      "total_recent_views": 510881,
+      "avg_views_per_video": 63860,
+      "hits_500k_count": 1,
+      "hit_rate_500k_pct": 12.5,
+      "median_duration_minutes": 1.0,
+      "est_recent_revenue_low_usd": 566.0,
+      "est_recent_revenue_mid_usd": 1101.42,
+      "est_recent_revenue_high_usd": 2044.78,
+      "avg_revenue_per_video_usd": 137.68,
+      "est_monthly_revenue_usd": 275.36,
+      "dominant_art_style": "anime-ghibli",
+      "dominant_art_style_label": "Anime & Studio Ghibli",
+      "style_consistency_pct": 62.5,
+      "content_type": "Cinematic AI Micro-Short Films (2–8m)",
+      "replication_formula": "Publish high-polish 3–6 min narrative AI short films centered on one bold 'What If' premise with festival-grade sound design.",
+      "booming_status": "dormant",
+      "booming_score": 0.3,
+      "latest_known_upload": "20260907",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-anime-ghibli/SKILL.md",
+      "prompt_skeleton": "2D Japanese anime film still, [Studio Ghibli painterly / modern MAPPA sakuga] style, [character design + dynamic pose], [detailed hand-painted background], dramatic cel shading, volumetric sunlight, crisp linework, 1990s/modern anime aesthetic",
+      "typical_toolchain": [
+        "Keyframes: Niji 6 (Midjourney) / Pony/Illustrious SDXL / Flux Anime LoRAs",
+        "Video: Kling AI (anime mode), Vidu, Hailuo, Runway, AnimateDiff/ComfyUI",
+        "Post: Frame-rate decimation to 12fps/15fps + After Effects glow/shake/impact frames"
+      ],
+      "top_videos": [
+        {
+          "video_id": "Gy93gzllD4I",
+          "url": "https://www.youtube.com/watch?v=Gy93gzllD4I",
+          "title": "The Next Shift | AI Short Film | #SpecialForAAIFF",
+          "views": 509000,
+          "duration_seconds": 185,
+          "estimated_mid_usd": 1099.44,
+          "art_style": "anime-ghibli"
+        },
+        {
+          "video_id": "7W2dzsIEfCg",
+          "url": "https://www.youtube.com/watch?v=7W2dzsIEfCg",
+          "title": "Screenlife | AI Short Film",
+          "views": 705,
+          "duration_seconds": 81,
+          "estimated_mid_usd": 1.52,
+          "art_style": "anime-ghibli"
+        },
+        {
+          "video_id": "GA8h-SH_4aA",
+          "url": "https://www.youtube.com/watch?v=GA8h-SH_4aA",
+          "title": "A scene from a future movie | Made in @openart_ai",
+          "views": 351,
+          "duration_seconds": 41,
+          "estimated_mid_usd": 0.02,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "v1r61HSZdoA",
+          "url": "https://www.youtube.com/watch?v=v1r61HSZdoA",
+          "title": "Герои мультфильмов Nickelodeon смотрят себя по телевизору",
+          "views": 266,
+          "duration_seconds": 30,
+          "estimated_mid_usd": 0.01,
+          "art_style": "anime-ghibli"
+        },
+        {
+          "video_id": "ztIXry9wO6k",
+          "url": "https://www.youtube.com/watch?v=ztIXry9wO6k",
+          "title": "Скринлайф | Короткометражный ИИ-фильм",
+          "views": 192,
+          "duration_seconds": 80,
+          "estimated_mid_usd": 0.41,
+          "art_style": "anime-ghibli"
+        }
+      ]
+    },
+    {
+      "channel_id": "@WardenCinematics",
+      "channel_name": "Warden Cinematics",
+      "channel_url": "https://www.youtube.com/@WardenCinematics",
+      "subscribers": 93400,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 1277100,
+      "avg_views_per_video": 85140,
+      "hits_500k_count": 0,
+      "hit_rate_500k_pct": 0.0,
+      "median_duration_minutes": 4.0,
+      "est_recent_revenue_low_usd": 3551.41,
+      "est_recent_revenue_mid_usd": 6903.22,
+      "est_recent_revenue_high_usd": 12827.8,
+      "avg_revenue_per_video_usd": 460.21,
+      "est_monthly_revenue_usd": 383.51,
+      "dominant_art_style": "retro-80s-vhs-synthwave",
+      "dominant_art_style_label": "Retro 80s / VHS / Synthwave",
+      "style_consistency_pct": 73.3,
+      "content_type": "Serialized AI Narrative Episodes (8–25m)",
+      "replication_formula": "Produce cliffhanger-driven episodic stories (Part 1, 2, 3) in a consistent art style so viewers binge the entire playlist.",
+      "booming_status": "dormant",
+      "booming_score": 0.2,
+      "latest_known_upload": "20240518",
+      "detected_tools": [
+        "ElevenLabs",
+        "Midjourney",
+        "Runway Gen-3/4",
+        "Seedance",
+        "Suno / Udio"
+      ],
+      "re_skill_path": ".agents/skills/re-style-retro-80s-vhs-synthwave/SKILL.md",
+      "prompt_skeleton": "[1950s Super Panavision 70 film still / 1986 VHS commercial frame], [reimagined modern pop-culture subject], period-accurate practical costumes and set design, [Technicolor / studio tungsten] lighting, authentic optical grain, slight lens softness, vintage color science",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6 ('1950s Super Panavision 70' / '1984 VHS screenshot')",
+        "Video: Runway Gen-3 / Kling / Hailuo / Sora",
+        "Audio: ElevenLabs (vintage narrator) + EQ/tape-saturation filter + Suno retro track",
+        "Post: NTSC-RS / After Effects VHS plugin for authentic analog signal degradation"
+      ],
+      "top_videos": [
+        {
+          "video_id": "05X5z-UM_ZI",
+          "url": "https://www.youtube.com/watch?v=05X5z-UM_ZI",
+          "title": "STAR WARS: The Empire’s First Night on HOTH | 1960s Fan Film Episode I in 4K",
+          "views": 325000,
+          "duration_seconds": 767,
+          "estimated_mid_usd": 1995.5,
+          "art_style": "historical-epic-documentary"
+        },
+        {
+          "video_id": "9eQEqi3IfmI",
+          "url": "https://www.youtube.com/watch?v=9eQEqi3IfmI",
+          "title": "STAR WARS: The Assault on HOTH - Part 1 | 1960s Fan Film Episode III in 4K",
+          "views": 231000,
+          "duration_seconds": 758,
+          "estimated_mid_usd": 1208.13,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "rDpGLJJMG8U",
+          "url": "https://www.youtube.com/watch?v=rDpGLJJMG8U",
+          "title": "STAR WARS: The Assault on HOTH - Part 2 | 1960s Fan Film Episode 4 in 4K",
+          "views": 229000,
+          "duration_seconds": 768,
+          "estimated_mid_usd": 1197.67,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "V5xi3Usi0i8",
+          "url": "https://www.youtube.com/watch?v=V5xi3Usi0i8",
+          "title": "STAR WARS: Under Rebel Fire on HOTH | 1960s Fan Film Episode II in 4K",
+          "views": 145000,
+          "duration_seconds": 629,
+          "estimated_mid_usd": 758.35,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "ENzNs5v2hgc",
+          "url": "https://www.youtube.com/watch?v=ENzNs5v2hgc",
+          "title": "STAR WARS: The Empire Strikes Back on HOTH | 1960s Fan Film Episode 5 in 4K",
+          "views": 126000,
+          "duration_seconds": 868,
+          "estimated_mid_usd": 773.64,
+          "art_style": "historical-epic-documentary"
+        }
+      ]
+    },
+    {
+      "channel_id": "@particlepanic",
+      "channel_name": "Particle Panic",
+      "channel_url": "https://www.youtube.com/@particlepanic",
+      "subscribers": 7310,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 1113500,
+      "avg_views_per_video": 74233,
+      "hits_500k_count": 1,
+      "hit_rate_500k_pct": 6.7,
+      "median_duration_minutes": 3.9,
+      "est_recent_revenue_low_usd": 2315.84,
+      "est_recent_revenue_mid_usd": 4497.61,
+      "est_recent_revenue_high_usd": 8357.48,
+      "avg_revenue_per_video_usd": 299.84,
+      "est_monthly_revenue_usd": 249.87,
+      "dominant_art_style": "cinematic-photorealism",
+      "dominant_art_style_label": "Cinematic Photorealism",
+      "style_consistency_pct": 93.3,
+      "content_type": "Retro / Pop-Culture AI Concept Trailers (1–4m)",
+      "replication_formula": "Reimagine recognizable IP or 1950s/80s nostalgia as high-craft 90–180s concept trailers/commercials with period-accurate audio & grain.",
+      "booming_status": "dormant",
+      "booming_score": 0.1,
+      "latest_known_upload": "20241022",
+      "detected_tools": [
+        "ElevenLabs",
+        "Hailuo / MiniMax",
+        "Seedance"
+      ],
+      "re_skill_path": ".agents/skills/re-style-cinematic-photorealism/SKILL.md",
+      "prompt_skeleton": "[Shot Type + Lens e.g. 35mm anamorphic medium close-up], [Subject + wardrobe + expression], [Environment + atmospheric weather], [Lighting e.g. dramatic volumetric rim light], [Camera movement e.g. slow dolly-in], photorealistic cinema still, 24fps film grain, --ar 21:9",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6.1 / Flux.1 Pro / Imagen 3",
+        "Image-to-Video: Kling 1.6/2.0, Runway Gen-3/4, Google Veo 2/3, OpenAI Sora, Seedance",
+        "Face/Lip-Sync: LivePortrait, HeyGen, Sync Labs, Kling Lip-Sync",
+        "Post/Upscale: Topaz Video AI (4K + 24fps), DaVinci Resolve (LUT + halation + grain)"
+      ],
+      "top_videos": [
+        {
+          "video_id": "VZuMcqI9xoo",
+          "url": "https://www.youtube.com/watch?v=VZuMcqI9xoo",
+          "title": "Copernicus (2024) (Trailer) | 4K AI Short Film",
+          "views": 909000,
+          "duration_seconds": 231,
+          "estimated_mid_usd": 3654.18,
+          "art_style": "cinematic-photorealism"
+        },
+        {
+          "video_id": "BGo578sWCGw",
+          "url": "https://www.youtube.com/watch?v=BGo578sWCGw",
+          "title": "The Interview (2026) | A Seedance 2.0 Exploration | 4K AI Short Film",
+          "views": 73000,
+          "duration_seconds": 277,
+          "estimated_mid_usd": 293.46,
+          "art_style": "cinematic-photorealism"
+        },
+        {
+          "video_id": "BDHs8CJdKY0",
+          "url": "https://www.youtube.com/watch?v=BDHs8CJdKY0",
+          "title": "Riefenstahl (2024) (Trailer) | 4K AI Short Film",
+          "views": 52000,
+          "duration_seconds": 173,
+          "estimated_mid_usd": 209.04,
+          "art_style": "cinematic-photorealism"
+        },
+        {
+          "video_id": "dfludfofQGw",
+          "url": "https://www.youtube.com/watch?v=dfludfofQGw",
+          "title": "The Cinema That Never Was (2025) | 4K AI Video Essay",
+          "views": 19000,
+          "duration_seconds": 332,
+          "estimated_mid_usd": 76.38,
+          "art_style": "cinematic-photorealism"
+        },
+        {
+          "video_id": "alPFDkYlcws",
+          "url": "https://www.youtube.com/watch?v=alPFDkYlcws",
+          "title": "Céremony (2025) | 4K AI Short Film",
+          "views": 15000,
+          "duration_seconds": 618,
+          "estimated_mid_usd": 78.45,
+          "art_style": "cinematic-photorealism"
+        }
+      ]
+    },
+    {
+      "channel_id": "@BudiCine",
+      "channel_name": "BUDICINE",
+      "channel_url": "https://www.youtube.com/@BudiCine",
+      "subscribers": 5990,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 535580,
+      "avg_views_per_video": 35705,
+      "hits_500k_count": 0,
+      "hit_rate_500k_pct": 0.0,
+      "median_duration_minutes": 2.0,
+      "est_recent_revenue_low_usd": 1105.97,
+      "est_recent_revenue_mid_usd": 2147.86,
+      "est_recent_revenue_high_usd": 3991.15,
+      "avg_revenue_per_video_usd": 143.19,
+      "est_monthly_revenue_usd": 119.33,
+      "dominant_art_style": "retro-80s-vhs-synthwave",
+      "dominant_art_style_label": "Retro 80s / VHS / Synthwave",
+      "style_consistency_pct": 86.7,
+      "content_type": "Retro / Pop-Culture AI Concept Trailers (1–4m)",
+      "replication_formula": "Reimagine recognizable IP or 1950s/80s nostalgia as high-craft 90–180s concept trailers/commercials with period-accurate audio & grain.",
+      "booming_status": "dormant",
+      "booming_score": 0.1,
+      "latest_known_upload": "20240803",
+      "detected_tools": [
+        "Midjourney"
+      ],
+      "re_skill_path": ".agents/skills/re-style-retro-80s-vhs-synthwave/SKILL.md",
+      "prompt_skeleton": "[1950s Super Panavision 70 film still / 1986 VHS commercial frame], [reimagined modern pop-culture subject], period-accurate practical costumes and set design, [Technicolor / studio tungsten] lighting, authentic optical grain, slight lens softness, vintage color science",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6 ('1950s Super Panavision 70' / '1984 VHS screenshot')",
+        "Video: Runway Gen-3 / Kling / Hailuo / Sora",
+        "Audio: ElevenLabs (vintage narrator) + EQ/tape-saturation filter + Suno retro track",
+        "Post: NTSC-RS / After Effects VHS plugin for authentic analog signal degradation"
+      ],
+      "top_videos": [
+        {
+          "video_id": "_v5Y0hIBgWU",
+          "url": "https://www.youtube.com/watch?v=_v5Y0hIBgWU",
+          "title": "Dragon Ball - 1950s 80s Super Panavision 70 AI BUDICINE",
+          "views": 320000,
+          "duration_seconds": 162,
+          "estimated_mid_usd": 1286.4,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "T-wEshwhflk",
+          "url": "https://www.youtube.com/watch?v=T-wEshwhflk",
+          "title": "The Little Mermaid - 1950's Super Panavision 70 AI trailer | BUDICINE",
+          "views": 108000,
+          "duration_seconds": 123,
+          "estimated_mid_usd": 434.16,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "4rxForO0qUw",
+          "url": "https://www.youtube.com/watch?v=4rxForO0qUw",
+          "title": "Xmen - 1950's Super Panavision 70 | Budicine",
+          "views": 24000,
+          "duration_seconds": 121,
+          "estimated_mid_usd": 96.48,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "u6p3y7dHP2M",
+          "url": "https://www.youtube.com/watch?v=u6p3y7dHP2M",
+          "title": "Sailor Moon AI live action Super Panavision | The Beginning",
+          "views": 22000,
+          "duration_seconds": 241,
+          "estimated_mid_usd": 88.44,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "HObiOFpqwLE",
+          "url": "https://www.youtube.com/watch?v=HObiOFpqwLE",
+          "title": "Sailor Mars Transformation AI Live Action | BudiCine x  ⁨@SkyReels_AI",
+          "views": 21000,
+          "duration_seconds": 85,
+          "estimated_mid_usd": 84.42,
+          "art_style": "cinematic-photorealism"
+        }
+      ]
+    },
+    {
+      "channel_id": "@AI_Film_Forge",
+      "channel_name": "A.I. Film Forge",
+      "channel_url": "https://www.youtube.com/@AI_Film_Forge",
+      "subscribers": 34300,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 522300,
+      "avg_views_per_video": 34820,
+      "hits_500k_count": 0,
+      "hit_rate_500k_pct": 0.0,
+      "median_duration_minutes": 1.9,
+      "est_recent_revenue_low_usd": 1063.61,
+      "est_recent_revenue_mid_usd": 2066.49,
+      "est_recent_revenue_high_usd": 3839.18,
+      "avg_revenue_per_video_usd": 137.77,
+      "est_monthly_revenue_usd": 114.81,
+      "dominant_art_style": "retro-80s-vhs-synthwave",
+      "dominant_art_style_label": "Retro 80s / VHS / Synthwave",
+      "style_consistency_pct": 66.7,
+      "content_type": "Retro / Pop-Culture AI Concept Trailers (1–4m)",
+      "replication_formula": "Reimagine recognizable IP or 1950s/80s nostalgia as high-craft 90–180s concept trailers/commercials with period-accurate audio & grain.",
+      "booming_status": "dormant",
+      "booming_score": 0.1,
+      "latest_known_upload": "20240911",
+      "detected_tools": [
+        "Midjourney",
+        "Runway Gen-3/4"
+      ],
+      "re_skill_path": ".agents/skills/re-style-retro-80s-vhs-synthwave/SKILL.md",
+      "prompt_skeleton": "[1950s Super Panavision 70 film still / 1986 VHS commercial frame], [reimagined modern pop-culture subject], period-accurate practical costumes and set design, [Technicolor / studio tungsten] lighting, authentic optical grain, slight lens softness, vintage color science",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6 ('1950s Super Panavision 70' / '1984 VHS screenshot')",
+        "Video: Runway Gen-3 / Kling / Hailuo / Sora",
+        "Audio: ElevenLabs (vintage narrator) + EQ/tape-saturation filter + Suno retro track",
+        "Post: NTSC-RS / After Effects VHS plugin for authentic analog signal degradation"
+      ],
+      "top_videos": [
+        {
+          "video_id": "b2qxDUedzpw",
+          "url": "https://www.youtube.com/watch?v=b2qxDUedzpw",
+          "title": "I Dream of Jeannie as a 1980s Urban Dark Fantasy Noir - Super Panavision 70",
+          "views": 105000,
+          "duration_seconds": 143,
+          "estimated_mid_usd": 422.1,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "OkRqDe4uC6A",
+          "url": "https://www.youtube.com/watch?v=OkRqDe4uC6A",
+          "title": "The Jetsons as a Dark Sci Fi Horror - Retro Futurism",
+          "views": 85000,
+          "duration_seconds": 92,
+          "estimated_mid_usd": 341.7,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "_0mGpkduaHY",
+          "url": "https://www.youtube.com/watch?v=_0mGpkduaHY",
+          "title": "Buck Rogers as a 1980s Dark Sci Fi Fantasy - Super Panavision 70",
+          "views": 84000,
+          "duration_seconds": 128,
+          "estimated_mid_usd": 337.68,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "QrvUCQ5mkt4",
+          "url": "https://www.youtube.com/watch?v=QrvUCQ5mkt4",
+          "title": "Friends as a 1970s Grindhouse Horror - Super Panavision 70",
+          "views": 71000,
+          "duration_seconds": 113,
+          "estimated_mid_usd": 285.42,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "a0L-IdD3z6c",
+          "url": "https://www.youtube.com/watch?v=a0L-IdD3z6c",
+          "title": "Thundarr the Barbarian Dark Fantasy A.I. Movie pt.1",
+          "views": 63000,
+          "duration_seconds": 157,
+          "estimated_mid_usd": 242.55,
+          "art_style": "dark-fantasy-gothic"
+        }
+      ]
+    },
+    {
+      "channel_id": "@Modern-Life-Studio",
+      "channel_name": "Modern Life Studio",
+      "channel_url": "https://www.youtube.com/@Modern-Life-Studio",
+      "subscribers": 28500,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 375400,
+      "avg_views_per_video": 25026,
+      "hits_500k_count": 0,
+      "hit_rate_500k_pct": 0.0,
+      "median_duration_minutes": 2.8,
+      "est_recent_revenue_low_usd": 860.09,
+      "est_recent_revenue_mid_usd": 1673.87,
+      "est_recent_revenue_high_usd": 3103.59,
+      "avg_revenue_per_video_usd": 111.59,
+      "est_monthly_revenue_usd": 92.99,
+      "dominant_art_style": "cyberpunk-sci-fi",
+      "dominant_art_style_label": "Cyberpunk & Sci-Fi Futurism",
+      "style_consistency_pct": 93.3,
+      "content_type": "Cinematic AI Micro-Short Films (2–8m)",
+      "replication_formula": "Publish high-polish 3–6 min narrative AI short films centered on one bold 'What If' premise with festival-grade sound design.",
+      "booming_status": "dormant",
+      "booming_score": 0.0,
+      "latest_known_upload": "20251008",
+      "detected_tools": [
+        "Google Veo",
+        "Midjourney",
+        "Runway Gen-3/4"
+      ],
+      "re_skill_path": ".agents/skills/re-style-cyberpunk-sci-fi/SKILL.md",
+      "prompt_skeleton": "Cinematic cyberpunk sci-fi film still, [android/explorer in futuristic techwear], [colossal rain-soaked neon megacity or orbital station], volumetric holographic fog, cyan and amber neon reflections, anamorphic lens flare, Blade Runner 2049 cinematography",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6.1 / Flux.1 Dev+Pro (architectural & sci-fi precision)",
+        "Video: Sora / Veo / Kling / Runway Gen-3 Alpha Turbo",
+        "Audio: Suno/Udio cyberpunk score + ElevenLabs + sci-fi SFX pack",
+        "Post: DaVinci Resolve halation + optical flare + subtle glitch transitions"
+      ],
+      "top_videos": [
+        {
+          "video_id": "tytFh3O_Gqc",
+          "url": "https://www.youtube.com/watch?v=tytFh3O_Gqc",
+          "title": "New York at Sunset: The City 500 Years Later",
+          "views": 189000,
+          "duration_seconds": 199,
+          "estimated_mid_usd": 827.82,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "blA0p8tJb3I",
+          "url": "https://www.youtube.com/watch?v=blA0p8tJb3I",
+          "title": "Future City 2055: Top 30 Futuristic Cities — 30 Years From Now | Sci-fi AI Short Film (4K)",
+          "views": 28000,
+          "duration_seconds": 178,
+          "estimated_mid_usd": 122.64,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "1J_lJX-tpZ0",
+          "url": "https://www.youtube.com/watch?v=1J_lJX-tpZ0",
+          "title": "Future Cities Compilation 4: The Most Breathtaking AI Megacities (4K)",
+          "views": 25000,
+          "duration_seconds": 549,
+          "estimated_mid_usd": 142.25,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "tLlU26y3cw4",
+          "url": "https://www.youtube.com/watch?v=tLlU26y3cw4",
+          "title": "Budapest in 2526 - Future Sci-fi City (4K)",
+          "views": 20000,
+          "duration_seconds": 135,
+          "estimated_mid_usd": 87.6,
+          "art_style": "cyberpunk-sci-fi"
+        },
+        {
+          "video_id": "kqUUG1bKNoE",
+          "url": "https://www.youtube.com/watch?v=kqUUG1bKNoE",
+          "title": "Future City | What a Paradise Smart City Looks Like in Year 3000 | Sci-Fi AI Short Film (4K)",
+          "views": 17000,
+          "duration_seconds": 259,
+          "estimated_mid_usd": 74.46,
+          "art_style": "cyberpunk-sci-fi"
+        }
+      ]
+    },
+    {
+      "channel_id": "@AILostMedia",
+      "channel_name": "AI Lost Media",
+      "channel_url": "https://www.youtube.com/@AILostMedia",
+      "subscribers": 28800,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 278800,
+      "avg_views_per_video": 18586,
+      "hits_500k_count": 0,
+      "hit_rate_500k_pct": 0.0,
+      "median_duration_minutes": 2.0,
+      "est_recent_revenue_low_usd": 544.79,
+      "est_recent_revenue_mid_usd": 1060.28,
+      "est_recent_revenue_high_usd": 1968.26,
+      "avg_revenue_per_video_usd": 70.69,
+      "est_monthly_revenue_usd": 58.9,
+      "dominant_art_style": "surreal-horror-liminal",
+      "dominant_art_style_label": "Surreal Horror & Liminal Spaces",
+      "style_consistency_pct": 66.7,
+      "content_type": "Retro / Pop-Culture AI Concept Trailers (1–4m)",
+      "replication_formula": "Reimagine recognizable IP or 1950s/80s nostalgia as high-craft 90–180s concept trailers/commercials with period-accurate audio & grain.",
+      "booming_status": "dormant",
+      "booming_score": 0.0,
+      "latest_known_upload": "20230503",
+      "detected_tools": [
+        "Luma Dream Machine",
+        "Midjourney",
+        "OpenAI Sora",
+        "Runway Gen-3/4"
+      ],
+      "re_skill_path": ".agents/skills/re-style-surreal-horror-liminal/SKILL.md",
+      "prompt_skeleton": "Found footage 2004 camcorder frame, [eerie liminal space or colossal shadowed entity], harsh direct flashlight beam cutting through thick fog, sickly fluorescent cast, uncanny unsettling atmosphere, low-res VHS compression artifacts, first-person POV",
+      "typical_toolchain": [
+        "Keyframes: Midjourney (--weird / --chaos parameters) / Flux",
+        "Video: Runway Gen-3 / Kling / Luma (morphing between keyframes for nightmare transitions)",
+        "Audio: Freesound/ElevenLabs SFX + pitched-down reverb ambience",
+        "Post: Camcorder/bodycam OSD overlay, chromatic aberration, tape glitch cuts"
+      ],
+      "top_videos": [
+        {
+          "video_id": "DWxwweN6vj4",
+          "url": "https://www.youtube.com/watch?v=DWxwweN6vj4",
+          "title": "Asking AI to Create More Biblically Accurate Angels",
+          "views": 68000,
+          "duration_seconds": 82,
+          "estimated_mid_usd": 250.24,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "j5SzZLl_eyY",
+          "url": "https://www.youtube.com/watch?v=j5SzZLl_eyY",
+          "title": "Asking AI to Create More Biblically Accurate Angels Again",
+          "views": 41000,
+          "duration_seconds": 83,
+          "estimated_mid_usd": 150.88,
+          "art_style": "surreal-horror-liminal"
+        },
+        {
+          "video_id": "WeU7MNNuNYk",
+          "url": "https://www.youtube.com/watch?v=WeU7MNNuNYk",
+          "title": "Asking AI To Create Jesus Skateboarding",
+          "views": 34000,
+          "duration_seconds": 140,
+          "estimated_mid_usd": 160.82,
+          "art_style": "historical-epic-documentary"
+        },
+        {
+          "video_id": "V5fYUklm3Uc",
+          "url": "https://www.youtube.com/watch?v=V5fYUklm3Uc",
+          "title": "Eldritch-Os | AI Generated Cereal Commercial",
+          "views": 24000,
+          "duration_seconds": 136,
+          "estimated_mid_usd": 92.4,
+          "art_style": "dark-fantasy-gothic"
+        },
+        {
+          "video_id": "Yw6kfB4ctwg",
+          "url": "https://www.youtube.com/watch?v=Yw6kfB4ctwg",
+          "title": "Ice Cream Monsters! | AI Generated Commercial",
+          "views": 19000,
+          "duration_seconds": 183,
+          "estimated_mid_usd": 76.38,
+          "art_style": "retro-80s-vhs-synthwave"
+        }
+      ]
+    },
+    {
+      "channel_id": "@sahixd",
+      "channel_name": "Sahid SK",
+      "channel_url": "https://www.youtube.com/@sahixd",
+      "subscribers": 2420,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 706898,
+      "avg_views_per_video": 47126,
+      "hits_500k_count": 1,
+      "hit_rate_500k_pct": 6.7,
+      "median_duration_minutes": 1.1,
+      "est_recent_revenue_low_usd": 51.48,
+      "est_recent_revenue_mid_usd": 101.88,
+      "est_recent_revenue_high_usd": 190.02,
+      "avg_revenue_per_video_usd": 6.79,
+      "est_monthly_revenue_usd": 25.47,
+      "dominant_art_style": "retro-80s-vhs-synthwave",
+      "dominant_art_style_label": "Retro 80s / VHS / Synthwave",
+      "style_consistency_pct": 80.0,
+      "content_type": "Retro / Pop-Culture AI Concept Trailers (1–4m)",
+      "replication_formula": "Reimagine recognizable IP or 1950s/80s nostalgia as high-craft 90–180s concept trailers/commercials with period-accurate audio & grain.",
+      "booming_status": "dormant",
+      "booming_score": 0.0,
+      "latest_known_upload": "20261006",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-retro-80s-vhs-synthwave/SKILL.md",
+      "prompt_skeleton": "[1950s Super Panavision 70 film still / 1986 VHS commercial frame], [reimagined modern pop-culture subject], period-accurate practical costumes and set design, [Technicolor / studio tungsten] lighting, authentic optical grain, slight lens softness, vintage color science",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6 ('1950s Super Panavision 70' / '1984 VHS screenshot')",
+        "Video: Runway Gen-3 / Kling / Hailuo / Sora",
+        "Audio: ElevenLabs (vintage narrator) + EQ/tape-saturation filter + Suno retro track",
+        "Post: NTSC-RS / After Effects VHS plugin for authentic analog signal degradation"
+      ],
+      "top_videos": [
+        {
+          "video_id": "QnP4IKSgecA",
+          "url": "https://www.youtube.com/watch?v=QnP4IKSgecA",
+          "title": "Reimagining Sholay as an 80s Sitcom Show | AI Parody",
+          "views": 693000,
+          "duration_seconds": 30,
+          "estimated_mid_usd": 63.76,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "Gqq8PK5wUmE",
+          "url": "https://www.youtube.com/watch?v=Gqq8PK5wUmE",
+          "title": "Saving People in Game of Thrones! | AI Parody",
+          "views": 3900,
+          "duration_seconds": 72,
+          "estimated_mid_usd": 15.68,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "py0dUXNTAcc",
+          "url": "https://www.youtube.com/watch?v=py0dUXNTAcc",
+          "title": "Hari Potdar and the Philosopher's Stone | Indian Harry Potter Parody",
+          "views": 3200,
+          "duration_seconds": 119,
+          "estimated_mid_usd": 12.86,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "e5VCDnlZx1I",
+          "url": "https://www.youtube.com/watch?v=e5VCDnlZx1I",
+          "title": "The iPhone Duo Craze Is Real! | AI Parody",
+          "views": 2100,
+          "duration_seconds": 44,
+          "estimated_mid_usd": 0.19,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "0Nhom4_7NVw",
+          "url": "https://www.youtube.com/watch?v=0Nhom4_7NVw",
+          "title": "Gunda Avengers | Avengers Endgame Parody | AI Film",
+          "views": 1400,
+          "duration_seconds": 33,
+          "estimated_mid_usd": 0.13,
+          "art_style": "retro-80s-vhs-synthwave"
+        }
+      ]
+    },
+    {
+      "channel_id": "@AITapDrama",
+      "channel_name": "AI Tap Drama",
+      "channel_url": "https://www.youtube.com/@AITapDrama",
+      "subscribers": 6650,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 38169,
+      "avg_views_per_video": 2544,
+      "hits_500k_count": 0,
+      "hit_rate_500k_pct": 0.0,
+      "median_duration_minutes": 66.1,
+      "est_recent_revenue_low_usd": 102.66,
+      "est_recent_revenue_mid_usd": 199.64,
+      "est_recent_revenue_high_usd": 371.0,
+      "avg_revenue_per_video_usd": 13.31,
+      "est_monthly_revenue_usd": 24.95,
+      "dominant_art_style": "retro-80s-vhs-synthwave",
+      "dominant_art_style_label": "Retro 80s / VHS / Synthwave",
+      "style_consistency_pct": 93.3,
+      "content_type": "Long-Form AI Short Films (8–20m)",
+      "replication_formula": "Craft 8–15 min high-concept AI films (sci-fi, fantasy, or drama) with strong 3-act hooks to unlock mid-roll ads at $4–$6 RPM.",
+      "booming_status": "dormant",
+      "booming_score": 0.0,
+      "latest_known_upload": "20260720",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-retro-80s-vhs-synthwave/SKILL.md",
+      "prompt_skeleton": "[1950s Super Panavision 70 film still / 1986 VHS commercial frame], [reimagined modern pop-culture subject], period-accurate practical costumes and set design, [Technicolor / studio tungsten] lighting, authentic optical grain, slight lens softness, vintage color science",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6 ('1950s Super Panavision 70' / '1984 VHS screenshot')",
+        "Video: Runway Gen-3 / Kling / Hailuo / Sora",
+        "Audio: ElevenLabs (vintage narrator) + EQ/tape-saturation filter + Suno retro track",
+        "Post: NTSC-RS / After Effects VHS plugin for authentic analog signal degradation"
+      ],
+      "top_videos": [
+        {
+          "video_id": "eicX7YMftms",
+          "url": "https://www.youtube.com/watch?v=eicX7YMftms",
+          "title": "【FULL】First day at work, she opened the boss's door — Caleb looked exactly like her husband.#yw",
+          "views": 25000,
+          "duration_seconds": 3390,
+          "estimated_mid_usd": 130.75,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "lAH07kyecjQ",
+          "url": "https://www.youtube.com/watch?v=lAH07kyecjQ",
+          "title": "Saved him at six, his grandmother sixteen years later. Mute sixteen years—he called her name.#yy",
+          "views": 5500,
+          "duration_seconds": 5682,
+          "estimated_mid_usd": 28.77,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "TDh_3cpOsy4",
+          "url": "https://www.youtube.com/watch?v=TDh_3cpOsy4",
+          "title": "【FULL】She could suddenly hear the cold CEO's thoughts — ice-cold outside, full of her inside.#yy",
+          "views": 4500,
+          "duration_seconds": 3910,
+          "estimated_mid_usd": 23.54,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "YDmaU-ebGbE",
+          "url": "https://www.youtube.com/watch?v=YDmaU-ebGbE",
+          "title": "Chopsticks frozen mid-air: \"Who else ate this?\" \"A black dog, five years ago.\" His hand shook.#yy",
+          "views": 1800,
+          "duration_seconds": 3955,
+          "estimated_mid_usd": 9.41,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "EmWGHTFRxYU",
+          "url": "https://www.youtube.com/watch?v=EmWGHTFRxYU",
+          "title": "【FULL】Little girl: \"My dad is Ethan Hale.\" Police froze — the city's most feared mafia boss.#yy",
+          "views": 291,
+          "duration_seconds": 4660,
+          "estimated_mid_usd": 1.52,
+          "art_style": "retro-80s-vhs-synthwave"
+        }
+      ]
+    },
+    {
+      "channel_id": "@VideoMax_AI",
+      "channel_name": "VideoMax_AI",
+      "channel_url": "https://www.youtube.com/@VideoMax_AI",
+      "subscribers": 1960,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 14777,
+      "avg_views_per_video": 985,
+      "hits_500k_count": 0,
+      "hit_rate_500k_pct": 0.0,
+      "median_duration_minutes": 0.9,
+      "est_recent_revenue_low_usd": 22.49,
+      "est_recent_revenue_mid_usd": 43.69,
+      "est_recent_revenue_high_usd": 81.18,
+      "avg_revenue_per_video_usd": 2.91,
+      "est_monthly_revenue_usd": 2.43,
+      "dominant_art_style": "cinematic-photorealism",
+      "dominant_art_style_label": "Cinematic Photorealism",
+      "style_consistency_pct": 93.3,
+      "content_type": "Retro / Pop-Culture AI Concept Trailers (1–4m)",
+      "replication_formula": "Reimagine recognizable IP or 1950s/80s nostalgia as high-craft 90–180s concept trailers/commercials with period-accurate audio & grain.",
+      "booming_status": "dormant",
+      "booming_score": 0.0,
+      "latest_known_upload": "20250719",
+      "detected_tools": [
+        "Google Veo",
+        "Hailuo / MiniMax",
+        "Kling AI",
+        "Midjourney",
+        "OpenAI Sora"
+      ],
+      "re_skill_path": ".agents/skills/re-style-cinematic-photorealism/SKILL.md",
+      "prompt_skeleton": "[Shot Type + Lens e.g. 35mm anamorphic medium close-up], [Subject + wardrobe + expression], [Environment + atmospheric weather], [Lighting e.g. dramatic volumetric rim light], [Camera movement e.g. slow dolly-in], photorealistic cinema still, 24fps film grain, --ar 21:9",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6.1 / Flux.1 Pro / Imagen 3",
+        "Image-to-Video: Kling 1.6/2.0, Runway Gen-3/4, Google Veo 2/3, OpenAI Sora, Seedance",
+        "Face/Lip-Sync: LivePortrait, HeyGen, Sync Labs, Kling Lip-Sync",
+        "Post/Upscale: Topaz Video AI (4K + 24fps), DaVinci Resolve (LUT + halation + grain)"
+      ],
+      "top_videos": [
+        {
+          "video_id": "ti4KzBKFE3Q",
+          "url": "https://www.youtube.com/watch?v=ti4KzBKFE3Q",
+          "title": "VideoMax AI | Use Hailuo AI Free & Unlimited, $22,000 AI Video Challenge is On!",
+          "views": 9700,
+          "duration_seconds": 94,
+          "estimated_mid_usd": 38.99,
+          "art_style": "cinematic-photorealism"
+        },
+        {
+          "video_id": "-YFEiCTISV0",
+          "url": "https://www.youtube.com/watch?v=-YFEiCTISV0",
+          "title": "Stranger Things 5 Official Trailer｜but ruined by AI",
+          "views": 2400,
+          "duration_seconds": 57,
+          "estimated_mid_usd": 0.22,
+          "art_style": "cinematic-photorealism"
+        },
+        {
+          "video_id": "rdq9hbegvCs",
+          "url": "https://www.youtube.com/watch?v=rdq9hbegvCs",
+          "title": "Wednesday season 2 but it's ruined by AI！",
+          "views": 492,
+          "duration_seconds": 76,
+          "estimated_mid_usd": 1.98,
+          "art_style": "cinematic-photorealism"
+        },
+        {
+          "video_id": "zmfEGd99kSM",
+          "url": "https://www.youtube.com/watch?v=zmfEGd99kSM",
+          "title": "Sora 2 AI Videos Are Getting Out Of Control!!!",
+          "views": 451,
+          "duration_seconds": 47,
+          "estimated_mid_usd": 0.04,
+          "art_style": "cinematic-photorealism"
+        },
+        {
+          "video_id": "7VIncQgnwNA",
+          "url": "https://www.youtube.com/watch?v=7VIncQgnwNA",
+          "title": "VideoMax AI X Sora 2",
+          "views": 420,
+          "duration_seconds": 38,
+          "estimated_mid_usd": 0.04,
+          "art_style": "cinematic-photorealism"
+        }
+      ]
+    },
+    {
+      "channel_id": "@BootlegReels",
+      "channel_name": "Bootleg Reels",
+      "channel_url": "https://www.youtube.com/@BootlegReels",
+      "subscribers": 4900,
+      "language": "en",
+      "language_tier": "tier1_en",
+      "recent_videos_analyzed": 15,
+      "total_recent_views": 6074,
+      "avg_views_per_video": 404,
+      "hits_500k_count": 0,
+      "hit_rate_500k_pct": 0.0,
+      "median_duration_minutes": 1.5,
+      "est_recent_revenue_low_usd": 10.51,
+      "est_recent_revenue_mid_usd": 20.42,
+      "est_recent_revenue_high_usd": 37.95,
+      "avg_revenue_per_video_usd": 1.36,
+      "est_monthly_revenue_usd": 1.13,
+      "dominant_art_style": "retro-80s-vhs-synthwave",
+      "dominant_art_style_label": "Retro 80s / VHS / Synthwave",
+      "style_consistency_pct": 93.3,
+      "content_type": "Retro / Pop-Culture AI Concept Trailers (1–4m)",
+      "replication_formula": "Reimagine recognizable IP or 1950s/80s nostalgia as high-craft 90–180s concept trailers/commercials with period-accurate audio & grain.",
+      "booming_status": "dormant",
+      "booming_score": 0.0,
+      "latest_known_upload": "20240513",
+      "detected_tools": [],
+      "re_skill_path": ".agents/skills/re-style-retro-80s-vhs-synthwave/SKILL.md",
+      "prompt_skeleton": "[1950s Super Panavision 70 film still / 1986 VHS commercial frame], [reimagined modern pop-culture subject], period-accurate practical costumes and set design, [Technicolor / studio tungsten] lighting, authentic optical grain, slight lens softness, vintage color science",
+      "typical_toolchain": [
+        "Keyframes: Midjourney v6 ('1950s Super Panavision 70' / '1984 VHS screenshot')",
+        "Video: Runway Gen-3 / Kling / Hailuo / Sora",
+        "Audio: ElevenLabs (vintage narrator) + EQ/tape-saturation filter + Suno retro track",
+        "Post: NTSC-RS / After Effects VHS plugin for authentic analog signal degradation"
+      ],
+      "top_videos": [
+        {
+          "video_id": "sgqGoMvjyLs",
+          "url": "https://www.youtube.com/watch?v=sgqGoMvjyLs",
+          "title": "Indiana Jones and the Raiders of the Lost Ark - 1950's Super Panavision 70 Movie Trailer",
+          "views": 1300,
+          "duration_seconds": 93,
+          "estimated_mid_usd": 5.23,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "yM-ckZXAQSU",
+          "url": "https://www.youtube.com/watch?v=yM-ckZXAQSU",
+          "title": "Attack of the Killer Tomatoes - 1950's Super Panavision 70 Movie Trailer",
+          "views": 1000,
+          "duration_seconds": 122,
+          "estimated_mid_usd": 4.02,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "pEp1wBeUBRE",
+          "url": "https://www.youtube.com/watch?v=pEp1wBeUBRE",
+          "title": "Shrek 2 - 1950's Super Panavision 70 Movie Trailer",
+          "views": 572,
+          "duration_seconds": 99,
+          "estimated_mid_usd": 2.3,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "0v-egw1Mu0M",
+          "url": "https://www.youtube.com/watch?v=0v-egw1Mu0M",
+          "title": "Frozen - 1950's Super Panavision 70 Movie Trailer",
+          "views": 552,
+          "duration_seconds": 58,
+          "estimated_mid_usd": 0.05,
+          "art_style": "retro-80s-vhs-synthwave"
+        },
+        {
+          "video_id": "LPz_CF4hLCI",
+          "url": "https://www.youtube.com/watch?v=LPz_CF4hLCI",
+          "title": "A Bug's Life - 1950's Super Panavision 70 Movie Trailer",
+          "views": 378,
+          "duration_seconds": 59,
+          "estimated_mid_usd": 0.03,
+          "art_style": "retro-80s-vhs-synthwave"
+        }
+      ]
+    }
+  ]
+}

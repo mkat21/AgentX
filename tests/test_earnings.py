@@ -35,34 +35,45 @@ def test_language_detection_and_tier_rpm():
     assert hi_est.estimated_mid_usd < en_est.estimated_mid_usd
 
 
-def test_dashboard_html_includes_storyline_summary_and_metrics():
-    rec = VideoRecord(
-        video_id="vid123",
-        url="https://www.youtube.com/watch?v=vid123",
-        title="Test Cyberpunk Short",
-        channel="TestAI",
-        channel_id="UC1",
-        upload_date="20261101",
-        duration_seconds=180,
-        is_short=False,
-        views=1_000_000,
-        likes=25_000,
-        like_ratio_pct=2.5,
-        art_style="cyberpunk-sci-fi",
-        art_style_label="Cyberpunk & Sci-Fi Futurism",
-        art_style_confidence=0.9,
-        storyline=extract_storyline("Test Cyberpunk Short", "A lone android escapes Neo-Tokyo.", duration_seconds=180),
-        earnings=estimate_earnings(1_000_000, 180, False, "cyberpunk-sci-fi"),
-        channel_subscribers=10_000,
-        outlier_score=100.0,
-        comments=1_200,
-        comment_ratio_pct=0.12,
-        views_per_day=23_000.0,
+def test_dashboard_html_includes_channel_replication_playbook():
+    from agentx_yt_scraper.channels import ChannelProfile, ChannelVideoItem
+
+    ch = ChannelProfile(
+        channel_id="@TestAIStudio",
+        channel_name="TestAIStudio",
+        channel_url="https://www.youtube.com/@TestAIStudio",
+        subscribers=12_000,
         language="en",
         language_tier="tier1_en",
+        recent_videos_analyzed=5,
+        total_recent_views=5_000_000,
+        avg_views_per_video=1_000_000,
+        hits_500k_count=3,
+        hit_rate_500k_pct=60.0,
+        median_duration_minutes=24.0,
+        est_recent_revenue_low_usd=12_000,
+        est_recent_revenue_mid_usd=25_000,
+        est_recent_revenue_high_usd=45_000,
+        avg_revenue_per_video_usd=5_000,
+        est_monthly_revenue_usd=10_000,
+        dominant_art_style="dark-fantasy-gothic",
+        dominant_art_style_label="Dark Fantasy & Gothic Lore",
+        style_consistency_pct=100.0,
+        content_type="Full-Length AI Movies & Compilations (30m+)",
+        replication_formula="Release 20m serialized parts then stitch into a 60m full movie.",
+        booming_status="booming",
+        booming_score=20.0,
+        latest_known_upload="20261114",
+        detected_tools=["Seedance", "Midjourney"],
+        re_skill_path=".agents/skills/re-style-dark-fantasy-gothic/SKILL.md",
+        prompt_skeleton="1978 dark fantasy film still...",
+        typical_toolchain=["Midjourney", "Kling"],
+        top_videos=[
+            ChannelVideoItem("v1", "https://youtube.com/watch?v=v1", "Epic Movie", 3_000_000, 1800, 15_000, "dark-fantasy-gothic")
+        ],
     )
-    html = render_dashboard_html([rec])
-    assert "Storyline Summary" in html
-    assert "Outlier" in html
-    assert "$/Min" in html
-    assert "A lone android escapes Neo-Tokyo." in html
+    html = render_dashboard_html(channels=[ch])
+    assert "Booming AI YouTube Channels" in html
+    assert "TestAIStudio" in html
+    assert "How to Replicate" in html
+    assert "Release 20m serialized parts" in html
