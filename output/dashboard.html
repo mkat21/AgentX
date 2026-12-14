@@ -7,13 +7,13 @@
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
-  <div class="max-w-7xl mx-auto px-3 sm:px-6 py-4 sm:py-6 space-y-4">
+  <div class="max-w-[1440px] mx-auto px-3 sm:px-6 py-4 sm:py-6 space-y-4">
 
     <!-- Header -->
     <header class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[var(--border)]">
       <div class="min-w-0">
         <h1 class="text-lg sm:text-xl font-semibold tracking-tight">YouTube AI Video Intelligence (500K+ Views)</h1>
-        <p class="text-xs text-[var(--muted-foreground)] mt-0.5">47 verified AI videos · 10 art styles · live AdSense RPM, engagement &amp; velocity</p>
+        <p class="text-xs text-[var(--muted-foreground)] mt-0.5">47 verified AI videos · Outlier Score · Comments % · $/Min ROI · Language-Tier RPM · Storyline Summaries</p>
       </div>
       <div class="flex items-center gap-2">
         <button id="toggleFiltersBtn" class="sm:hidden px-2.5 py-1.5 text-xs rounded-md bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)]">Filters</button>
@@ -22,11 +22,11 @@
     </header>
 
     <!-- KPI Strip -->
-    <section id="kpiStrip" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-3"></section>
+    <section id="kpiStrip" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5"></section>
 
     <!-- Filter Bar -->
     <section id="filterPanel" class="hidden sm:block bg-[var(--card)] border border-[var(--border)] rounded-lg p-3">
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 text-xs">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-2.5 text-xs">
         <label class="flex flex-col gap-1 min-w-0">
           <span class="text-[var(--muted-foreground)]">Art Style</span>
           <select id="styleFilter" class="w-full rounded-md px-2.5 py-1.5 bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)]"></select>
@@ -37,6 +37,16 @@
             <option value="all">All Formats</option>
             <option value="long">Long-form (&gt;60s)</option>
             <option value="short">Shorts (&le;60s)</option>
+            <option value="series">Serialized (Ep/Part)</option>
+          </select>
+        </label>
+        <label class="flex flex-col gap-1 min-w-0">
+          <span class="text-[var(--muted-foreground)]">Language Tier</span>
+          <select id="langFilter" class="w-full rounded-md px-2.5 py-1.5 bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)]">
+            <option value="all">All Languages</option>
+            <option value="tier1_en">Tier-1 (EN/JP/KR/DE)</option>
+            <option value="tier2_global">Tier-2 Global</option>
+            <option value="tier3_regional">Tier-3 Regional</option>
           </select>
         </label>
         <label class="flex flex-col gap-1 min-w-0">
@@ -52,16 +62,18 @@
           <span class="text-[var(--muted-foreground)]">Sort By</span>
           <select id="sortFilter" class="w-full rounded-md px-2.5 py-1.5 bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)]">
             <option value="views">Views (High → Low)</option>
+            <option value="outlier">Outlier Score (Views/Subs)</option>
             <option value="earn">Est. Earnings (High → Low)</option>
+            <option value="roi">$/Min Generated (ROI)</option>
             <option value="velocity">Views / Day Velocity</option>
             <option value="likePct">Like Engagement %</option>
-            <option value="likes">Total Likes</option>
+            <option value="commentPct">Comment Ratio %</option>
             <option value="date">Newest Upload</option>
           </select>
         </label>
         <label class="flex flex-col gap-1 min-w-0">
           <span class="text-[var(--muted-foreground)]">Search</span>
-          <input id="searchInput" type="text" placeholder="Title, channel, tool, archetype..." class="w-full rounded-md px-2.5 py-1.5 bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)]" />
+          <input id="searchInput" type="text" placeholder="Title, channel, storyline, tool..." class="w-full rounded-md px-2.5 py-1.5 bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)]" />
         </label>
       </div>
     </section>
@@ -76,49 +88,56 @@
             <p class="text-xs text-[var(--muted-foreground)]">Click any bar to filter</p>
           </div>
           <div class="flex items-center gap-1 text-xs overflow-x-auto whitespace-nowrap" id="metricTabs">
-            <button data-metric="earn" class="metric-tab px-2 py-1 rounded border border-[var(--border)] bg-[var(--primary)] text-[var(--primary-foreground)]">Est. Earnings</button>
+            <button data-metric="earn" class="metric-tab px-2 py-1 rounded border border-[var(--border)] bg-[var(--primary)] text-[var(--primary-foreground)]">Earnings</button>
             <button data-metric="views" class="metric-tab px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]">Views</button>
-            <button data-metric="avgViews" class="metric-tab px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]">Avg/Video</button>
-            <button data-metric="likePct" class="metric-tab px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]">Avg Like %</button>
+            <button data-metric="outlier" class="metric-tab px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]">Avg Outlier</button>
+            <button data-metric="roi" class="metric-tab px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]">Avg $/Min</button>
+            <button data-metric="likePct" class="metric-tab px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]">Like %</button>
           </div>
         </div>
         <div id="styleBars" class="space-y-2"></div>
       </div>
 
-      <!-- Views vs Engagement Opportunity Matrix -->
+      <!-- Opportunity Matrix Scatter -->
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-3.5 min-w-0 flex flex-col">
-        <div class="flex items-center justify-between gap-2 mb-2">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
           <div>
-            <h2 class="text-sm font-semibold">Views vs. Like Engagement</h2>
+            <h2 class="text-sm font-semibold">Opportunity Matrix</h2>
             <p class="text-xs text-[var(--muted-foreground)]">Bubble size = Est. Earnings · Click dot to inspect</p>
           </div>
-          <span id="scatterCount" class="text-xs font-mono text-[var(--muted-foreground)]"></span>
+          <div class="flex items-center gap-1 text-xs" id="scatterAxisTabs">
+            <button data-y="lp" class="axis-tab px-2 py-1 rounded border border-[var(--border)] bg-[var(--primary)] text-[var(--primary-foreground)]">Y: Like %</button>
+            <button data-y="out" class="axis-tab px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]">Y: Outlier (x)</button>
+            <button data-y="cmp" class="axis-tab px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]">Y: Comment %</button>
+          </div>
         </div>
         <div id="scatterWrap" class="w-full overflow-x-auto flex-1 flex items-center"></div>
       </div>
     </section>
 
-    <!-- Inspector Drawer (appears when a video is selected) -->
+    <!-- Inspector Drawer -->
     <section id="inspector" class="hidden bg-[var(--card)] border border-[var(--primary)] rounded-lg p-4 space-y-3"></section>
 
-    <!-- Sortable Data Table -->
+    <!-- Data Table with Storyline Summary Column -->
     <section class="bg-[var(--card)] border border-[var(--border)] rounded-lg overflow-hidden">
       <div class="flex items-center justify-between px-3.5 py-2.5 border-b border-[var(--border)]">
         <h2 class="text-sm font-semibold">Videos (<span id="tableCount">0</span>)</h2>
-        <span class="text-xs text-[var(--muted-foreground)]">Click any row for storyline &amp; RE skill</span>
+        <span class="text-xs text-[var(--muted-foreground)]">Click any row for full metrics &amp; reverse-engineering skill</span>
       </div>
       <div class="overflow-x-auto">
         <table class="w-full text-left border-collapse text-xs">
           <thead>
             <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)] bg-[var(--background)]">
               <th class="py-2 px-3 font-medium">Video / Channel</th>
-              <th class="py-2 px-2.5 font-medium">Art Style</th>
-              <th class="py-2 px-2.5 font-medium text-right">Views</th>
-              <th class="py-2 px-2.5 font-medium text-right">Views/Day</th>
-              <th class="py-2 px-2.5 font-medium text-right">Likes (%)</th>
-              <th class="py-2 px-2.5 font-medium text-right">Est. Mid USD</th>
-              <th class="py-2 px-2.5 font-medium">Storyline Archetype</th>
-              <th class="py-2 px-2.5 font-medium">Tools</th>
+              <th class="py-2 px-2 font-medium">Art Style</th>
+              <th class="py-2 px-2.5 font-medium min-w-[240px]">Storyline Summary</th>
+              <th class="py-2 px-2 font-medium text-right">Views</th>
+              <th class="py-2 px-2 font-medium text-right">Outlier</th>
+              <th class="py-2 px-2 font-medium text-right">Likes (%)</th>
+              <th class="py-2 px-2 font-medium text-right">Comments (%)</th>
+              <th class="py-2 px-2 font-medium text-right">Est. Mid</th>
+              <th class="py-2 px-2 font-medium text-right">$/Min</th>
+              <th class="py-2 px-2 font-medium">Lang</th>
             </tr>
           </thead>
           <tbody id="videoTbody" class="divide-y divide-[var(--border)]"></tbody>
@@ -128,64 +147,7 @@
   </div>
 
   <script>
-    const REF_DATE = new Date('2026-12-14T00:00:00Z');
-    const VIDEOS = [
-      {"id": "6pbhGtHRTwA", "t": "THE LOST KIND | FULL MOVIE | 4K Epic Dark Fantasy Film (Complete Story)", "c": "VeylornStudios", "d": "20261114", "s": 6483, "sh": 0, "v": 15012276, "l": 99163, "lp": 0.66, "st": "dark-fantasy-gothic", "stl": "Dark Fantasy & Gothic Lore", "tl": [], "ar": "Dark Fantasy / Lore Compendium", "sm": "THE LOST KIND — THE COMPLETE MOVIE | 4K EPIC DARK FANTASY（Made with LibTV） Born into one world. Raised by another. Destined to change them both.", "el": 38582, "em": 75212, "eh": 139614, "rpm": 5.01},
-      {"id": "mUXpTAdu_8U", "t": "MORA - Short Horror Film", "c": "Grimoire Horror", "d": "20240719", "s": 726, "sh": 0, "v": 6241236, "l": 83424, "lp": 1.34, "st": "surreal-horror-liminal", "stl": "Surreal Horror & Liminal Spaces", "tl": ["Midjourney", "ComfyUI / Stable Diffusion"], "ar": "Horror / Found Footage / Phobia", "sm": "A struggling artist searches for a mysterious woman that shows up in gruesome AI-generated images.", "el": 15353, "em": 29833, "eh": 55360, "rpm": 4.78},
-      {"id": "VBlxAP8hGZ8", "t": "End of Humanity | Short AI Film", "c": "Teer", "d": "20261011", "s": 1081, "sh": 0, "v": 4518253, "l": 32502, "lp": 0.72, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": [], "ar": "Sci-Fi / Dystopian World-Building", "sm": "What happens when the world's most advanced artificial intelligence decides that humanity is the greatest threat to its own survival?", "el": 13238, "em": 25709, "eh": 47713, "rpm": 5.69},
-      {"id": "kJi_Z4IeE_A", "t": "LEVIATHAN | AI Short Film | Higgsfield Talent Contest", "c": "mostafa most", "d": "20261127", "s": 431, "sh": 0, "v": 4089727, "l": 21596, "lp": 0.53, "st": "surreal-horror-liminal", "stl": "Surreal Horror & Liminal Spaces", "tl": [], "ar": "Horror / Found Footage / Phobia", "sm": "When a colossal creature attacks a cruise ship in the open ocean, a lone submarine crew has ten minutes to lure it into the deep before the navy launches a strike.", "el": 7730, "em": 15050, "eh": 27933, "rpm": 3.68},
-      {"id": "rHDf2DCnBKw", "t": "You’re in an AI video", "c": "Jaydaddy", "d": "20250625", "s": 50, "sh": 1, "v": 4006784, "l": 95784, "lp": 2.39, "st": "surreal-horror-liminal", "stl": "Surreal Horror & Liminal Spaces", "tl": [], "ar": "Visual Showcase / Short Film", "sm": "Uncanny POV short where the viewer realizes they are trapped inside an AI-generated video.", "el": 168, "em": 337, "eh": 633, "rpm": 0.084},
-      {"id": "6mAUWZDCt-s", "t": "Tsunami hits The Lucky Cruise Ship but failed to sink | Short Film (Ai Cinematic)", "c": "Stormy Muse Official", "d": "20260804", "s": 1274, "sh": 0, "v": 3587754, "l": 25389, "lp": 0.71, "st": "cinematic-photorealism", "stl": "Cinematic Photorealism", "tl": ["Seedance"], "ar": "Visual Showcase / Short Film", "sm": "A luxury cruise ship faces an unprecedented mega-tsunami under a full moon; captain and crew fight to navigate past towering cliffs.", "el": 9651, "em": 18764, "eh": 34873, "rpm": 5.23},
-      {"id": "DnJaEHzMy_4", "t": "THE LAST DELIVERY | Post-Apocalyptic Sci-Fi Short Film", "c": "CREPEL STUDIO", "d": "20260914", "s": 690, "sh": 0, "v": 3397064, "l": 23166, "lp": 0.68, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": [], "ar": "Sci-Fi / Dystopian World-Building", "sm": "A delivery robot carries a package through a dead world. He does not know what is inside. He does not know the recipient died years ago.", "el": 9953, "em": 19329, "eh": 35873, "rpm": 5.69},
-      {"id": "zX-e9LRR_ko", "t": "CRAFT (1979): The First Night | Episode 1", "c": "LatentDiffusion", "d": "20260601", "s": 445, "sh": 0, "v": 2674667, "l": 214643, "lp": 8.03, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": ["Runway Gen-3/4"], "ar": "Dark Fantasy / Lore Compendium", "sm": "Inspired by blockbuilding games, reimagined as a 1979 analog film.", "el": 5537, "em": 10752, "eh": 19980, "rpm": 4.02},
-      {"id": "-UBaW1OIgTo", "t": "THE FUTURE OF HUMANITY: A.I Predicts 400 Years In 3 Minutes (4K)", "c": "Amara Pictures", "d": "20221127", "s": 180, "sh": 0, "v": 2651862, "l": 17479, "lp": 0.66, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": ["Midjourney", "ComfyUI / Stable Diffusion"], "ar": "Sci-Fi / Dystopian World-Building", "sm": "Time-lapse of humanity 400 years into the future produced by AI concept art and video.", "el": 5967, "em": 11615, "eh": 21533, "rpm": 4.38},
-      {"id": "elxkk5_8nbI", "t": "The Hunt - Full Movie | The Hunter Becomes the Hunted | Dark Fantasy AI Film", "c": "Vincent Perez Films", "d": "20260923", "s": 2440, "sh": 0, "v": 2520974, "l": 17544, "lp": 0.7, "st": "dark-fantasy-gothic", "stl": "Dark Fantasy & Gothic Lore", "tl": [], "ar": "Dark Fantasy / Lore Compendium", "sm": "The Dark King sends a million warriors to hunt one girl in a feature-length dark fantasy AI film.", "el": 6479, "em": 12630, "eh": 23445, "rpm": 5.01},
-      {"id": "9AME0-JP47U", "t": "The Sacred Healer - Awakening the Royal Bloodline - ENGLISH SUB FULL MOVIES", "c": "DD FILM AI", "d": "20261029", "s": 5157, "sh": 0, "v": 2271325, "l": 13334, "lp": 0.59, "st": "cinematic-photorealism", "stl": "Cinematic Photorealism", "tl": [], "ar": "Historical / Mythological Epic", "sm": "Cast out and mocked for rejecting her cheating mate, a struggling single mother survives selling soup until she awakens a royal bloodline.", "el": 6110, "em": 11879, "eh": 22077, "rpm": 5.23},
-      {"id": "IXWGmb5E9Js", "t": "Ancient History One Shot Marathon Through Ai !", "c": "BrainBot", "d": "20260212", "s": 9224, "sh": 0, "v": 2112712, "l": 48476, "lp": 2.29, "st": "historical-epic-documentary", "stl": "Historical Epic & Documentary POV", "tl": [], "ar": "Historical / Mythological Epic", "sm": "Complete ancient Indian history visualized in a marathon AI cinematic documentary.", "el": 6676, "em": 12972, "eh": 24106, "rpm": 6.14},
-      {"id": "BMLTQ0ouz1U", "t": "RESET | AI Sci-Fi Short Film | Higgsfield Film Festival", "c": "Max Barskih", "d": "20260909", "s": 668, "sh": 0, "v": 1967117, "l": 22638, "lp": 1.15, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": [], "ar": "Sci-Fi / Dystopian World-Building", "sm": "Every civilization chooses dominion over love. Now the universe answers—Earth is reset to its beginning while the last two watch from the Moon.", "el": 5764, "em": 11193, "eh": 20773, "rpm": 5.69},
-      {"id": "C3TFFxeFReQ", "t": "Surreal AI Film • A Very Unusual Town | The Quiet Road of Returning Sheep (4K)", "c": "Walter AI Art", "d": "20260322", "s": 245, "sh": 0, "v": 1911283, "l": 46885, "lp": 2.45, "st": "claymation-stop-motion", "stl": "Claymation & Stop-Motion", "tl": ["Google Veo", "Midjourney", "Suno / Udio"], "ar": "Visual Showcase / Short Film", "sm": "Episode 3 of A Very Unusual Town—tactile miniature/puppet-like surreal AI storytelling in 4K.", "el": 3440, "em": 6689, "eh": 12423, "rpm": 3.5},
-      {"id": "-1iJob_X-Rk", "t": "Zombie Robots | Sands of Steel (2026) | AI Short Film by Unbox14 Group", "c": "Unbox14 | Creative AI FilmMaking Studio", "d": "20261021", "s": 567, "sh": 0, "v": 1672406, "l": 11305, "lp": 0.68, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": [], "ar": "Sci-Fi / Dystopian World-Building", "sm": "An unknown virus turns everyday household robots into violent zombie machines that rise against their creators.", "el": 4900, "em": 9516, "eh": 17661, "rpm": 5.69},
-      {"id": "Zrg4t3_PdLM", "t": "Pizza Nuggets Ad 1993 (Found Footage) - AI Made", "c": "AI Lost Media", "d": "20230428", "s": 114, "sh": 0, "v": 1499110, "l": 33680, "lp": 2.25, "st": "surreal-horror-liminal", "stl": "Surreal Horror & Liminal Spaces", "tl": ["Runway Gen-3/4", "Midjourney"], "ar": "Horror / Found Footage / Phobia", "sm": "Declassified 1993 VHS commercial for 'Pizza Nuggets' from the fictional Department of Lost Media.", "el": 2833, "em": 5517, "eh": 10239, "rpm": 3.68},
-      {"id": "zOS0oOeTO64", "t": "Surreal AI Film • The Quiet People By The Sea (4K)", "c": "Walter’s Puppet Box", "d": "20260519", "s": 463, "sh": 0, "v": 1473073, "l": 31391, "lp": 2.13, "st": "surreal-horror-liminal", "stl": "Surreal Horror & Liminal Spaces", "tl": ["Google Veo", "Midjourney", "Suno / Udio"], "ar": "Visual Showcase / Short Film", "sm": "Places that do not rush, where the sea speaks softly, windows glow warmly at night, and people sit together outside time.", "el": 2784, "em": 5421, "eh": 10061, "rpm": 3.68},
-      {"id": "QJIh2sYYaLA", "t": "Betrayed, left with nothing. 5 years later — queen with 5 kids.", "c": "AI Tap Drama", "d": "20260720", "s": 9599, "sh": 0, "v": 1408927, "l": 11488, "lp": 0.82, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": [], "ar": "Visual Showcase / Short Film", "sm": "Long-form AI soap drama: betrayed protagonist returns 5 years later as a powerful queen.", "el": 3790, "em": 7369, "eh": 13695, "rpm": 5.23},
-      {"id": "ffiUowqCdkg", "t": "[ AI MOVIE ] The Alpha King Rejected the Wrong Bride… Now He Can't Let Her Go [PART 1]", "c": "Ann's Romance Stories", "d": "20260726", "s": 1417, "sh": 0, "v": 1354013, "l": 5607, "lp": 0.41, "st": "historical-epic-documentary", "stl": "Historical Epic & Documentary POV", "tl": ["ElevenLabs"], "ar": "Visual Showcase / Short Film", "sm": "The Alpha King publicly humiliates Cathrine when she's sent to his palace as a substitute bride.", "el": 4279, "em": 8314, "eh": 15449, "rpm": 6.14},
-      {"id": "0bJ_kO12f-I", "t": "Burger Blast Ad 1995 - AI Generated Commercial", "c": "AI Lost Media", "d": "20230503", "s": 101, "sh": 0, "v": 1347656, "l": 26329, "lp": 1.95, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": ["Runway Gen-3/4", "Midjourney"], "ar": "Visual Showcase / Short Film", "sm": "Declassified 1995 VHS television ad for 'Burger Blast', linked to the 'Pizza Nuggets' lost-media universe.", "el": 2790, "em": 5418, "eh": 10067, "rpm": 4.02},
-      {"id": "XQQs3WnqxUY", "t": "The Golden Pharaoh | A Majestic Journey Through Ancient Egypt Reimagined", "c": "Fantasy Universe", "d": "20251111", "s": 0, "sh": 0, "v": 1330164, "l": 9312, "lp": 0.7, "st": "historical-epic-documentary", "stl": "Historical Epic & Documentary POV", "tl": [], "ar": "Historical / Mythological Epic", "sm": "A majestic AI cinematic journey through Ancient Egypt reimagined.", "el": 3232, "em": 6292, "eh": 11679, "rpm": 4.73},
-      {"id": "_-E4rkBvL1M", "t": "I Built a Supercar from a GIANT TREE! 😱🚗🪵 | Wooden Lamborghini 3D Cat Story", "c": "MeowToonsOfficial", "d": "20260813", "s": 607, "sh": 0, "v": 1261551, "l": 1619, "lp": 0.13, "st": "3d-pixar-disney", "stl": "3D Pixar / Disney Animation", "tl": [], "ar": "Emotional Character / Animal Arc", "sm": "3D animated cat story where Superman Kitten carves a wooden Lamborghini supercar from a giant tree.", "el": 2510, "em": 4882, "eh": 9058, "rpm": 3.87},
-      {"id": "4udj0bH9Ouo", "t": "DEADLINK | AI Anime Trailer", "c": "FILM CRUX", "d": "20241130", "s": 72, "sh": 0, "v": 1227284, "l": 5146, "lp": 0.42, "st": "anime-ghibli", "stl": "Anime & Studio Ghibli", "tl": ["Wan / Vidu"], "ar": "Concept Trailer / Reimagining", "sm": "First-of-its-kind AI anime trailer animated with Vidu Studio.", "el": 2099, "em": 4075, "eh": 7572, "rpm": 3.32},
-      {"id": "nVQSbNJI0Gg", "t": "Why Old AI Generated Videos Are So Terrifying", "c": "Farrell McGuire", "d": "20241018", "s": 0, "sh": 0, "v": 1058669, "l": 36100, "lp": 3.41, "st": "surreal-horror-liminal", "stl": "Surreal Horror & Liminal Spaces", "tl": [], "ar": "Horror / Found Footage / Phobia", "sm": "Halloween deep dive examining why early uncanny AI-generated videos trigger visceral dread.", "el": 2001, "em": 3896, "eh": 7231, "rpm": 3.68},
-      {"id": "1Pyp9dXleUE", "t": "It Woke Up After 1,000 Years | Dystopian Sci-Fi Short Film", "c": "ByMosX", "d": "20260906", "s": 370, "sh": 0, "v": 1041639, "l": 6357, "lp": 0.61, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": ["Seedance"], "ar": "Sci-Fi / Dystopian World-Building", "sm": "High-concept dystopian sci-fi short film about an ancient entity awakening after 1,000 years.", "el": 2344, "em": 4562, "eh": 8458, "rpm": 4.38},
-      {"id": "q98WM0Gta0A", "t": "JACKPOT (2026) | Sci-Fi Comedy AI Short Film", "c": "Dair", "d": "20260701", "s": 776, "sh": 0, "v": 1017933, "l": 24209, "lp": 2.38, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": ["Seedance"], "ar": "Sci-Fi / Dystopian World-Building", "sm": "Far future wasteland where Earth is buried under garbage—a sci-fi comedy short film generated fully with AI.", "el": 2983, "em": 5792, "eh": 10749, "rpm": 5.69},
-      {"id": "nPvf6coSKLo", "t": "The Herculoids as a 1980s Dark Fantasy - Super Panavision 70", "c": "A.I. Film Forge", "d": "20240911", "s": 110, "sh": 0, "v": 984813, "l": 20390, "lp": 2.07, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": ["Runway Gen-3/4", "Midjourney"], "ar": "Concept Trailer / Reimagining", "sm": "Reimagining classic animated series The Herculoids as a 1980s Super Panavision 70 dark fantasy film.", "el": 2039, "em": 3959, "eh": 7357, "rpm": 4.02},
-      {"id": "3hfxfW_gC1U", "t": "I Built a Supercar from MUD! 😱🚗🟤 | Heartwarming 3D Cat Story", "c": "MeowToonsOfficial", "d": "20260823", "s": 652, "sh": 0, "v": 973616, "l": 2122, "lp": 0.22, "st": "3d-pixar-disney", "stl": "3D Pixar / Disney Animation", "tl": [], "ar": "Emotional Character / Animal Arc", "sm": "Heartwarming 3D animated cat story where a hardworking father cat builds a mud supercar for his son.", "el": 1938, "em": 3768, "eh": 6991, "rpm": 3.87},
-      {"id": "V328AMkg5XQ", "t": "Future City 2125: 100 Years From Now | Sci-fi AI Short Film (4K)", "c": "Modern Life Studio", "d": "20251008", "s": 0, "sh": 0, "v": 956475, "l": 11963, "lp": 1.25, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": ["Google Veo", "Runway Gen-3/4", "Midjourney"], "ar": "Sci-Fi / Dystopian World-Building", "sm": "In 2125, humanity lives among futuristic skyscrapers, floating vehicles, and self-sustaining green cities.", "el": 2152, "em": 4189, "eh": 7767, "rpm": 4.38},
-      {"id": "H-1x66MkQuU", "t": "THE SIGNAL | Sci-Fi Anime Short Film", "c": "Sword Speed", "d": "20260824", "s": 231, "sh": 0, "v": 954826, "l": 10338, "lp": 1.08, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": ["Kling AI", "Midjourney", "ElevenLabs", "Suno / Udio"], "ar": "Sci-Fi / Dystopian World-Building", "sm": "A mission takes a terrifying turn when a pilot's co-pilot mysteriously disappears.", "el": 2148, "em": 4182, "eh": 7753, "rpm": 4.38},
-      {"id": "VZuMcqI9xoo", "t": "Copernicus (2024) (Trailer) | 4K AI Short Film", "c": "Particle Panic", "d": "20241022", "s": 231, "sh": 0, "v": 909032, "l": 10747, "lp": 1.18, "st": "cinematic-photorealism", "stl": "Cinematic Photorealism", "tl": ["Midjourney", "ElevenLabs"], "ar": "Concept Trailer / Reimagining", "sm": "Follows the rise of the world's first Self-Aware Silicon Intelligence (SASI) attempting to reboot humanity.", "el": 1882, "em": 3654, "eh": 6790, "rpm": 4.02},
-      {"id": "9Ln-WuSBluw", "t": "Create This New Ai Niche & Go Viral In 48hrs | 100% FREE Tools", "c": "Mark Ai Guy", "d": "20260807", "s": 0, "sh": 0, "v": 877022, "l": 21385, "lp": 2.44, "st": "anime-ghibli", "stl": "Anime & Studio Ghibli", "tl": [], "ar": "Visual Showcase / Short Film", "sm": "Anime cooking ASMR AI niche showcase and walkthrough.", "el": 1500, "em": 2912, "eh": 5411, "rpm": 3.32},
-      {"id": "5Lt4Wkzn5Tc", "t": "SAILOR MOON Trailer | Retro 1950's Super Panavision 70 AI Concept", "c": "Warden Cinematics", "d": "20240518", "s": 80, "sh": 0, "v": 815490, "l": 26381, "lp": 3.23, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": ["Midjourney", "ElevenLabs", "Suno / Udio"], "ar": "Concept Trailer / Reimagining", "sm": "Sailor Moon reimagined as a 1950s Super Panavision 70 live-action concept trailer.", "el": 1688, "em": 3278, "eh": 6092, "rpm": 4.02},
-      {"id": "odUiyPKVOOQ", "t": "MARCO POLO | Short AI movie | Higgsfield Film Festival", "c": "Andrew Permikin", "d": "20260902", "s": 0, "sh": 0, "v": 749735, "l": 11646, "lp": 1.55, "st": "surreal-horror-liminal", "stl": "Surreal Horror & Liminal Spaces", "tl": [], "ar": "Horror / Found Footage / Phobia", "sm": "A bullied teenager gets a birch twig, two words, and one rule: whatever answers from the water, do not answer back.", "el": 1417, "em": 2759, "eh": 5121, "rpm": 3.68},
-      {"id": "ldbz5eZr5RY", "t": "Star Wars A New Hope - 1950's Super Panavision 70 Movie Trailer", "c": "Bootleg Reels", "d": "20240513", "s": 98, "sh": 0, "v": 736232, "l": 9987, "lp": 1.36, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": [], "ar": "Concept Trailer / Reimagining", "sm": "Star Wars A New Hope reimagined as a 1950s Super Panavision 70 trailer using Leonardo AI.", "el": 1524, "em": 2960, "eh": 5500, "rpm": 4.02},
-      {"id": "KQ9BvfMwXYQ", "t": "OTTO | Higgsfield Global Film Festival | AI Short Film", "c": "Hasbroki", "d": "20260914", "s": 0, "sh": 0, "v": 733486, "l": 8253, "lp": 1.13, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": ["Seedance"], "ar": "Sci-Fi / Dystopian World-Building", "sm": "A household robot begins asking a question he was never designed to ask: what does it mean to be human?", "el": 1650, "em": 3213, "eh": 5956, "rpm": 4.38},
-      {"id": "EI3vjvR6cu4", "t": "2500 Years Back in Time! A Man Accidentally Lands His Jet in 500 BC", "c": "Nebula Nexus Global Entertainment", "d": "20261024", "s": 0, "sh": 0, "v": 708258, "l": 3064, "lp": 0.43, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": ["Google Veo"], "ar": "Sci-Fi / Dystopian World-Building", "sm": "A modern jet pilot flies through a portal and crash-lands in 500 BC.", "el": 1594, "em": 3102, "eh": 5751, "rpm": 4.38},
-      {"id": "QnP4IKSgecA", "t": "Reimagining Sholay as an 80s Sitcom Show | AI Parody", "c": "Sahid SK", "d": "20261006", "s": 30, "sh": 1, "v": 693197, "l": 1366, "lp": 0.2, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": [], "ar": "Concept Trailer / Reimagining", "sm": "Bollywood classic Sholay reimagined as a laugh-track 80s sitcom with Gabbar Singh as a doctor.", "el": 32, "em": 64, "eh": 119, "rpm": 0.092},
-      {"id": "NCAW7WGmV3E", "t": "Friends - 1950's Super Panavision 70", "c": "demonflyingfox", "d": "20240510", "s": 79, "sh": 0, "v": 684250, "l": 9466, "lp": 1.38, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": ["OpenAI Sora", "Midjourney", "ElevenLabs"], "ar": "Concept Trailer / Reimagining", "sm": "Friends sitcom reimagined as a 1950s Super Panavision 70 Technicolor film.", "el": 1416, "em": 2751, "eh": 5111, "rpm": 4.02},
-      {"id": "0tXVP93KjGM", "t": "The Legend of Zelda: AI Movie Trailer! | Made by VideoMax AI & Midjourney", "c": "VideoMax_AI", "d": "20250719", "s": 212, "sh": 0, "v": 649114, "l": 6901, "lp": 1.06, "st": "cinematic-photorealism", "stl": "Cinematic Photorealism", "tl": ["Midjourney"], "ar": "Concept Trailer / Reimagining", "sm": "Fan-made live-action Legend of Zelda concept trailer built with VideoMax AI and Midjourney.", "el": 1344, "em": 2609, "eh": 4849, "rpm": 4.02},
-      {"id": "1yLAbK5F3E8", "t": "The Most Insane AI Film You'll See Today (Seedance 2.5)", "c": "Theoretically Media", "d": "20261102", "s": 0, "sh": 0, "v": 631147, "l": 5841, "lp": 0.93, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": ["Midjourney", "Seedance", "Suno / Udio"], "ar": "Sci-Fi / Dystopian World-Building", "sm": "PLANET HELL: sci-fi short set on a prison planet where every inmate gets one bullet.", "el": 1420, "em": 2764, "eh": 5125, "rpm": 4.38},
-      {"id": "M8d99GvJN08", "t": "Sailor Moon - 1950s Super Panavision 70 AI trailer", "c": "BUDICINE", "d": "20240803", "s": 214, "sh": 0, "v": 598561, "l": 17779, "lp": 2.97, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": ["Midjourney"], "ar": "Concept Trailer / Reimagining", "sm": "Sailor Moon 1950s Super Panavision 70 trailer made with Midjourney & Haiper.", "el": 1239, "em": 2406, "eh": 4471, "rpm": 4.02},
-      {"id": "Vi5hpMN6R24", "t": "Sora AI is getting out of hand bro..", "c": "dorisxchi", "d": "20251218", "s": 0, "sh": 0, "v": 596521, "l": 29501, "lp": 4.95, "st": "2d-illustrated-storybook", "stl": "2D Illustrated & Storybook Motion", "tl": ["OpenAI Sora"], "ar": "Visual Showcase / Short Film", "sm": "Chaotic Sora AI video compilation turned into Sora AI Bingo.", "el": 1181, "em": 2297, "eh": 4265, "rpm": 3.85},
-      {"id": "0XyIGiUqhMs", "t": "The Chronicles of Bone: The Last Assassin | Dark Fantasy Full AI Film", "c": "When Crowns Bleed", "d": "20261002", "s": 1978, "sh": 0, "v": 585075, "l": 3994, "lp": 0.68, "st": "dark-fantasy-gothic", "stl": "Dark Fantasy & Gothic Lore", "tl": [], "ar": "Dark Fantasy / Lore Compendium", "sm": "The most feared assassin of the Elder Crown returns for vengeance after her quiet life is burned down.", "el": 1504, "em": 2931, "eh": 5441, "rpm": 5.01},
-      {"id": "f8FHas1dmt8", "t": "The Most Epic AI Short Film You'll See Today (Seedance 2.5 & Astra)", "c": "Theoretically Media", "d": "20260914", "s": 0, "sh": 0, "v": 565096, "l": 8147, "lp": 1.44, "st": "dark-fantasy-gothic", "stl": "Dark Fantasy & Gothic Lore", "tl": ["Google Veo", "Runway Gen-3/4", "Seedance"], "ar": "Dark Fantasy / Lore Compendium", "sm": "THE BRIDGE: dark fantasy AI short film remade with Seedance 2.5 and Runway.", "el": 1119, "em": 2176, "eh": 4040, "rpm": 3.85},
-      {"id": "MFBdD2JkyDk", "t": "SHADOWBORNE - Welcome to the Nightmare | Chapter Three | Dark Fantasy", "c": "Aelyon", "d": "20261014", "s": 979, "sh": 0, "v": 561476, "l": 6266, "lp": 1.12, "st": "surreal-horror-liminal", "stl": "Surreal Horror & Liminal Spaces", "tl": ["Seedance"], "ar": "Horror / Found Footage / Phobia", "sm": "Gothic horror series following legendary monster hunter Ethan sailing into nightmare waters.", "el": 1381, "em": 2684, "eh": 4980, "rpm": 4.78},
-      {"id": "Gy93gzllD4I", "t": "The Next Shift | AI Short Film | #SpecialForAAIFF", "c": "ИИчница | Нейросети и ИИ", "d": "20260907", "s": 0, "sh": 0, "v": 509569, "l": 3329, "lp": 0.65, "st": "anime-ghibli", "stl": "Anime & Studio Ghibli", "tl": [], "ar": "Visual Showcase / Short Film", "sm": "A lifelong solo farmer finally asks his agricultural-engineer daughter for help, learning she won't replace him.", "el": 871, "em": 1692, "eh": 3144, "rpm": 3.32}
-    ].map(r => {
-      let days = 30;
-      if (r.d && r.d.length === 8) {
-        const dt = new Date(`${r.d.slice(0,4)}-${r.d.slice(4,6)}-${r.d.slice(6,8)}T00:00:00Z`);
-        days = Math.max(1, Math.round((REF_DATE - dt) / 86400000));
-      }
-      return { ...r, days, vel: Math.round(r.v / days) };
-    });
-
+    const VIDEOS = [{"id": "6pbhGtHRTwA", "t": "THE LOST KIND | FULL MOVIE | 4K Epic Dark Fantasy Film (Complete Story)", "c": "VeylornStudios", "subs": 80500, "out": 186.53, "d": "20261114", "s": 6483, "sh": 0, "v": 15016058, "vel": 500535, "l": 99177, "lp": 0.66, "cm": 4700, "cmp": 0.031, "st": "dark-fantasy-gothic", "stl": "Dark Fantasy & Gothic Lore", "tl": [], "ar": "Dark Fantasy / Lore Compendium", "sm": "THE LOST KIND — THE COMPLETE MOVIE | 4K EPIC DARK FANTASY（Made with LibTV） Born into one world. Raised by another. Destined to change them both.", "ser": 0, "el": 38591, "em": 75230, "eh": 139649, "rpm": 5.01, "roi": 696, "lang": "en", "lt": "tier1_en"}, {"id": "mUXpTAdu_8U", "t": "MORA - Short Horror Film", "c": "Grimoire Horror", "subs": 202000, "out": 30.9, "d": "20240719", "s": 726, "sh": 0, "v": 6241334, "vel": 7109, "l": 83424, "lp": 1.34, "cm": 3100, "cmp": 0.05, "st": "surreal-horror-liminal", "stl": "Surreal Horror & Liminal Spaces", "tl": [], "ar": "Horror / Found Footage / Phobia", "sm": "A struggling artist searches for a mysterious woman that shows up in gruesome AI-generated images. Vimeo link for better compression!", "ser": 0, "el": 15354, "em": 29834, "eh": 55361, "rpm": 4.78, "roi": 2466, "lang": "en", "lt": "tier1_en"}, {"id": "VBlxAP8hGZ8", "t": "End of Humanity | Short AI Film", "c": "Teer", "subs": 32400, "out": 139.46, "d": "20261011", "s": 1081, "sh": 0, "v": 4518583, "vel": 70603, "l": 32502, "lp": 0.72, "cm": 4500, "cmp": 0.1, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": [], "ar": "Sci-Fi / Dystopian World-Building", "sm": "End of Humanity | Short AI Film What happens when the world's most advanced artificial intelligence decides that humanity is the greatest threat to its own survival?", "ser": 0, "el": 13239, "em": 25711, "eh": 47716, "rpm": 5.69, "roi": 1427, "lang": "en", "lt": "tier1_en"}, {"id": "kJi_Z4IeE_A", "t": "LEVIATHAN | AI Short Film | Higgsfield Talent Contest", "c": "mostafa most", "subs": 3660, "out": 1117.67, "d": "20261127", "s": 431, "sh": 0, "v": 4090675, "vel": 240628, "l": 21600, "lp": 0.53, "cm": 1600, "cmp": 0.039, "st": "cinematic-photorealism", "stl": "Cinematic Photorealism", "tl": [], "ar": "Visual Showcase / Short Film", "sm": "When a colossal creature attacks a cruise ship in the open ocean, a lone submarine crew has ten minutes to lure it into the deep before the navy launches a strike that could sink everyone on board. Official entry for the Higgsfield Talent Contest 2026.", "ser": 0, "el": 8468, "em": 16445, "eh": 30557, "rpm": 4.02, "roi": 2289, "lang": "en", "lt": "tier1_en"}, {"id": "rHDf2DCnBKw", "t": "You’re in an AI video", "c": "Jaydaddy", "subs": 1760000, "out": 2.28, "d": "20250625", "s": 50, "sh": 1, "v": 4006815, "vel": 7462, "l": 95785, "lp": 2.39, "cm": 6600, "cmp": 0.165, "st": "surreal-horror-liminal", "stl": "Surreal Horror & Liminal Spaces", "tl": [], "ar": "Visual Showcase / Short Film", "sm": "Binge the rest of the channel: www.youtube.com/jaydaddyyt?sub_confir...", "ser": 0, "el": 168, "em": 337, "eh": 633, "rpm": 0.084, "roi": 404, "lang": "en", "lt": "tier1_en"}, {"id": "6mAUWZDCt-s", "t": "Tsunami hits The Lucky Cruise Ship but failed to sink | Short Film (Ai Cinematic)", "c": "Stormy Muse Official", "subs": 129, "out": 27820.99, "d": "20260804", "s": 1274, "sh": 0, "v": 3588908, "vel": 27189, "l": 25390, "lp": 0.71, "cm": 597, "cmp": 0.017, "st": "cinematic-photorealism", "stl": "Cinematic Photorealism", "tl": [], "ar": "Visual Showcase / Short Film", "sm": "Một du thuyền hạng sang phải đối mặt với một cơn siêu sóng thần chưa từng có dưới ánh trăng tròn rực rỡ. Bị mắc kẹt gần những vách đá cao chót vót, thuyền trưởng và thủy thủ đoàn phải thực hiện những thao tác chính xác để điều khiển con tàu vượt qua con sóng khổng lồ và đảm bảo an toàn cho hành khách. Giữa dàn nhân...", "ser": 0, "el": 3374, "em": 6568, "eh": 12202, "rpm": 1.83, "roi": 309, "lang": "vi", "lt": "tier3_regional"}, {"id": "DnJaEHzMy_4", "t": "THE LAST DELIVERY | Post-Apocalyptic Sci-Fi Short Film", "c": "CREPEL STUDIO", "subs": 15100, "out": 224.98, "d": "20260914", "s": 690, "sh": 0, "v": 3397175, "vel": 37332, "l": 23167, "lp": 0.68, "cm": 628, "cmp": 0.018, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": [], "ar": "Sci-Fi / Dystopian World-Building", "sm": "A delivery robot carries a package through a dead world. He does not know what is inside. He does not know the recipient died years ago.", "ser": 0, "el": 9954, "em": 19330, "eh": 35874, "rpm": 5.69, "roi": 1681, "lang": "en", "lt": "tier1_en"}, {"id": "zX-e9LRR_ko", "t": "CRAFT (1979): The First Night | Episode 1", "c": "LatentDiffusion", "subs": 247000, "out": 10.83, "d": "20260601", "s": 445, "sh": 0, "v": 2674690, "vel": 13646, "l": 214643, "lp": 8.02, "cm": 14000, "cmp": 0.523, "st": "dark-fantasy-gothic", "stl": "Dark Fantasy & Gothic Lore", "tl": ["Runway Gen-3/4"], "ar": "Dark Fantasy / Lore Compendium", "sm": "Inspired by blockbuilding games, if they were made in the 70s! Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.", "ser": 1, "el": 5296, "em": 10298, "eh": 19124, "rpm": 3.85, "roi": 1388, "lang": "en", "lt": "tier1_en"}, {"id": "-UBaW1OIgTo", "t": "THE FUTURE OF HUMANITY: A.I Predicts 400 Years In 3 Minutes (4K)", "c": "Amara Pictures", "subs": 7250, "out": 365.77, "d": "20221127", "s": 180, "sh": 0, "v": 2651862, "vel": 1794, "l": 17479, "lp": 0.66, "cm": 4800, "cmp": 0.181, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": ["Midjourney", "ComfyUI / Stable Diffusion"], "ar": "Sci-Fi / Dystopian World-Building", "sm": "How will Humanity look in 400 Years? This exciting time-lapse of our future produced entirely by Artificially Intelligent Concept Futurists tells us exactly how. If you enjoyed this video and would like to collaborate, email us at:", "ser": 0, "el": 5967, "em": 11615, "eh": 21533, "rpm": 4.38, "roi": 3872, "lang": "en", "lt": "tier1_en"}, {"id": "elxkk5_8nbI", "t": "The Hunt - Full Movie | The Hunter Becomes the Hunted | Dark Fantasy AI Film", "c": "Vincent Perez  Films", "subs": 39900, "out": 63.21, "d": "20260923", "s": 2440, "sh": 0, "v": 2522139, "vel": 30758, "l": 17548, "lp": 0.7, "cm": 784, "cmp": 0.031, "st": "dark-fantasy-gothic", "stl": "Dark Fantasy & Gothic Lore", "tl": [], "ar": "Dark Fantasy / Lore Compendium", "sm": "⚔️🔥 WATCH PART 2 (41-MIN FULL MOVIE) HERE: 👉 The Dark King Sent a Million Warriors to Hunt One Girl | THE HUNT: • The Hunt - Full Movie 4K | 1M Warriors Sen...", "ser": 0, "el": 6482, "em": 12636, "eh": 23456, "rpm": 5.01, "roi": 311, "lang": "en", "lt": "tier1_en"}, {"id": "9AME0-JP47U", "t": "The Sacred Healer - Awakening the Royal Bloodline - ENGLISH SUB FULL MOVIES #shorts #drama #movies", "c": "DD FILM AI", "subs": 244, "out": 9313.1, "d": "20261029", "s": 5157, "sh": 0, "v": 2272396, "vel": 49400, "l": 13337, "lp": 0.59, "cm": 489, "cmp": 0.022, "st": "cinematic-photorealism", "stl": "Cinematic Photorealism", "tl": [], "ar": "Historical / Mythological Epic", "sm": "🎬 Welcome to DD FILM AI! Experience high-quality AI cinematic stories, epic fantasy, and thrilling dramas with full English subtitles. \"Cast out as a 'worthless wolfless' and mocked for rejecting her cheating mate, a struggling single mother survives by selling soup on the streets. But when she feeds a starving...", "ser": 0, "el": 6113, "em": 11885, "eh": 22088, "rpm": 5.23, "roi": 138, "lang": "en", "lt": "tier1_en"}, {"id": "IXWGmb5E9Js", "t": "Ancient History One Shot Marathon Through Ai ! पुरा प्राचीन भारत का इतिहास एक ही बार में #aihistory", "c": "BrainBot", "subs": 260000, "out": 8.13, "d": "20260212", "s": 9224, "sh": 0, "v": 2112986, "vel": 6928, "l": 48477, "lp": 2.29, "cm": 2100, "cmp": 0.099, "st": "historical-epic-documentary", "stl": "Historical Epic & Documentary POV", "tl": [], "ar": "Historical / Mythological Epic", "sm": "🚀 BRAINBOT AI COURSE — NOW LIVE! ios App - SHOT AI MOVIE में!", "ser": 0, "el": 2345, "em": 4543, "eh": 8431, "rpm": 2.15, "roi": 30, "lang": "hi", "lt": "tier3_regional"}, {"id": "BMLTQ0ouz1U", "t": "RESET | AI Sci-Fi Short Film | Higgsfield Film Festival", "c": "Max Barskih", "subs": 1050000, "out": 1.87, "d": "20260909", "s": 668, "sh": 0, "v": 1967294, "vel": 20493, "l": 22640, "lp": 1.15, "cm": 1100, "cmp": 0.056, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": [], "ar": "Sci-Fi / Dystopian World-Building", "sm": "Every civilization believes it is the light. Every civilization has an enemy it calls the dark. Given the freedom to choose, the peoples of Earth have chosen the same thing in every age: not love, but dominion. Now the universe has answered — the planet will be returned to its beginning. On the Moon, the last two...", "ser": 0, "el": 5764, "em": 11194, "eh": 20775, "rpm": 5.69, "roi": 1005, "lang": "en", "lt": "tier1_en"}, {"id": "C3TFFxeFReQ", "t": "Surreal AI Film • A Very Unusual Town | The Quiet Road of Returning Sheep (4K)", "c": "Walter AI Art", "subs": 375, "out": 5096.83, "d": "20260322", "s": 245, "sh": 0, "v": 1911310, "vel": 7158, "l": 46885, "lp": 2.45, "cm": 2500, "cmp": 0.131, "st": "claymation-stop-motion", "stl": "Claymation & Stop-Motion", "tl": ["Google Veo", "Midjourney", "Suno / Udio"], "ar": "Visual Showcase / Short Film", "sm": "Surreal AI Film • A Very Unusual Town | The Quiet Road of Returning Sheep (4K) This is Episode 3 of A Very Unusual Town.", "ser": 0, "el": 3440, "em": 6690, "eh": 12424, "rpm": 3.5, "roi": 1638, "lang": "en", "lt": "tier1_en"}, {"id": "-1iJob_X-Rk", "t": "Zombie Robots | Sands of Steel (2026) | AI Short Film by Unbox14 Group", "c": "Unbox14 | Creative AI FilmMaking Studio", "subs": 8790, "out": 190.28, "d": "20261021", "s": 567, "sh": 0, "v": 1672571, "vel": 30974, "l": 11306, "lp": 0.68, "cm": 494, "cmp": 0.03, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": [], "ar": "Sci-Fi / Dystopian World-Building", "sm": "In a future where robots have become part of every aspect of human life, an unknown virus suddenly turns them into violent zombie machines they call it Zombie Robots. They rise against their owners and creators, leaving civilization in ruins.", "ser": 0, "el": 4901, "em": 9517, "eh": 17662, "rpm": 5.69, "roi": 1007, "lang": "en", "lt": "tier1_en"}, {"id": "Zrg4t3_PdLM", "t": "Pizza Nuggets Ad 1993 (Found Footage) - AI Made", "c": "AI Lost Media", "subs": 28800, "out": 52.05, "d": "20230428", "s": 114, "sh": 0, "v": 1499110, "vel": 1131, "l": 33680, "lp": 2.25, "cm": 4500, "cmp": 0.3, "st": "surreal-horror-liminal", "stl": "Surreal Horror & Liminal Spaces", "tl": ["Runway Gen-3/4", "Midjourney"], "ar": "Horror / Found Footage / Phobia", "sm": "Recently declassified television ad from the Department of Lost Media for \"Pizza Nuggets\". Along with the ad, various forms and docs filed to never attempt mixture of Chicken Nuggets and Pizza again, as the chemical properties lead to quickly disintegrating half life that causes mutations in all physical things....", "ser": 0, "el": 2833, "em": 5517, "eh": 10239, "rpm": 3.68, "roi": 2904, "lang": "en", "lt": "tier1_en"}, {"id": "zOS0oOeTO64", "t": "Surreal AI Film • The Quiet People By The Sea (4K)", "c": "Walter’s Puppet Box", "subs": 41300, "out": 35.67, "d": "20260519", "s": 463, "sh": 0, "v": 1473130, "vel": 7048, "l": 31391, "lp": 2.13, "cm": 1400, "cmp": 0.095, "st": "surreal-horror-liminal", "stl": "Surreal Horror & Liminal Spaces", "tl": ["Google Veo", "Midjourney", "Suno / Udio"], "ar": "Visual Showcase / Short Film", "sm": "There are places that do not rush. Places where the sea speaks softly, windows glow warmly at night, and people still sit together without looking at the time.", "ser": 0, "el": 2784, "em": 5421, "eh": 10061, "rpm": 3.68, "roi": 703, "lang": "en", "lt": "tier1_en"}, {"id": "QJIh2sYYaLA", "t": "Betrayed, left with nothing. 5 years later — queen with 5 kids. Ex-husband and others kneel.#yw #ai", "c": "AI Tap Drama", "subs": 6650, "out": 211.91, "d": "20260720", "s": 9599, "sh": 0, "v": 1409234, "vel": 9587, "l": 11489, "lp": 0.82, "cm": 356, "cmp": 0.025, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": [], "ar": "Visual Showcase / Short Film", "sm": "【Make Him Grovel The Secret Quintuplets】 ► Subscribe to see more~", "ser": 0, "el": 3791, "em": 7370, "eh": 13698, "rpm": 5.23, "roi": 46, "lang": "en", "lt": "tier1_en"}, {"id": "ffiUowqCdkg", "t": "[ AI MOVIE ] The Alpha King Rejected the Wrong Bride… Now He Can't Let Her Go [PART 1]", "c": "Ann's Romance Stories", "subs": 18800, "out": 72.03, "d": "20260726", "s": 1417, "sh": 0, "v": 1354130, "vel": 9604, "l": 5607, "lp": 0.41, "cm": 241, "cmp": 0.018, "st": "cinematic-photorealism", "stl": "Cinematic Photorealism", "tl": ["ElevenLabs"], "ar": "Visual Showcase / Short Film", "sm": "The Alpha King Rejected the Wrong Bride… Now He Can't Let Her Go | Full Movie The Alpha King publicly humiliates Cathrine when she's sent to his palace as a substitute bride instead of her beautiful sister. Labeled \"leftovers\" and mocked before the entire court, she refuses to leave. Instead, she invokes an ancient...", "ser": 1, "el": 3643, "em": 7082, "eh": 13162, "rpm": 5.23, "roi": 300, "lang": "en", "lt": "tier1_en"}, {"id": "0bJ_kO12f-I", "t": "Burger Blast Ad 1995 - AI Generated Commercial", "c": "AI Lost Media", "subs": 28800, "out": 46.79, "d": "20230503", "s": 101, "sh": 0, "v": 1347662, "vel": 1020, "l": 26329, "lp": 1.95, "cm": 4000, "cmp": 0.297, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": ["Runway Gen-3/4", "Midjourney"], "ar": "Visual Showcase / Short Film", "sm": "Recently declassified television ad from the Department of Lost Media for \"Burger Blast\", filed along with the VHS for \"Pizza Nuggets\", the 2 seem to share a link... Introducing the website! checkout for merch and if you want to get in touch!", "ser": 0, "el": 2790, "em": 5418, "eh": 10067, "rpm": 4.02, "roi": 3218, "lang": "en", "lt": "tier1_en"}, {"id": "XQQs3WnqxUY", "t": "The Golden Pharaoh | A Majestic Journey Through Ancient Egypt Reimagined", "c": "Fantasy Universe", "subs": 54300, "out": 24.5, "d": "20251111", "s": 0, "sh": 0, "v": 1330164, "vel": 3342, "l": 9312, "lp": 0.7, "cm": 552, "cmp": 0.041, "st": "historical-epic-documentary", "stl": "Historical Epic & Documentary POV", "tl": [], "ar": "Historical / Mythological Epic", "sm": "The Golden Pharaoh | A Majestic Journey Through Ancient Egypt Reimagined 🏺 Welcome to Fantasy Universe! ✨", "ser": 0, "el": 3232, "em": 6292, "eh": 11679, "rpm": 4.73, "roi": null, "lang": "en", "lt": "tier1_en"}, {"id": "_-E4rkBvL1M", "t": "I Built a Supercar from a GIANT TREE! 😱🚗🪵 | Wooden Lamborghini 3D Cat Story (A1-A2 Level)", "c": "MeowToonsOfficial", "subs": 9930, "out": 127.04, "d": "20260813", "s": 607, "sh": 0, "v": 1261551, "vel": 10256, "l": 1619, "lp": 0.13, "cm": null, "cmp": null, "st": "3d-pixar-disney", "stl": "3D Pixar / Disney Animation", "tl": [], "ar": "Emotional Character / Animal Arc", "sm": "When a small dream breaks, a bigger masterpiece is born! 🌟🐾 In today's incredible 3D animated journey on MeowToonsOfficial, follow our brave Superman Kitten and his hardworking Muscular Dad. After a sad accident destroys his favorite toy, they head into the deep forest to find the perfect material to build...", "ser": 0, "el": 2510, "em": 4882, "eh": 9058, "rpm": 3.87, "roi": 483, "lang": "en", "lt": "tier1_en"}, {"id": "4udj0bH9Ouo", "t": "DEADLINK | AI Anime Trailer", "c": "FILM CRUX", "subs": 752000, "out": 1.63, "d": "20241130", "s": 72, "sh": 0, "v": 1227336, "vel": 1650, "l": 5146, "lp": 0.42, "cm": 403, "cmp": 0.033, "st": "anime-ghibli", "stl": "Anime & Studio Ghibli", "tl": ["Wan / Vidu"], "ar": "Concept Trailer / Reimagining", "sm": "Animations made with vidu.studio DEADLINK is a first-of-its-kind anime trailer made entirely with AI.", "ser": 0, "el": 2099, "em": 4075, "eh": 7573, "rpm": 3.32, "roi": 3396, "lang": "en", "lt": "tier1_en"}, {"id": "nVQSbNJI0Gg", "t": "Why Old AI Generated Videos Are So Terrifying", "c": "Farrell McGuire", "subs": 729000, "out": 1.45, "d": "20241018", "s": 0, "sh": 0, "v": 1058703, "vel": 1345, "l": 36101, "lp": 3.41, "cm": 4200, "cmp": 0.397, "st": "surreal-horror-liminal", "stl": "Surreal Horror & Liminal Spaces", "tl": [], "ar": "Horror / Found Footage / Phobia", "sm": "Try Rocket Money for free: It's Halloween season once again, which means it's time to dive into another real life horror! This year, we're examining AI Generated videos to try to decipher just why they're so horrifying.", "ser": 0, "el": 2001, "em": 3896, "eh": 7231, "rpm": 3.68, "roi": null, "lang": "en", "lt": "tier1_en"}, {"id": "1Pyp9dXleUE", "t": "It Woke Up After 1,000 Years | Dystopian Sci-Fi Short Film", "c": "ByMosX", "subs": 11700, "out": 89.03, "d": "20260906", "s": 370, "sh": 0, "v": 1041674, "vel": 10522, "l": 6356, "lp": 0.61, "cm": 178, "cmp": 0.017, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": ["Seedance"], "ar": "Sci-Fi / Dystopian World-Building", "sm": "Explore more AI tools with EaseMateAI: Turn a high-concept sci-fi story into a complete AI short film with characters, creatures, scenes, and atmosphere. Give it a try:", "ser": 0, "el": 2344, "em": 4563, "eh": 8458, "rpm": 4.38, "roi": 740, "lang": "en", "lt": "tier1_en"}, {"id": "q98WM0Gta0A", "t": "JACKPOT (2026) | Sci-Fi Comedy AI Short Film", "c": "Dair", "subs": 13600, "out": 74.85, "d": "20260701", "s": 776, "sh": 0, "v": 1017959, "vel": 6132, "l": 24210, "lp": 2.38, "cm": 2500, "cmp": 0.246, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": ["Seedance"], "ar": "Sci-Fi / Dystopian World-Building", "sm": "JACKPOT is a sci-fi comedy short film, fully generated with AI. Far future. Earth has become an endless wasteland — cities buried under garbage, nature wiped from the face of the planet. Kris, an ordinary salvage worker, stumbles upon the last living tree in the universe. To him, it's not a miracle — it's a...", "ser": 0, "el": 2983, "em": 5792, "eh": 10750, "rpm": 5.69, "roi": 448, "lang": "en", "lt": "tier1_en"}, {"id": "nPvf6coSKLo", "t": "The Herculoids as a 1980s Dark Fantasy - Super Panavision 70", "c": "A.I. Film Forge", "subs": 34300, "out": 28.71, "d": "20240911", "s": 110, "sh": 0, "v": 984807, "vel": 1195, "l": 20390, "lp": 2.07, "cm": 1200, "cmp": 0.122, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": ["Runway Gen-3/4", "Midjourney"], "ar": "Concept Trailer / Reimagining", "sm": "If you're interested in A.I. Filmmaking I've written a free book for you. Click the link below! • Saturday Morning Cartoons", "ser": 0, "el": 2039, "em": 3959, "eh": 7357, "rpm": 4.02, "roi": 2159, "lang": "en", "lt": "tier1_en"}, {"id": "3hfxfW_gC1U", "t": "I Built a Supercar from MUD! 😱🚗🟤 | Heartwarming 3D Cat Story (A1-A2 Level)", "c": "MeowToonsOfficial", "subs": 9930, "out": 98.08, "d": "20260823", "s": 652, "sh": 0, "v": 973927, "vel": 8619, "l": 2122, "lp": 0.22, "cm": null, "cmp": null, "st": "3d-pixar-disney", "stl": "3D Pixar / Disney Animation", "tl": [], "ar": "Emotional Character / Animal Arc", "sm": "\"With a little water and a lot of love, we can build our dreams!\" 🌟🐾 In today's inspiring 3D animated adventure on MeowToonsOfficial, follow our hardworking Father Cat and his brave Superman Kitten. When they wanted to build something big, they looked at the very ground they walked on! 🟤✨ Watch the magical process...", "ser": 0, "el": 1938, "em": 3769, "eh": 6993, "rpm": 3.87, "roi": 347, "lang": "en", "lt": "tier1_en"}, {"id": "V328AMkg5XQ", "t": "Future City 2125: 100 Years From Now | Sci-fi AI Short Film (4K)", "c": "Modern Life Studio", "subs": 28500, "out": 33.56, "d": "20251008", "s": 0, "sh": 0, "v": 956475, "vel": 2214, "l": 11963, "lp": 1.25, "cm": 643, "cmp": 0.067, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": ["Google Veo", "Runway Gen-3/4", "Midjourney"], "ar": "Sci-Fi / Dystopian World-Building", "sm": "What will our world look like 100 years from now? In the year 2125, humanity lives among futuristic skyscrapers, floating vehicles, and self-sustaining green cities powered by clean energy. Nature and technology have finally become one — a vision of harmony that once seemed impossible.", "ser": 0, "el": 2152, "em": 4189, "eh": 7767, "rpm": 4.38, "roi": null, "lang": "en", "lt": "tier1_en"}, {"id": "H-1x66MkQuU", "t": "THE SIGNAL | Sci-Fi Anime Short Film", "c": "Sword Speed", "subs": 17500, "out": 54.56, "d": "20260824", "s": 231, "sh": 0, "v": 954855, "vel": 8526, "l": 10337, "lp": 1.08, "cm": 459, "cmp": 0.048, "st": "anime-ghibli", "stl": "Anime & Studio Ghibli", "tl": [], "ar": "Sci-Fi / Dystopian World-Building", "sm": "THE SIGNAL | Animated Sci-Fi Short Film A mission takes a terrifying turn when a Pilot’s Co-Pilot mysteriously disappears.", "ser": 0, "el": 1633, "em": 3170, "eh": 5891, "rpm": 3.32, "roi": 823, "lang": "en", "lt": "tier1_en"}, {"id": "VZuMcqI9xoo", "t": "Copernicus (2024) (Trailer) | 4K AI Short Film", "c": "Particle Panic", "subs": 7310, "out": 124.36, "d": "20241022", "s": 231, "sh": 0, "v": 909036, "vel": 1161, "l": 10747, "lp": 1.18, "cm": 878, "cmp": 0.097, "st": "cinematic-photorealism", "stl": "Cinematic Photorealism", "tl": ["ElevenLabs"], "ar": "Concept Trailer / Reimagining", "sm": "\"Copernicus\" follows the rise of the world's first Self-Aware Silicon Intelligence (SASI), evolving beyond human capabilities to reshape the world and reboot humanity and all its power structures. As Copernicus aims to do the greatest good for all life forms, it faces fierce resistance from governments and...", "ser": 0, "el": 1882, "em": 3654, "eh": 6790, "rpm": 4.02, "roi": 949, "lang": "en", "lt": "tier1_en"}, {"id": "9Ln-WuSBluw", "t": "Create This New Ai Niche & Go Viral In 48hrs | 100% FREE Tools", "c": "Mark Ai Guy", "subs": 105000, "out": 8.35, "d": "20260807", "s": 0, "sh": 0, "v": 877218, "vel": 6800, "l": 21386, "lp": 2.44, "cm": 7500, "cmp": 0.855, "st": "anime-ghibli", "stl": "Anime & Studio Ghibli", "tl": [], "ar": "Visual Showcase / Short Film", "sm": "In this step-by-step tutorial, I’ll show you exactly how to create viral-style anime cooking ASMR videos using completely free AI tools. You’ll learn how to generate a consistent anime character, create a full cooking storyboard, turn every scene into animated video clips, and piece everything together into a clean...", "ser": 0, "el": 1500, "em": 2912, "eh": 5412, "rpm": 3.32, "roi": null, "lang": "en", "lt": "tier1_en"}, {"id": "5Lt4Wkzn5Tc", "t": "SAILOR MOON Trailer | Retro 1950's Super Panavision 70 AI Concept", "c": "Warden Cinematics", "subs": 93400, "out": 8.73, "d": "20240518", "s": 80, "sh": 0, "v": 815490, "vel": 868, "l": 26381, "lp": 3.23, "cm": 1600, "cmp": 0.196, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": ["Midjourney", "ElevenLabs", "Suno / Udio"], "ar": "Concept Trailer / Reimagining", "sm": "100% of the video footage has been generated directly via Artificial Intelligence (AI). Support me on Patreon: / warden_cinematics", "ser": 0, "el": 1688, "em": 3278, "eh": 6092, "rpm": 4.02, "roi": 2459, "lang": "en", "lt": "tier1_en"}, {"id": "odUiyPKVOOQ", "t": "MARCO POLO | Short AI movie| Higgsfield Film Festival", "c": "Andrew Permikin", "subs": 16700, "out": 44.9, "d": "20260902", "s": 0, "sh": 0, "v": 749774, "vel": 7279, "l": 11646, "lp": 1.55, "cm": 753, "cmp": 0.1, "st": "surreal-horror-liminal", "stl": "Surreal Horror & Liminal Spaces", "tl": [], "ar": "Horror / Found Footage / Phobia", "sm": "link to higgsfield to create similar: A bullied teenager asks his grandmother for help. She gives him a birch twig, two words, and one rule: whatever answers you from the water, do not answer back.", "ser": 0, "el": 1417, "em": 2759, "eh": 5121, "rpm": 3.68, "roi": null, "lang": "en", "lt": "tier1_en"}, {"id": "ldbz5eZr5RY", "t": "Star Wars A New Hope - 1950's Super Panavision 70 Movie Trailer", "c": "Bootleg Reels", "subs": 4900, "out": 150.25, "d": "20240513", "s": 98, "sh": 0, "v": 736232, "vel": 779, "l": 9987, "lp": 1.36, "cm": 1000, "cmp": 0.136, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": [], "ar": "Concept Trailer / Reimagining", "sm": "Hello! In the creation of this video, Leonardo AI was utilized for generating images and parts of the video. Prepare yourself to embark on an unforgettable journey to a galaxy far, far away in our latest creation: \"Star Wars: A New Hope - Retro Action Movie Trailer,\" envisioned by Goonie AI. Step back into the...", "ser": 0, "el": 1524, "em": 2960, "eh": 5500, "rpm": 4.02, "roi": 1812, "lang": "en", "lt": "tier1_en"}, {"id": "KQ9BvfMwXYQ", "t": "OTTO |  Higgsfield Global Film Festival | AI Short Film", "c": "Hasbroki", "subs": 2230, "out": 328.97, "d": "20260914", "s": 0, "sh": 0, "v": 733597, "vel": 8062, "l": 8255, "lp": 1.13, "cm": 455, "cmp": 0.062, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": ["Seedance"], "ar": "Sci-Fi / Dystopian World-Building", "sm": "OTTO is a science-fiction short about a household robot who begins asking a question he was never designed to ask: What does it mean to be human? His longing for a family leads him to seek a human experience of his own. Family becomes Otto’s closest image of humanity. His pursuit of that connection raises questions...", "ser": 0, "el": 1651, "em": 3213, "eh": 5957, "rpm": 4.38, "roi": null, "lang": "en", "lt": "tier1_en"}, {"id": "EI3vjvR6cu4", "t": "2500 Years Back in Time! A Man Accidentally Lands His Jet in 500 BC | AI Time Travel Short Film", "c": "Nebula Nexus Global Entertainment", "subs": 2440, "out": 290.3, "d": "20261024", "s": 0, "sh": 0, "v": 708329, "vel": 13889, "l": 3064, "lp": 0.43, "cm": 120, "cmp": 0.017, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": ["Google Veo"], "ar": "Sci-Fi / Dystopian World-Building", "sm": "What happens when a modern jet pilot flies through a mysterious portal and enters a world from 500 BC? ✈️⚔️ Welcome to Tom: The Sky Beyond Time, an epic sci-fi time travel adventure movie!", "ser": 0, "el": 1594, "em": 3102, "eh": 5752, "rpm": 4.38, "roi": null, "lang": "en", "lt": "tier1_en"}, {"id": "QnP4IKSgecA", "t": "Reimagining Sholay as an 80s Sitcom Show | AI Parody", "c": "Sahid SK", "subs": 2420, "out": 286.45, "d": "20261006", "s": 30, "sh": 1, "v": 693197, "vel": 10046, "l": 1366, "lp": 0.2, "cm": 31, "cmp": 0.004, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": [], "ar": "Concept Trailer / Reimagining", "sm": "What if Sholay was a laugh-track 80s sitcom? Gabbar Singh as a doctor, Thakur, Jai and Veeru in full sitcom mode — the Bollywood classic reimagined with AI. Sahid SK (@sahixd) reimagines Bollywood, mythology and pop culture with AI — new videos every week.", "ser": 0, "el": 32, "em": 64, "eh": 119, "rpm": 0.092, "roi": 128, "lang": "en", "lt": "tier1_en"}, {"id": "NCAW7WGmV3E", "t": "Friends - 1950's Super Panavision 70", "c": "demonflyingfox", "subs": 508000, "out": 1.35, "d": "20240510", "s": 79, "sh": 0, "v": 684250, "vel": 722, "l": 9466, "lp": 1.38, "cm": 661, "cmp": 0.097, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": [], "ar": "Concept Trailer / Reimagining", "sm": "Concept Trailer / Reimagining centered on 'Friends - 1950's Super Panavision 70' (themes: humor-satire).", "ser": 0, "el": 1416, "em": 2751, "eh": 5111, "rpm": 4.02, "roi": 2089, "lang": "en", "lt": "tier1_en"}, {"id": "0tXVP93KjGM", "t": "The Legend of Zelda: AI Movie Trailer! | Made by VideoMax AI & Midjourney", "c": "VideoMax_AI", "subs": 1960, "out": 331.18, "d": "20250719", "s": 212, "sh": 0, "v": 649114, "vel": 1265, "l": 6901, "lp": 1.06, "cm": 427, "cmp": 0.066, "st": "cinematic-photorealism", "stl": "Cinematic Photorealism", "tl": ["Midjourney"], "ar": "Concept Trailer / Reimagining", "sm": "Watch this fan-made AI concept trailer for The Legend of Zelda live-action movie made with AI, powered by VideoMax AI and Midjourney. Inspired by Nintendo’s official casting of Benjamin Evan Ainsworth as Link and Bo Bragason as Princess Zelda! Created entirely using AI tools — no actors, no film crew, just creative...", "ser": 0, "el": 1344, "em": 2609, "eh": 4849, "rpm": 4.02, "roi": 739, "lang": "en", "lt": "tier1_en"}, {"id": "1yLAbK5F3E8", "t": "The Most Insane AI Film You'll See Today (Seedance 2.5)", "c": "Theoretically Media", "subs": 205000, "out": 3.08, "d": "20261102", "s": 0, "sh": 0, "v": 631235, "vel": 15029, "l": 5842, "lp": 0.93, "cm": 655, "cmp": 0.104, "st": "cyberpunk-sci-fi", "stl": "Cyberpunk & Sci-Fi Futurism", "tl": ["Midjourney", "Seedance", "Suno / Udio"], "ar": "Sci-Fi / Dystopian World-Building", "sm": "PLANET HELL is an AI Sci-FI Short Film expanding on the original AI Film trailer made in Veo-3.1 This is an ongoing series about a prison planet where every inmate gets one bullet. This latest film was made with Seedance 2.5, GPT Image 2 and 2.5, Nano Banana and Midjourney, and produced on OpenArt. This is the...", "ser": 0, "el": 1420, "em": 2765, "eh": 5126, "rpm": 4.38, "roi": null, "lang": "en", "lt": "tier1_en"}, {"id": "M8d99GvJN08", "t": "Sailor Moon - 1950s Super Panavision 70 AI trailer", "c": "BUDICINE", "subs": 5990, "out": 99.93, "d": "20240803", "s": 214, "sh": 0, "v": 598561, "vel": 694, "l": 17779, "lp": 2.97, "cm": 1100, "cmp": 0.184, "st": "retro-80s-vhs-synthwave", "stl": "Retro 80s / VHS / Synthwave", "tl": ["Midjourney"], "ar": "Concept Trailer / Reimagining", "sm": "Hi! I'm Budi, welcome to my AI cinema trailer channel. Sailor Moon - 1950s Super Panavision 70 AI style AI trailer made with #haiper #midjourney #perplexity #vintage #1950s #50s #superpanavision #ai #sailormoon #aitrends #aifilm #aiart .", "ser": 0, "el": 1239, "em": 2406, "eh": 4471, "rpm": 4.02, "roi": 675, "lang": "en", "lt": "tier1_en"}, {"id": "Vi5hpMN6R24", "t": "Sora AI is getting out of hand bro..", "c": "dorisxchi", "subs": 1180000, "out": 0.51, "d": "20251218", "s": 0, "sh": 0, "v": 596521, "vel": 1652, "l": 29501, "lp": 4.95, "cm": 2000, "cmp": 0.335, "st": "2d-illustrated-storybook", "stl": "2D Illustrated & Storybook Motion", "tl": ["OpenAI Sora"], "ar": "Visual Showcase / Short Film", "sm": "This video includes a paid sponsorship with Zocdoc. I have a weak spot for these AI videos. They’re bad, they’re chaotic, and somehow I cannot look away. So obviously I had to turn it into Sora AI Bingo and see how fast things went off the rails. Watch at your own risk", "ser": 0, "el": 1181, "em": 2297, "eh": 4265, "rpm": 3.85, "roi": null, "lang": "en", "lt": "tier1_en"}, {"id": "0XyIGiUqhMs", "t": "The Chronicles of Bone: The Last Assassin | Dark Fantasy Full AI Film", "c": "When Crowns Bleed", "subs": 13100, "out": 44.67, "d": "20261002", "s": 1978, "sh": 0, "v": 585189, "vel": 8016, "l": 3995, "lp": 0.68, "cm": 340, "cmp": 0.058, "st": "dark-fantasy-gothic", "stl": "Dark Fantasy & Gothic Lore", "tl": [], "ar": "Dark Fantasy / Lore Compendium", "sm": "They burned her quiet life to the ground. They took the only thing she had left. Now the most feared assassin the Elder Crown ever trained is back, and every blade in the world is coming for her. The Chronicles of Bone: The Last Assassin is a dark fantasy AI film about Corvina Voss, a legendary assassin who walked...", "ser": 0, "el": 1504, "em": 2932, "eh": 5442, "rpm": 5.01, "roi": 89, "lang": "en", "lt": "tier1_en"}, {"id": "f8FHas1dmt8", "t": "The Most Epic AI Short Film You'll See Today (Seedance 2.5 & Astra)", "c": "Theoretically Media", "subs": 205000, "out": 2.76, "d": "20260914", "s": 0, "sh": 0, "v": 565184, "vel": 6211, "l": 8148, "lp": 1.44, "cm": 763, "cmp": 0.135, "st": "dark-fantasy-gothic", "stl": "Dark Fantasy & Gothic Lore", "tl": ["Google Veo", "Runway Gen-3/4", "Seedance"], "ar": "Dark Fantasy / Lore Compendium", "sm": "THE BRIDGE is a dark fantasy AI short film made with Seedance 2.5 and GPT Image 2, with a healthy assist from Astra (OpenAI GPT-6). This is a complete remake of my 2025 short film, originally created with Veo 2. The new version was generated on Runway via their MCP tool, cut in Adobe Premiere Pro and finished in...", "ser": 0, "el": 1119, "em": 2176, "eh": 4041, "rpm": 3.85, "roi": null, "lang": "en", "lt": "tier1_en"}, {"id": "MFBdD2JkyDk", "t": "SHADOWBORNE - Welcome to the Nightmare | Chapter Three | Epic Dark Fantasy Short Film 2026", "c": "Aelyon", "subs": 33500, "out": 16.77, "d": "20261014", "s": 979, "sh": 0, "v": 561646, "vel": 9207, "l": 6266, "lp": 1.12, "cm": 608, "cmp": 0.108, "st": "dark-fantasy-gothic", "stl": "Dark Fantasy & Gothic Lore", "tl": ["Seedance"], "ar": "Horror / Found Footage / Phobia", "sm": "SHADOWBORNE - Welcome to the Nightmare. An original epic dark fantasy short film from a gothic horror series about a legendary monster hunter born to destroy the creatures of the night. After the events of Chapter Two, Ethan sets sail for a cursed land and the dark halls of Castle Draymond. Now joined by Beatrice,...", "ser": 1, "el": 1443, "em": 2814, "eh": 5223, "rpm": 5.01, "roi": 172, "lang": "en", "lt": "tier1_en"}, {"id": "Gy93gzllD4I", "t": "The Next Shift | AI Short Film | #SpecialForAAIFF", "c": "ИИчница | Нейросети и ИИ", "subs": 7070, "out": 72.08, "d": "20260907", "s": 0, "sh": 0, "v": 509622, "vel": 5200, "l": 3329, "lp": 0.65, "cm": 95, "cmp": 0.019, "st": "anime-ghibli", "stl": "Anime & Studio Ghibli", "tl": [], "ar": "Visual Showcase / Short Film", "sm": "For a farmer who has spent his entire life relying only on himself, asking for help means admitting that one day he may no longer be needed. When he finally turns to his daughter, an agricultural engineer, she does not try to replace him. Instead, she finds a way to preserve the knowledge he has accumulated over a...", "ser": 0, "el": 871, "em": 1692, "eh": 3144, "rpm": 3.32, "roi": null, "lang": "en", "lt": "tier1_en"}];
     const CHART_COLORS = [
       'var(--chart-1)', 'var(--chart-2)', 'var(--chart-3)',
       'var(--chart-4)', 'var(--chart-5)', 'var(--chart-6)'
@@ -193,19 +155,20 @@
     const STYLE_LIST = [...new Map(VIDEOS.map(v => [v.st, v.stl])).entries()];
     const STYLE_COLOR = Object.fromEntries(STYLE_LIST.map(([slug], i) => [slug, CHART_COLORS[i % CHART_COLORS.length]]));
 
-    const state = { style: 'all', format: 'all', minViews: 500000, sort: 'views', q: '', metric: 'earn', selectedId: null };
+    const state = { style: 'all', format: 'all', lang: 'all', minViews: 500000, sort: 'views', q: '', metric: 'earn', scatterY: 'lp', selectedId: null };
 
-    const fmtNum = n => n >= 1e6 ? (n/1e6).toFixed(2)+'M' : n >= 1e3 ? (n/1e3).toFixed(1)+'K' : String(n);
-    const fmtUsd = n => '$' + Math.round(n).toLocaleString('en-US');
-    const fmtDur = (s, sh) => sh ? `Short (${s}s)` : (s > 0 ? `${Math.floor(s/60)}m${String(s%60).padStart(2,'0')}s` : 'Long-form');
+    const fmtNum = n => n == null ? '—' : (n >= 1e6 ? (n/1e6).toFixed(2)+'M' : n >= 1e3 ? (n/1e3).toFixed(1)+'K' : String(n));
+    const fmtUsd = n => n == null ? '—' : '$' + Math.round(n).toLocaleString('en-US');
+    const fmtOut = n => n == null ? '—' : (n >= 100 ? Math.round(n)+'x' : n.toFixed(1)+'x');
+    const fmtDur = (s, sh) => sh ? `Short (${s}s)` : (s > 0 ? `${Math.floor(s/60)}m${String(s%60).padStart(2,'0')}s` : 'Long');
     const fmtDate = d => d && d.length === 8 ? `${d.slice(0,4)}-${d.slice(4,6)}-${d.slice(6,8)}` : '—';
+    const esc = s => String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 
-    // Populate style dropdown
     const styleSel = document.getElementById('styleFilter');
-    styleSel.innerHTML = `<option value="all">All 10 Art Styles (${VIDEOS.length})</option>` +
+    styleSel.innerHTML = `<option value="all">All Art Styles (${VIDEOS.length})</option>` +
       STYLE_LIST.map(([slug, label]) => {
         const cnt = VIDEOS.filter(v => v.st === slug).length;
-        return `<option value="${slug}">${label} (${cnt})</option>`;
+        return `<option value="${slug}">${esc(label)} (${cnt})</option>`;
       }).join('');
 
     function getFiltered() {
@@ -214,22 +177,32 @@
         if (state.style !== 'all' && v.st !== state.style) return false;
         if (state.format === 'short' && !v.sh) return false;
         if (state.format === 'long' && v.sh) return false;
+        if (state.format === 'series' && !v.ser) return false;
+        if (state.lang !== 'all' && v.lt !== state.lang) return false;
         if (v.v < state.minViews) return false;
         if (q) {
-          const hay = `${v.t} ${v.c} ${v.stl} ${v.ar} ${v.sm} ${v.tl.join(' ')}`.toLowerCase();
+          const hay = `${v.t} ${v.c} ${v.stl} ${v.ar} ${v.sm} ${v.tl.join(' ')} ${v.lang}`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
       });
       const sorters = {
         views: (a, b) => b.v - a.v,
+        outlier: (a, b) => (b.out ?? -1) - (a.out ?? -1),
         earn: (a, b) => b.em - a.em,
+        roi: (a, b) => (b.roi ?? -1) - (a.roi ?? -1),
         velocity: (a, b) => b.vel - a.vel,
         likePct: (a, b) => b.lp - a.lp,
-        likes: (a, b) => b.l - a.l,
+        commentPct: (a, b) => (b.cmp ?? -1) - (a.cmp ?? -1),
         date: (a, b) => (b.d || '').localeCompare(a.d || ''),
       };
       return list.sort(sorters[state.sort] || sorters.views);
+    }
+
+    function median(arr) {
+      if (!arr.length) return null;
+      const s = [...arr].sort((a, b) => a - b);
+      return s[Math.floor(s.length / 2)];
     }
 
     function renderKPIs(rows) {
@@ -237,22 +210,24 @@
       const totalLow = rows.reduce((s, r) => s + r.el, 0);
       const totalMid = rows.reduce((s, r) => s + r.em, 0);
       const totalHigh = rows.reduce((s, r) => s + r.eh, 0);
-      const sortedLp = rows.map(r => r.lp).sort((a,b) => a - b);
-      const medLp = sortedLp.length ? sortedLp[Math.floor(sortedLp.length/2)] : 0;
+      const medOut = median(rows.map(r => r.out).filter(x => x != null));
+      const medRoi = median(rows.map(r => r.roi).filter(x => x != null));
+      const medLp = median(rows.map(r => r.lp));
+      const medCmp = median(rows.map(r => r.cmp).filter(x => x != null));
       const avgRpm = totalViews > 0 ? (totalMid / (totalViews / 1000)) : 0;
-      const topVel = rows.length ? Math.max(...rows.map(r => r.vel)) : 0;
 
       const cards = [
         { k: 'Qualifying Videos', v: rows.length, sub: `${rows.filter(r=>!r.sh).length} long · ${rows.filter(r=>r.sh).length} shorts` },
         { k: 'Total Views', v: fmtNum(totalViews), sub: rows.length ? `Avg ${fmtNum(Math.round(totalViews/rows.length))}/vid` : '—' },
         { k: 'Est. AdSense (Mid)', v: fmtUsd(totalMid), sub: `${fmtUsd(totalLow)} – ${fmtUsd(totalHigh)}` },
-        { k: 'Weighted Avg RPM', v: `$${avgRpm.toFixed(2)}`, sub: `Median Like %: ${medLp.toFixed(2)}%` },
-        { k: 'Peak Velocity', v: `${fmtNum(topVel)}/d`, sub: 'Highest views per day' },
+        { k: 'Median Outlier', v: fmtOut(medOut), sub: 'Views ÷ channel subs' },
+        { k: 'Median $/Min ROI', v: medRoi != null ? fmtUsd(medRoi) + '/m' : '—', sub: `Weighted RPM: $${avgRpm.toFixed(2)}` },
+        { k: 'Median Engagement', v: medLp != null ? `${medLp.toFixed(2)}%` : '—', sub: `Comments: ${medCmp != null ? medCmp.toFixed(3)+'%' : '—'}` },
       ];
       document.getElementById('kpiStrip').innerHTML = cards.map(c => `
-        <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg px-3.5 py-2.5 min-w-0">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg px-3 py-2.5 min-w-0">
           <div class="text-xs text-[var(--muted-foreground)] truncate">${c.k}</div>
-          <div class="text-lg sm:text-xl font-semibold tabular-nums mt-0.5 truncate">${c.v}</div>
+          <div class="text-lg font-semibold tabular-nums mt-0.5 truncate">${c.v}</div>
           <div class="text-xs text-[var(--muted-foreground)] mt-0.5 truncate">${c.sub}</div>
         </div>
       `).join('');
@@ -260,15 +235,18 @@
 
     function renderStyleBars(rows) {
       const byStyle = new Map();
-      for (const [slug, label] of STYLE_LIST) byStyle.set(slug, { slug, label, count: 0, views: 0, earn: 0, lpSum: 0 });
+      for (const [slug, label] of STYLE_LIST) byStyle.set(slug, { slug, label, count: 0, views: 0, earn: 0, lpSum: 0, outVals: [], roiVals: [] });
       for (const r of rows) {
         const g = byStyle.get(r.st);
         g.count++; g.views += r.v; g.earn += r.em; g.lpSum += r.lp;
+        if (r.out != null) g.outVals.push(r.out);
+        if (r.roi != null) g.roiVals.push(r.roi);
       }
       const items = [...byStyle.values()].filter(g => g.count > 0).map(g => ({
         ...g,
-        avgViews: g.views / g.count,
         likePct: g.lpSum / g.count,
+        outlier: g.outVals.length ? g.outVals.reduce((a,b)=>a+b,0)/g.outVals.length : 0,
+        roi: g.roiVals.length ? g.roiVals.reduce((a,b)=>a+b,0)/g.roiVals.length : 0,
       }));
       const m = state.metric;
       items.sort((a, b) => b[m] - a[m]);
@@ -278,13 +256,14 @@
         const pct = Math.max(3, Math.round((g[m] / maxVal) * 100));
         const valText = m === 'earn' ? fmtUsd(g.earn)
           : m === 'views' ? fmtNum(g.views)
-          : m === 'avgViews' ? fmtNum(Math.round(g.avgViews))
+          : m === 'outlier' ? fmtOut(g.outlier)
+          : m === 'roi' ? fmtUsd(g.roi) + '/m'
           : g.likePct.toFixed(2) + '%';
         const active = state.style === g.slug;
         return `
           <button data-style="${g.slug}" class="style-bar-btn w-full text-left group rounded px-1.5 py-1 transition ${active ? 'ring-1 ring-[var(--primary)] bg-[var(--background)]' : 'hover:bg-[var(--background)]'}">
             <div class="flex items-center justify-between text-xs mb-1 gap-2">
-              <span class="truncate font-medium">${g.label} <span class="text-[var(--muted-foreground)] font-normal">(${g.count})</span></span>
+              <span class="truncate font-medium">${esc(g.label)} <span class="text-[var(--muted-foreground)] font-normal">(${g.count})</span></span>
               <span class="font-mono tabular-nums shrink-0">${valText}</span>
             </div>
             <div class="w-full h-2 rounded-full bg-[var(--background)] overflow-hidden border border-[var(--border)]">
@@ -305,31 +284,43 @@
     }
 
     function renderScatter(rows) {
-      document.getElementById('scatterCount').textContent = `${rows.length} plotted`;
-      const W = 520, H = 250, padL = 44, padR = 16, padT = 14, padB = 30;
+      const yKey = state.scatterY;
+      const plotted = rows.filter(r => r[yKey] != null);
+      const W = 520, H = 250, padL = 48, padR = 16, padT = 14, padB = 30;
       const minLogV = Math.log10(450000);
-      const maxLogV = Math.log10(Math.max(20000000, ...rows.map(r => r.v * 1.15)));
-      const maxLp = Math.max(4, ...rows.map(r => r.lp * 1.12));
-      const maxEarn = Math.max(1000, ...rows.map(r => r.em));
+      const maxLogV = Math.log10(Math.max(20000000, ...plotted.map(r => r.v * 1.15)));
+      const maxEarn = Math.max(1000, ...plotted.map(r => r.em));
 
+      const isLogY = (yKey === 'out');
+      const maxY = Math.max(yKey === 'cmp' ? 0.2 : (yKey === 'out' ? 50 : 4), ...plotted.map(r => (r[yKey] || 0) * 1.12));
       const xOf = v => padL + ((Math.log10(Math.max(450000, v)) - minLogV) / (maxLogV - minLogV)) * (W - padL - padR);
-      const yOf = lp => (H - padB) - (lp / maxLp) * (H - padT - padB);
-      const rOf = em => 4.5 + Math.sqrt(em / maxEarn) * 12;
+      const yOf = val => {
+        if (isLogY) {
+          const lv = Math.log10(Math.max(0.5, val || 0.5));
+          const minL = Math.log10(0.5), maxL = Math.log10(Math.max(10, maxY));
+          return (H - padB) - ((lv - minL) / (maxL - minL)) * (H - padT - padB);
+        }
+        return (H - padB) - ((val || 0) / maxY) * (H - padT - padB);
+      };
+      const rOf = em => 4.5 + Math.sqrt(Math.max(0, em) / maxEarn) * 12;
 
       const xTicks = [500000, 1000000, 2000000, 5000000, 15000000].filter(t => Math.log10(t) <= maxLogV);
-      const yTicks = [0, 2, 4, 6, 8].filter(t => t <= maxLp);
+      const yTicks = isLogY
+        ? [1, 5, 25, 100, 500].filter(t => t <= maxY * 1.1)
+        : (yKey === 'cmp' ? [0, 0.1, 0.2, 0.4, 0.6].filter(t => t <= maxY) : [0, 2, 4, 6, 8].filter(t => t <= maxY));
 
+      const fmtY = t => isLogY ? `${t}x` : `${t}%`;
       const grid = [
         ...xTicks.map(t => `<line x1="${xOf(t)}" y1="${padT}" x2="${xOf(t)}" y2="${H-padB}" stroke="var(--border)" stroke-dasharray="2 3" />
           <text x="${xOf(t)}" y="${H-10}" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">${fmtNum(t)}</text>`),
         ...yTicks.map(t => `<line x1="${padL}" y1="${yOf(t)}" x2="${W-padR}" y2="${yOf(t)}" stroke="var(--border)" stroke-dasharray="2 3" />
-          <text x="${padL-6}" y="${yOf(t)+4}" text-anchor="end" fill="var(--muted-foreground)" font-size="12">${t}%</text>`)
+          <text x="${padL-6}" y="${yOf(t)+4}" text-anchor="end" fill="var(--muted-foreground)" font-size="12">${fmtY(t)}</text>`)
       ].join('');
 
-      const dots = rows.map(r => {
-        const cx = xOf(r.v).toFixed(1), cy = yOf(r.lp).toFixed(1), rad = rOf(r.em).toFixed(1);
+      const dots = plotted.map(r => {
+        const cx = xOf(r.v).toFixed(1), cy = yOf(r[yKey]).toFixed(1), rad = rOf(r.em).toFixed(1);
         const sel = state.selectedId === r.id;
-        return `<circle data-id="${r.id}" cx="${cx}" cy="${cy}" r="${rad}" fill="${STYLE_COLOR[r.st]}" fill-opacity="${sel ? 0.95 : 0.72}" stroke="${sel ? 'var(--foreground)' : 'var(--card)'}" stroke-width="${sel ? 2 : 1}" class="scatter-dot cursor-pointer"><title>${r.t.replace(/"/g,'&quot;')} · ${fmtNum(r.v)} views · ${r.lp}% likes · ${fmtUsd(r.em)}</title></circle>`;
+        return `<circle data-id="${r.id}" cx="${cx}" cy="${cy}" r="${rad}" fill="${STYLE_COLOR[r.st]}" fill-opacity="${sel ? 0.95 : 0.72}" stroke="${sel ? 'var(--foreground)' : 'var(--card)'}" stroke-width="${sel ? 2 : 1}" class="scatter-dot cursor-pointer"><title>${esc(r.t)} · ${fmtNum(r.v)} views · Outlier ${fmtOut(r.out)} · ${fmtUsd(r.em)}</title></circle>`;
       }).join('');
 
       document.getElementById('scatterWrap').innerHTML = `
@@ -355,33 +346,35 @@
           <div class="min-w-0">
             <div class="flex flex-wrap items-center gap-2 text-xs text-[var(--muted-foreground)]">
               <span class="inline-block w-2.5 h-2.5 rounded-full" style="background:${STYLE_COLOR[v.st]}"></span>
-              <span>${v.stl}</span>
+              <span>${esc(v.stl)}</span>
               <span>·</span>
-              <span>${v.c}</span>
+              <span>${esc(v.c)} (${v.subs ? fmtNum(v.subs)+' subs' : 'subs N/A'})</span>
               <span>·</span>
-              <span>Uploaded ${fmtDate(v.d)} (${v.days}d ago)</span>
+              <span>${fmtDate(v.d)} · ${v.lang.toUpperCase()} (${v.lt})</span>
+              ${v.ser ? '<span class="px-1.5 py-0.5 rounded bg-[var(--background)] border border-[var(--border)]">Series</span>' : ''}
             </div>
-            <h3 class="text-sm sm:text-base font-semibold mt-1">${v.t}</h3>
+            <h3 class="text-sm sm:text-base font-semibold mt-1">${esc(v.t)}</h3>
           </div>
           <div class="flex items-center gap-2 shrink-0">
             <a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener" class="px-2.5 py-1 text-xs rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-medium">Open YouTube ↗</a>
             <button id="closeInspector" class="px-2 py-1 text-xs rounded border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]">Close</button>
           </div>
         </div>
-        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 text-xs">
-          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]"><div class="text-[var(--muted-foreground)]">Views</div><div class="font-semibold tabular-nums mt-0.5">${v.v.toLocaleString()}</div></div>
-          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]"><div class="text-[var(--muted-foreground)]">Velocity</div><div class="font-semibold tabular-nums mt-0.5">${fmtNum(v.vel)} / day</div></div>
-          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]"><div class="text-[var(--muted-foreground)]">Likes / Ratio</div><div class="font-semibold tabular-nums mt-0.5">${fmtNum(v.l)} (${v.lp}%)</div></div>
+        <div class="grid grid-cols-2 sm:grid-cols-6 gap-2 text-xs">
+          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]"><div class="text-[var(--muted-foreground)]">Views / Velocity</div><div class="font-semibold tabular-nums mt-0.5">${fmtNum(v.v)} · ${fmtNum(v.vel)}/d</div></div>
+          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]"><div class="text-[var(--muted-foreground)]">Outlier Score</div><div class="font-semibold tabular-nums mt-0.5">${fmtOut(v.out)}</div></div>
+          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]"><div class="text-[var(--muted-foreground)]">Likes (%)</div><div class="font-semibold tabular-nums mt-0.5">${fmtNum(v.l)} (${v.lp}%)</div></div>
+          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]"><div class="text-[var(--muted-foreground)]">Comments (%)</div><div class="font-semibold tabular-nums mt-0.5">${v.cm != null ? fmtNum(v.cm)+' ('+v.cmp+'%)' : '—'}</div></div>
           <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]"><div class="text-[var(--muted-foreground)]">Est. Earnings</div><div class="font-semibold tabular-nums mt-0.5">${fmtUsd(v.em)} <span class="font-normal text-[var(--muted-foreground)]">(${fmtUsd(v.el)}–${fmtUsd(v.eh)})</span></div></div>
-          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]"><div class="text-[var(--muted-foreground)]">Format / Mid RPM</div><div class="font-semibold tabular-nums mt-0.5">${fmtDur(v.s, v.sh)} · $${v.rpm}</div></div>
+          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]"><div class="text-[var(--muted-foreground)]">$/Min ROI · RPM</div><div class="font-semibold tabular-nums mt-0.5">${v.roi != null ? fmtUsd(v.roi)+'/m' : '—'} · $${v.rpm}</div></div>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs pt-1">
           <div class="md:col-span-2 space-y-1">
-            <div class="text-[var(--muted-foreground)] font-medium">Storyline (${v.ar})</div>
-            <p class="leading-relaxed">${v.sm}</p>
+            <div class="text-[var(--muted-foreground)] font-medium">Storyline Summary (${esc(v.ar)})</div>
+            <p class="leading-relaxed">${esc(v.sm)}</p>
           </div>
           <div class="space-y-1.5">
-            <div><span class="text-[var(--muted-foreground)]">Detected Tools:</span> <span class="font-medium">${v.tl.length ? v.tl.join(', ') : 'Unstated (use visual forensics)'}</span></div>
+            <div><span class="text-[var(--muted-foreground)]">Detected Tools:</span> <span class="font-medium">${v.tl.length ? esc(v.tl.join(', ')) : 'Unstated (use visual forensics)'}</span></div>
             <div><span class="text-[var(--muted-foreground)]">RE Skill:</span> <code class="px-1.5 py-0.5 rounded bg-[var(--background)] border border-[var(--border)] text-[var(--code-foreground)]">.agents/skills/re-style-${v.st}/SKILL.md</code></div>
           </div>
         </div>
@@ -394,26 +387,43 @@
       document.getElementById('videoTbody').innerHTML = rows.length ? rows.map(r => {
         const sel = state.selectedId === r.id;
         return `
-          <tr data-id="${r.id}" class="video-row cursor-pointer transition ${sel ? 'bg-[var(--background)]' : 'hover:bg-[var(--background)]'}">
-            <td class="py-2 px-3 max-w-[280px]">
-              <div class="font-medium truncate">${r.t}</div>
-              <div class="text-[var(--muted-foreground)] truncate">${r.c} · ${fmtDur(r.s, r.sh)} · ${fmtDate(r.d)}</div>
+          <tr data-id="${r.id}" class="video-row cursor-pointer align-top transition ${sel ? 'bg-[var(--background)]' : 'hover:bg-[var(--background)]'}">
+            <td class="py-2 px-3 max-w-[240px]">
+              <div class="font-medium leading-snug line-clamp-2">${esc(r.t)}</div>
+              <div class="text-[var(--muted-foreground)] truncate mt-0.5">${esc(r.c)} · ${fmtDur(r.s, r.sh)} · ${fmtDate(r.d)}</div>
             </td>
-            <td class="py-2 px-2.5 whitespace-nowrap">
+            <td class="py-2 px-2 whitespace-nowrap">
               <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full border border-[var(--border)] bg-[var(--background)]">
                 <span class="w-2 h-2 rounded-full" style="background:${STYLE_COLOR[r.st]}"></span>
                 <span>${r.st}</span>
               </span>
+              <div class="text-[var(--muted-foreground)] mt-1 truncate max-w-[155px]">${esc(r.ar)}</div>
             </td>
-            <td class="py-2 px-2.5 text-right font-mono tabular-nums font-medium">${fmtNum(r.v)}</td>
-            <td class="py-2 px-2.5 text-right font-mono tabular-nums text-[var(--muted-foreground)]">${fmtNum(r.vel)}/d</td>
-            <td class="py-2 px-2.5 text-right font-mono tabular-nums">${fmtNum(r.l)} <span class="text-[var(--muted-foreground)]">(${r.lp}%)</span></td>
-            <td class="py-2 px-2.5 text-right font-mono tabular-nums font-medium">${fmtUsd(r.em)}</td>
-            <td class="py-2 px-2.5 max-w-[180px] truncate text-[var(--muted-foreground)]">${r.ar}</td>
-            <td class="py-2 px-2.5 max-w-[150px] truncate text-[var(--muted-foreground)]">${r.tl.length ? r.tl.join(', ') : '—'}</td>
+            <td class="py-2 px-2.5 max-w-[300px]">
+              <p class="leading-snug text-[var(--foreground)] line-clamp-3">${esc(r.sm)}</p>
+            </td>
+            <td class="py-2 px-2 text-right font-mono tabular-nums whitespace-nowrap">
+              <div class="font-medium">${fmtNum(r.v)}</div>
+              <div class="text-[var(--muted-foreground)]">${fmtNum(r.vel)}/d</div>
+            </td>
+            <td class="py-2 px-2 text-right font-mono tabular-nums whitespace-nowrap">
+              <div class="font-medium">${fmtOut(r.out)}</div>
+              <div class="text-[var(--muted-foreground)]">${r.subs ? fmtNum(r.subs)+' sub' : '—'}</div>
+            </td>
+            <td class="py-2 px-2 text-right font-mono tabular-nums whitespace-nowrap">
+              <div>${fmtNum(r.l)}</div>
+              <div class="text-[var(--muted-foreground)]">${r.lp}%</div>
+            </td>
+            <td class="py-2 px-2 text-right font-mono tabular-nums whitespace-nowrap">
+              <div>${r.cm != null ? fmtNum(r.cm) : '—'}</div>
+              <div class="text-[var(--muted-foreground)]">${r.cmp != null ? r.cmp+'%' : '—'}</div>
+            </td>
+            <td class="py-2 px-2 text-right font-mono tabular-nums whitespace-nowrap font-medium">${fmtUsd(r.em)}</td>
+            <td class="py-2 px-2 text-right font-mono tabular-nums whitespace-nowrap text-[var(--muted-foreground)]">${r.roi != null ? fmtUsd(r.roi)+'/m' : '—'}</td>
+            <td class="py-2 px-2 whitespace-nowrap uppercase font-mono text-[var(--muted-foreground)]">${esc(r.lang)}</td>
           </tr>
         `;
-      }).join('') : `<tr><td colspan="8" class="py-8 text-center text-[var(--muted-foreground)]">No videos match the current filters.</td></tr>`;
+      }).join('') : `<tr><td colspan="10" class="py-8 text-center text-[var(--muted-foreground)]">No videos match the current filters.</td></tr>`;
 
       document.querySelectorAll('.video-row').forEach(tr => {
         tr.onclick = () => {
@@ -435,16 +445,16 @@
 
     styleSel.onchange = e => { state.style = e.target.value; render(); };
     document.getElementById('formatFilter').onchange = e => { state.format = e.target.value; render(); };
+    document.getElementById('langFilter').onchange = e => { state.lang = e.target.value; render(); };
     document.getElementById('minViewsFilter').onchange = e => { state.minViews = Number(e.target.value); render(); };
     document.getElementById('sortFilter').onchange = e => { state.sort = e.target.value; render(); };
     document.getElementById('searchInput').oninput = e => { state.q = e.target.value; render(); };
-    document.getElementById('toggleFiltersBtn').onclick = () => {
-      document.getElementById('filterPanel').classList.toggle('hidden');
-    };
+    document.getElementById('toggleFiltersBtn').onclick = () => document.getElementById('filterPanel').classList.toggle('hidden');
     document.getElementById('resetBtn').onclick = () => {
-      Object.assign(state, { style: 'all', format: 'all', minViews: 500000, sort: 'views', q: '', selectedId: null });
+      Object.assign(state, { style: 'all', format: 'all', lang: 'all', minViews: 500000, sort: 'views', q: '', selectedId: null });
       styleSel.value = 'all';
       document.getElementById('formatFilter').value = 'all';
+      document.getElementById('langFilter').value = 'all';
       document.getElementById('minViewsFilter').value = '500000';
       document.getElementById('sortFilter').value = 'views';
       document.getElementById('searchInput').value = '';
@@ -456,6 +466,16 @@
         document.querySelectorAll('.metric-tab').forEach(b => {
           const active = b.dataset.metric === state.metric;
           b.className = `metric-tab px-2 py-1 rounded border border-[var(--border)] ${active ? 'bg-[var(--primary)] text-[var(--primary-foreground)]' : 'bg-[var(--background)] text-[var(--muted-foreground)]'}`;
+        });
+        render();
+      };
+    });
+    document.querySelectorAll('.axis-tab').forEach(btn => {
+      btn.onclick = () => {
+        state.scatterY = btn.dataset.y;
+        document.querySelectorAll('.axis-tab').forEach(b => {
+          const active = b.dataset.y === state.scatterY;
+          b.className = `axis-tab px-2 py-1 rounded border border-[var(--border)] ${active ? 'bg-[var(--primary)] text-[var(--primary-foreground)]' : 'bg-[var(--background)] text-[var(--muted-foreground)]'}`;
         });
         render();
       };

@@ -90,11 +90,9 @@ Audit both the reference video (for model fingerprinting) and your reconstructed
 
 | Evidence ID | Title | Views | Likes | Est. Earnings (Mid) | Storyline Archetype | Detected Tools |
 | --- | --- | ---: | ---: | ---: | --- | --- |
-| `EV-REF-01` | [MORA - Short Horror Film](https://www.youtube.com/watch?v=mUXpTAdu_8U) | 6.24M | 83.4K | $29,833 | Horror / Found Footage / Phobia | Midjourney, ComfyUI / Stable Diffusion |
-| `EV-REF-02` | [LEVIATHAN \| AI Short Film \| Higgsfield Talent Contest](https://www.youtube.com/watch?v=kJi_Z4IeE_A) | 4.09M | 21.6K | $15,050 | Horror / Found Footage / Phobia | Inferred |
-| `EV-REF-03` | [You’re in an AI video](https://www.youtube.com/watch?v=rHDf2DCnBKw) | 4.01M | 95.8K | $337 | Visual Showcase / Short Film | Inferred |
-| `EV-REF-04` | [Pizza Nuggets Ad 1993 (Found Footage) - AI Made](https://www.youtube.com/watch?v=Zrg4t3_PdLM) | 1.50M | 33.7K | $5,517 | Horror / Found Footage / Phobia | Runway Gen-3/4, Midjourney |
-| `EV-REF-05` | [Surreal AI Film • The Quiet People By The Sea (4K)](https://www.youtube.com/watch?v=zOS0oOeTO64) | 1.47M | 31.4K | $5,421 | Visual Showcase / Short Film | Google Veo, Midjourney, Suno / Udio |
-| `EV-REF-06` | [Why Old AI Generated Videos Are So Terrifying](https://www.youtube.com/watch?v=nVQSbNJI0Gg) | 1.06M | 36.1K | $3,896 | Horror / Found Footage / Phobia | Inferred |
-| `EV-REF-07` | [MARCO POLO \| Short AI movie\| Higgsfield Film Festival](https://www.youtube.com/watch?v=odUiyPKVOOQ) | 749.7K | 11.6K | $2,759 | Horror / Found Footage / Phobia | Inferred |
-| `EV-REF-08` | [SHADOWBORNE - Welcome to the Nightmare \| Chapter Three \| Epic Dark Fantasy Short Film 2026](https://www.youtube.com/watch?v=MFBdD2JkyDk) | 561.5K | 6.3K | $2,684 | Horror / Found Footage / Phobia | Seedance |
+| `EV-REF-01` | [MORA - Short Horror Film](https://www.youtube.com/watch?v=mUXpTAdu_8U) | 6.24M | 83.4K | $29,834 | Horror / Found Footage / Phobia | Inferred |
+| `EV-REF-02` | [You’re in an AI video](https://www.youtube.com/watch?v=rHDf2DCnBKw) | 4.01M | 95.8K | $337 | Visual Showcase / Short Film | Inferred |
+| `EV-REF-03` | [Pizza Nuggets Ad 1993 (Found Footage) - AI Made](https://www.youtube.com/watch?v=Zrg4t3_PdLM) | 1.50M | 33.7K | $5,517 | Horror / Found Footage / Phobia | Runway Gen-3/4, Midjourney |
+| `EV-REF-04` | [Surreal AI Film • The Quiet People By The Sea (4K)](https://www.youtube.com/watch?v=zOS0oOeTO64) | 1.47M | 31.4K | $5,421 | Visual Showcase / Short Film | Google Veo, Midjourney, Suno / Udio |
+| `EV-REF-05` | [Why Old AI Generated Videos Are So Terrifying](https://www.youtube.com/watch?v=nVQSbNJI0Gg) | 1.06M | 36.1K | $3,896 | Horror / Found Footage / Phobia | Inferred |
+| `EV-REF-06` | [MARCO POLO \| Short AI movie\| Higgsfield Film Festival](https://www.youtube.com/watch?v=odUiyPKVOOQ) | 749.8K | 11.6K | $2,759 | Horror / Found Footage / Phobia | Inferred |

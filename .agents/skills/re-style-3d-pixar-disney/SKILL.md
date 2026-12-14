@@ -91,4 +91,4 @@ Audit both the reference video (for model fingerprinting) and your reconstructed
 | Evidence ID | Title | Views | Likes | Est. Earnings (Mid) | Storyline Archetype | Detected Tools |
 | --- | --- | ---: | ---: | ---: | --- | --- |
 | `EV-REF-01` | [I Built a Supercar from a GIANT TREE! 😱🚗🪵 \| Wooden Lamborghini 3D Cat Story (A1-A2 Level)](https://www.youtube.com/watch?v=_-E4rkBvL1M) | 1.26M | 1.6K | $4,882 | Emotional Character / Animal Arc | Inferred |
-| `EV-REF-02` | [I Built a Supercar from MUD! 😱🚗🟤 \| Heartwarming 3D Cat Story (A1-A2 Level)](https://www.youtube.com/watch?v=3hfxfW_gC1U) | 973.6K | 2.1K | $3,768 | Emotional Character / Animal Arc | Inferred |
+| `EV-REF-02` | [I Built a Supercar from MUD! 😱🚗🟤 \| Heartwarming 3D Cat Story (A1-A2 Level)](https://www.youtube.com/watch?v=3hfxfW_gC1U) | 973.9K | 2.1K | $3,769 | Emotional Character / Animal Arc | Inferred |

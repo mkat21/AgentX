@@ -14,7 +14,7 @@ import yt_dlp
 
 from .cache import VideoMetadataCache
 from .classifier import classify_video, is_likely_non_creation_title
-from .earnings import estimate_earnings
+from .earnings import detect_language, estimate_earnings
 from .models import VideoRecord
 from .storyline import extract_storyline
 from .taxonomy import ART_STYLES, GENERAL_AI_DISCOVERY_QUERIES
@@ -96,6 +96,17 @@ def _detect_is_short(info: dict, duration: int) -> bool:
     return False
 
 
+def _compute_views_per_day(views: int, upload_date: str | None) -> float | None:
+    if not upload_date or len(str(upload_date)) != 8:
+        return None
+    try:
+        dt = datetime.strptime(str(upload_date), "%Y%m%d").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return None
+    days = max(1, (datetime.now(timezone.utc) - dt).days)
+    return round(views / days, 1)
+
+
 def _record_from_info(
     info: dict,
     discovery_query: str = "",
@@ -109,6 +120,10 @@ def _record_from_info(
     views = int(info.get("view_count") or 0)
     likes_raw = info.get("like_count")
     likes = int(likes_raw) if likes_raw is not None else None
+    comments_raw = info.get("comment_count")
+    comments = int(comments_raw) if comments_raw is not None else None
+    subs_raw = info.get("channel_follower_count")
+    channel_subscribers = int(subs_raw) if (subs_raw is not None and int(subs_raw) > 0) else None
     duration = int(info.get("duration") or 0)
     is_short = _detect_is_short(info, duration)
 
@@ -119,6 +134,12 @@ def _record_from_info(
     channel_id = info.get("channel_id") or info.get("uploader_id")
     upload_date = info.get("upload_date")
     url = str(info.get("webpage_url") or f"https://www.youtube.com/watch?v={video_id}")
+
+    language, language_tier = detect_language(
+        title=title,
+        description=description,
+        raw_language=info.get("language"),
+    )
 
     cls = classify_video(
         title=title,
@@ -143,9 +164,13 @@ def _record_from_info(
         duration_seconds=duration,
         is_short=is_short,
         art_style=cls.art_style,
+        language_tier=language_tier,
     )
 
     like_ratio = round((likes / views) * 100.0, 2) if (likes is not None and views > 0) else None
+    comment_ratio = round((comments / views) * 100.0, 3) if (comments is not None and views > 0) else None
+    outlier_score = round(views / channel_subscribers, 2) if channel_subscribers else None
+    views_per_day = _compute_views_per_day(views, str(upload_date) if upload_date else None)
     desc_snippet = description[:360].replace("\n", " ").strip()
 
     record = VideoRecord(
@@ -173,6 +198,13 @@ def _record_from_info(
         description_snippet=desc_snippet,
         discovery_query=discovery_query,
         scraped_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        channel_subscribers=channel_subscribers,
+        outlier_score=outlier_score,
+        comments=comments,
+        comment_ratio_pct=comment_ratio,
+        views_per_day=views_per_day,
+        language=language,
+        language_tier=language_tier,
     )
     return record, cls.is_ai_video
 
@@ -206,6 +238,7 @@ class YouTubeAIVideoScraper:
             "skip_download": True,
             "ignoreerrors": True,
             "ignore_no_formats_error": True,
+            "js_runtimes": {"node": {}},
             "logger": _SilentYDLLogger(),
         }
 

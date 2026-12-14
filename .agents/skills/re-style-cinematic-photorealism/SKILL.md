@@ -91,7 +91,9 @@ Audit both the reference video (for model fingerprinting) and your reconstructed
 
 | Evidence ID | Title | Views | Likes | Est. Earnings (Mid) | Storyline Archetype | Detected Tools |
 | --- | --- | ---: | ---: | ---: | --- | --- |
-| `EV-REF-01` | [Tsunami hits The Lucky Cruise Ship but failed to sink \| Short Film (Ai Cinematic)](https://www.youtube.com/watch?v=6mAUWZDCt-s) | 3.59M | 25.4K | $18,764 | Visual Showcase / Short Film | Seedance |
-| `EV-REF-02` | [The Sacred Healer - Awakening the Royal Bloodline - ENGLISH SUB FULL MOVIES #shorts #drama #movies](https://www.youtube.com/watch?v=9AME0-JP47U) | 2.27M | 13.3K | $11,879 | Historical / Mythological Epic | Inferred |
-| `EV-REF-03` | [Copernicus (2024) (Trailer) \| 4K AI Short Film](https://www.youtube.com/watch?v=VZuMcqI9xoo) | 909.0K | 10.7K | $3,654 | Concept Trailer / Reimagining | Midjourney, ElevenLabs |
-| `EV-REF-04` | [The Legend of Zelda: AI Movie Trailer! \| Made by VideoMax AI & Midjourney](https://www.youtube.com/watch?v=0tXVP93KjGM) | 649.1K | 6.9K | $2,609 | Concept Trailer / Reimagining | Midjourney |
+| `EV-REF-01` | [LEVIATHAN \| AI Short Film \| Higgsfield Talent Contest](https://www.youtube.com/watch?v=kJi_Z4IeE_A) | 4.09M | 21.6K | $16,445 | Visual Showcase / Short Film | Inferred |
+| `EV-REF-02` | [Tsunami hits The Lucky Cruise Ship but failed to sink \| Short Film (Ai Cinematic)](https://www.youtube.com/watch?v=6mAUWZDCt-s) | 3.59M | 25.4K | $6,568 | Visual Showcase / Short Film | Inferred |
+| `EV-REF-03` | [The Sacred Healer - Awakening the Royal Bloodline - ENGLISH SUB FULL MOVIES #shorts #drama #movies](https://www.youtube.com/watch?v=9AME0-JP47U) | 2.27M | 13.3K | $11,885 | Historical / Mythological Epic | Inferred |
+| `EV-REF-04` | [[ AI MOVIE ] The Alpha King Rejected the Wrong Bride… Now He Can't Let Her Go [PART 1]](https://www.youtube.com/watch?v=ffiUowqCdkg) | 1.35M | 5.6K | $7,082 | Visual Showcase / Short Film | ElevenLabs |
+| `EV-REF-05` | [Copernicus (2024) (Trailer) \| 4K AI Short Film](https://www.youtube.com/watch?v=VZuMcqI9xoo) | 909.0K | 10.7K | $3,654 | Concept Trailer / Reimagining | ElevenLabs |
+| `EV-REF-06` | [The Legend of Zelda: AI Movie Trailer! \| Made by VideoMax AI & Midjourney](https://www.youtube.com/watch?v=0tXVP93KjGM) | 649.1K | 6.9K | $2,609 | Concept Trailer / Reimagining | Midjourney |

@@ -150,6 +150,10 @@ def extract_storyline(
             f"(themes: {', '.join(themes)})."
         )
 
+    is_series = bool(
+        re.search(r"\b(?:episode|ep\.?|chapter|part|season)\s*(?:\d+|one|two|three|iv|v)\b", title_low)
+    )
+
     return StorylineAnalysis(
         hook=hook,
         summary=summary_body,
@@ -157,5 +161,6 @@ def extract_storyline(
         themes=themes,
         chapters=chapter_titles,
         pacing_format=_classify_pacing(duration_seconds, is_short),
+        is_series=is_series,
         evidence_sources=evidence_sources,
     )

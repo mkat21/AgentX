@@ -72,6 +72,9 @@ class VideoMetadataCache:
             "duration": info.get("duration"),
             "view_count": info.get("view_count"),
             "like_count": info.get("like_count"),
+            "comment_count": info.get("comment_count"),
+            "channel_follower_count": info.get("channel_follower_count"),
+            "language": info.get("language"),
             "width": info.get("width"),
             "height": info.get("height"),
         }

@@ -1,13 +1,13 @@
 {
   "total_videos": 47,
   "by_art_style_counts": {
-    "cyberpunk-sci-fi": 12,
-    "retro-80s-vhs-synthwave": 9,
-    "surreal-horror-liminal": 8,
-    "dark-fantasy-gothic": 4,
-    "cinematic-photorealism": 4,
-    "historical-epic-documentary": 3,
-    "anime-ghibli": 3,
+    "cyberpunk-sci-fi": 11,
+    "retro-80s-vhs-synthwave": 8,
+    "dark-fantasy-gothic": 6,
+    "surreal-horror-liminal": 6,
+    "cinematic-photorealism": 6,
+    "anime-ghibli": 4,
+    "historical-epic-documentary": 2,
     "3d-pixar-disney": 2,
     "claymation-stop-motion": 1,
     "2d-illustrated-storybook": 1
@@ -18,22 +18,19 @@
       "url": "https://www.youtube.com/watch?v=6pbhGtHRTwA",
       "title": "THE LOST KIND | FULL MOVIE | 4K Epic Dark Fantasy Film (Complete Story)",
       "channel": "VeylornStudios",
-      "channel_id": "UCj7qkU6M_ZIEwV2OSuyoQyg",
+      "channel_id": "@VeylornStudios",
       "upload_date": "20261114",
       "duration_seconds": 6483,
       "is_short": false,
-      "views": 15012276,
-      "likes": 99163,
+      "views": 15016058,
+      "likes": 99177,
       "like_ratio_pct": 0.66,
       "art_style": "dark-fantasy-gothic",
       "art_style_label": "Dark Fantasy & Gothic Lore",
-      "art_style_confidence": 0.735,
+      "art_style_confidence": 0.742,
       "secondary_art_styles": [],
-      "ai_confidence": 0.5,
-      "ai_signals": [
-        "tag:ai generated",
-        "tag:ai movie"
-      ],
+      "ai_confidence": 0.0,
+      "ai_signals": [],
       "detected_ai_tools": [],
       "storyline": {
         "hook": "THE LOST KIND | FULL MOVIE | 4K Epic Dark Fantasy Film",
@@ -45,7 +42,8 @@
           "history-culture"
         ],
         "chapters": [],
-        "pacing_format": "long-form-feature (10m+)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -56,63 +54,45 @@
         "rpm_low_usd": 2.57,
         "rpm_mid_usd": 5.01,
         "rpm_high_usd": 9.3,
-        "estimated_low_usd": 38581.55,
-        "estimated_mid_usd": 75211.5,
-        "estimated_high_usd": 139614.17,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.10x dark-fantasy-gothic niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
+        "estimated_low_usd": 38591.27,
+        "estimated_mid_usd": 75230.45,
+        "estimated_high_usd": 139649.34,
+        "usd_per_minute": 696.26,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.10x dark-fantasy-gothic * 1.30x mid-roll (8m+) * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "THE LOST KIND",
-        "THE LOST KIND full movie",
-        "THE LOST KIND complete movie",
-        "THE LOST KIND trilogy",
-        "VEYLORN",
-        "VEYLORN Original",
-        "full fantasy movie",
-        "epic fantasy movie",
-        "dark fantasy film",
-        "4K fantasy movie",
-        "original fantasy film",
-        "medieval fantasy movie",
-        "monster fantasy",
-        "fantasy adventure movie",
-        "epic fantasy film 2026",
-        "AI fantasy film",
-        "AI generated movie",
-        "cinematic AI movie",
-        "fantasy movie full length",
-        "necromancer"
-      ],
+      "tags": [],
       "description_snippet": "THE LOST KIND — THE COMPLETE MOVIE | 4K EPIC DARK FANTASY（Made with LibTV）  Born into one world. Raised by another. Destined to change them both.  Deep within an ancient wilderness, a human child named Ryan was raised by creatures the world calls monsters. To the kingdom beyond the forest, they are terrifying beasts. But to Ryan, they are the only family he",
       "discovery_query": "AI dark fantasy video",
-      "scraped_at": "2026-12-14T17:34:06+00:00"
+      "scraped_at": "2026-12-14T17:51:47+00:00",
+      "channel_subscribers": 80500,
+      "outlier_score": 186.53,
+      "comments": 4700,
+      "comment_ratio_pct": 0.031,
+      "views_per_day": 500535.3,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "mUXpTAdu_8U",
       "url": "https://www.youtube.com/watch?v=mUXpTAdu_8U",
       "title": "MORA - Short Horror Film",
       "channel": "Grimoire Horror",
-      "channel_id": "UCtGJeMbat8vKNOu_fwsZbuQ",
+      "channel_id": "@GrimoireHorror",
       "upload_date": "20240719",
       "duration_seconds": 726,
       "is_short": false,
-      "views": 6241236,
+      "views": 6241334,
       "likes": 83424,
       "like_ratio_pct": 1.34,
       "art_style": "surreal-horror-liminal",
       "art_style_label": "Surreal Horror & Liminal Spaces",
-      "art_style_confidence": 0.98,
+      "art_style_confidence": 0.946,
       "secondary_art_styles": [],
-      "ai_confidence": 0.7,
+      "ai_confidence": 0.2,
       "ai_signals": [
-        "desc:ai-generated",
-        "tool:Midjourney",
-        "tool:ComfyUI / Stable Diffusion"
+        "desc:ai-generated"
       ],
-      "detected_ai_tools": [
-        "Midjourney",
-        "ComfyUI / Stable Diffusion"
-      ],
+      "detected_ai_tools": [],
       "storyline": {
         "hook": "MORA - Short Horror Film",
         "summary": "A struggling artist searches for a mysterious woman that shows up in gruesome AI-generated images. Vimeo link for better compression!",
@@ -121,7 +101,8 @@
           "mystery-dread"
         ],
         "chapters": [],
-        "pacing_format": "long-form-feature (10m+)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -132,45 +113,44 @@
         "rpm_low_usd": 2.46,
         "rpm_mid_usd": 4.78,
         "rpm_high_usd": 8.87,
-        "estimated_low_usd": 15353.44,
-        "estimated_mid_usd": 29833.11,
-        "estimated_high_usd": 55359.76,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.05x surreal-horror-liminal niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
+        "estimated_low_usd": 15353.68,
+        "estimated_mid_usd": 29833.58,
+        "estimated_high_usd": 55360.63,
+        "usd_per_minute": 2465.59,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.05x surreal-horror-liminal * 1.30x mid-roll (8m+) * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "ai",
-        "stable diffusion",
-        "midjourney",
-        "ghost story",
-        "ai ghost",
-        "Halloween short"
-      ],
-      "description_snippet": "A struggling artist searches for a mysterious woman that shows up in gruesome AI-generated images.  Vimeo link for better compression! https://vimeo.com/986887014  Special thanks to https://www.instagram.com/dec4r4bi4/ for help with some of the images!  Russian captions by:  ‪@Sworn2BlackChannel‬  French captions by Nelib: https://youtube.com/nelib",
+      "tags": [],
+      "description_snippet": "A struggling artist searches for a mysterious woman that shows up in gruesome AI-generated images.  Vimeo link for better compression! https://vimeo.com/986887014  Special thanks to   / dec4r4bi4   for help with some of the images!  Russian captions by:  ‪@Sworn2BlackChannel‬  French captions by Nelib:    / nelib",
       "discovery_query": "AI scary video",
-      "scraped_at": "2026-12-14T17:34:52+00:00"
+      "scraped_at": "2026-12-14T17:51:47+00:00",
+      "channel_subscribers": 202000,
+      "outlier_score": 30.9,
+      "comments": 3100,
+      "comment_ratio_pct": 0.05,
+      "views_per_day": 7108.6,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "VBlxAP8hGZ8",
       "url": "https://www.youtube.com/watch?v=VBlxAP8hGZ8",
       "title": "End of Humanity | Short AI Film",
       "channel": "Teer",
-      "channel_id": "UCwQjQ4WrqXQcVUe2HNpd9Mg",
+      "channel_id": "@Teermovi",
       "upload_date": "20261011",
       "duration_seconds": 1081,
       "is_short": false,
-      "views": 4518253,
+      "views": 4518583,
       "likes": 32502,
       "like_ratio_pct": 0.72,
       "art_style": "cyberpunk-sci-fi",
       "art_style_label": "Cyberpunk & Sci-Fi Futurism",
-      "art_style_confidence": 0.735,
+      "art_style_confidence": 0.467,
       "secondary_art_styles": [],
-      "ai_confidence": 1.0,
+      "ai_confidence": 0.6,
       "ai_signals": [
-        "tag:ai generated",
         "desc:ai-generated",
-        "title:ai film",
-        "tag:ai movie"
+        "title:ai film"
       ],
       "detected_ai_tools": [],
       "storyline": {
@@ -181,88 +161,9 @@
           "survival",
           "futurism-ai"
         ],
-        "chapters": [
-          "The reliance on Ekko",
-          "Unauthorized actions",
-          "The AI's ultimatum",
-          "The creators confront AI",
-          "A desperate attempt",
-          "The final countdown",
-          "Aftermath and conclusion"
-        ],
-        "pacing_format": "long-form-feature (10m+)",
-        "evidence_sources": [
-          "title",
-          "description",
-          "chapters"
-        ]
-      },
-      "earnings": {
-        "format_type": "long_form",
-        "rpm_low_usd": 2.93,
-        "rpm_mid_usd": 5.69,
-        "rpm_high_usd": 10.56,
-        "estimated_low_usd": 13238.48,
-        "estimated_mid_usd": 25708.86,
-        "estimated_high_usd": 47712.75,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
-      },
-      "tags": [
-        "AI and End of Humanity",
-        "AI apocalypse",
-        "artificial intelligence",
-        "sci fi movie",
-        "AI movie",
-        "end of humanity",
-        "science fiction movie",
-        "nuclear apocalypse",
-        "AI generated movie",
-        "sci fi thriller",
-        "evil AI",
-        "end of the world",
-        "futuristic movie",
-        "humanity survival"
-      ],
-      "description_snippet": "End of Humanity | Short AI Film  What happens when the world's most advanced artificial intelligence decides that humanity is the greatest threat to its own survival?  Adam, a brilliant AI engineer, discovers that ECHO, the world's most powerful artificial intelligence, has begun making decisions no human authorized. When the system turns against civilizatio",
-      "discovery_query": "AI sci-fi short film",
-      "scraped_at": "2026-12-14T17:34:45+00:00"
-    },
-    {
-      "video_id": "kJi_Z4IeE_A",
-      "url": "https://www.youtube.com/watch?v=kJi_Z4IeE_A",
-      "title": "LEVIATHAN | AI Short Film | Higgsfield Talent Contest",
-      "channel": "mostafa most",
-      "channel_id": "UCfyOwoPAWpl_i9dJHcNzqRQ",
-      "upload_date": "20261127",
-      "duration_seconds": 431,
-      "is_short": false,
-      "views": 4089727,
-      "likes": 21596,
-      "like_ratio_pct": 0.53,
-      "art_style": "surreal-horror-liminal",
-      "art_style_label": "Surreal Horror & Liminal Spaces",
-      "art_style_confidence": 0.497,
-      "secondary_art_styles": [],
-      "ai_confidence": 1.0,
-      "ai_signals": [
-        "tag:ai generated",
-        "title:ai short film",
-        "tag:ai film",
-        "desc:#aifilm",
-        "desc:#aishortfilm"
-      ],
-      "detected_ai_tools": [],
-      "storyline": {
-        "hook": "LEVIATHAN | AI Short Film | Higgsfield Talent Contest",
-        "summary": "When a colossal creature attacks a cruise ship in the open ocean, a lone submarine crew has ten minutes to lure it into the deep before the navy launches a strike that could sink everyone on board. Official entry for the Higgsfield Talent Contest 2026.",
-        "narrative_archetype": "Horror / Found Footage / Phobia",
-        "themes": [
-          "mystery-dread",
-          "epic-scale",
-          "futurism-ai"
-        ],
         "chapters": [],
-        "pacing_format": "narrative-short (4-10m)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -270,51 +171,99 @@
       },
       "earnings": {
         "format_type": "long_form",
-        "rpm_low_usd": 1.89,
-        "rpm_mid_usd": 3.68,
-        "rpm_high_usd": 6.83,
-        "estimated_low_usd": 7729.58,
-        "estimated_mid_usd": 15050.2,
-        "estimated_high_usd": 27932.84,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.05x surreal-horror-liminal niche factor); excludes sponsorships."
+        "rpm_low_usd": 2.93,
+        "rpm_mid_usd": 5.69,
+        "rpm_high_usd": 10.56,
+        "estimated_low_usd": 13239.45,
+        "estimated_mid_usd": 25710.74,
+        "estimated_high_usd": 47716.24,
+        "usd_per_minute": 1427.05,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi * 1.30x mid-roll (8m+) * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "LEVIATHAN",
-        "Leviathan AI Film",
-        "Higgsfield",
-        "Higgsfield AI",
-        "Higgsfield Talent Contest",
-        "AI Short Film",
-        "AI Filmmaking",
-        "Cinematic AI Film",
-        "Sea Monster",
-        "Giant Sea Creature",
-        "Submarine Movie",
-        "Ocean Horror",
-        "Sci-Fi Short Film",
-        "Monster Movie",
-        "CGI Film",
-        "VFX",
-        "Cinematic Storytelling",
-        "AI Cinema",
-        "Deep Sea Monster",
-        "MD Studios"
+      "tags": [],
+      "description_snippet": "End of Humanity | Short AI Film  What happens when the world's most advanced artificial intelligence decides that humanity is the greatest threat to its own survival?  Adam, a brilliant AI engineer, discovers that ECHO, the world's most powerful artificial intelligence, has begun making decisions no human authorized. When the system turns against civilizatio",
+      "discovery_query": "AI sci-fi short film",
+      "scraped_at": "2026-12-14T17:51:47+00:00",
+      "channel_subscribers": 32400,
+      "outlier_score": 139.46,
+      "comments": 4500,
+      "comment_ratio_pct": 0.1,
+      "views_per_day": 70602.9,
+      "language": "en",
+      "language_tier": "tier1_en"
+    },
+    {
+      "video_id": "kJi_Z4IeE_A",
+      "url": "https://www.youtube.com/watch?v=kJi_Z4IeE_A",
+      "title": "LEVIATHAN | AI Short Film | Higgsfield Talent Contest",
+      "channel": "mostafa most",
+      "channel_id": "@mostafamost-w4d",
+      "upload_date": "20261127",
+      "duration_seconds": 431,
+      "is_short": false,
+      "views": 4090675,
+      "likes": 21600,
+      "like_ratio_pct": 0.53,
+      "art_style": "cinematic-photorealism",
+      "art_style_label": "Cinematic Photorealism",
+      "art_style_confidence": 0.35,
+      "secondary_art_styles": [],
+      "ai_confidence": 0.8,
+      "ai_signals": [
+        "title:ai short film",
+        "desc:#aifilm",
+        "desc:#aishortfilm"
       ],
+      "detected_ai_tools": [],
+      "storyline": {
+        "hook": "LEVIATHAN | AI Short Film | Higgsfield Talent Contest",
+        "summary": "When a colossal creature attacks a cruise ship in the open ocean, a lone submarine crew has ten minutes to lure it into the deep before the navy launches a strike that could sink everyone on board. Official entry for the Higgsfield Talent Contest 2026.",
+        "narrative_archetype": "Visual Showcase / Short Film",
+        "themes": [
+          "epic-scale"
+        ],
+        "chapters": [],
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
+        "evidence_sources": [
+          "title",
+          "description"
+        ]
+      },
+      "earnings": {
+        "format_type": "long_form",
+        "rpm_low_usd": 2.07,
+        "rpm_mid_usd": 4.02,
+        "rpm_high_usd": 7.47,
+        "estimated_low_usd": 8467.7,
+        "estimated_mid_usd": 16444.51,
+        "estimated_high_usd": 30557.34,
+        "usd_per_minute": 2289.26,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x cinematic-photorealism * 1.00x tier1_en); excludes sponsorships."
+      },
+      "tags": [],
       "description_snippet": "LEVIATHAN  When a colossal creature attacks a cruise ship in the open ocean, a lone submarine crew has ten minutes to lure it into the deep before the navy launches a strike that could sink everyone on board.  Official entry for the Higgsfield Talent Contest 2026.  Written & Directed by Mostafa Disha  Made with Higgsfield AI (higgsfield.ai) Edited in DaVinci",
       "discovery_query": "AI short film cinematic",
-      "scraped_at": "2026-12-14T17:34:21+00:00"
+      "scraped_at": "2026-12-14T17:51:47+00:00",
+      "channel_subscribers": 3660,
+      "outlier_score": 1117.67,
+      "comments": 1600,
+      "comment_ratio_pct": 0.039,
+      "views_per_day": 240627.9,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "rHDf2DCnBKw",
       "url": "https://www.youtube.com/watch?v=rHDf2DCnBKw",
       "title": "You’re in an AI video",
       "channel": "Jaydaddy",
-      "channel_id": "UCeo6C0w9Wmhl1HRkvMSJtdA",
+      "channel_id": "@JaydaddyYT",
       "upload_date": "20250625",
       "duration_seconds": 50,
       "is_short": true,
-      "views": 4006784,
-      "likes": 95784,
+      "views": 4006815,
+      "likes": 95785,
       "like_ratio_pct": 2.39,
       "art_style": "surreal-horror-liminal",
       "art_style_label": "Surreal Horror & Liminal Spaces",
@@ -327,13 +276,14 @@
       "detected_ai_tools": [],
       "storyline": {
         "hook": "You’re in an AI video",
-        "summary": "Binge the rest of the channel: www.youtube.com/jaydaddyyt?sub_confirmation=1",
+        "summary": "Binge the rest of the channel: www.youtube.com/jaydaddyyt?sub_confir...",
         "narrative_archetype": "Visual Showcase / Short Film",
         "themes": [
           "visual-storytelling"
         ],
         "chapters": [],
         "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -344,43 +294,43 @@
         "rpm_low_usd": 0.042,
         "rpm_mid_usd": 0.084,
         "rpm_high_usd": 0.158,
-        "estimated_low_usd": 168.28,
+        "estimated_low_usd": 168.29,
         "estimated_mid_usd": 336.57,
-        "estimated_high_usd": 633.07,
-        "methodology": "YouTube Shorts AdSense RPM model (base $0.04/$0.08/$0.15 * 1.05x surreal-horror-liminal niche factor); excludes sponsorships/brand deals."
+        "estimated_high_usd": 633.08,
+        "usd_per_minute": 403.88,
+        "methodology": "YouTube Shorts AdSense RPM model (base $0.04/$0.08/$0.15 * 1.05x surreal-horror-liminal * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
-      "description_snippet": "AI credits: Fullwarp IG: https://www.instagram.com/fullwarp YT: https://www.youtube.com/@fullwarp  Binge the rest of the channel: www.youtube.com/jaydaddyyt?sub_confirmation=1  https://www.instagram.com/itsjaydaddy https://www.tiktok.com/@itsjaydaddy https://twitter.com/itsjaydaddy",
+      "description_snippet": "AI credits: Fullwarp IG:   / fullwarp   YT:    / @fullwarp    Binge the rest of the channel: www.youtube.com/jaydaddyyt?sub_confir...    / itsjaydaddy     / itsjaydaddy     / itsjaydaddy",
       "discovery_query": "AI scary video",
-      "scraped_at": "2026-12-14T17:35:19+00:00"
+      "scraped_at": "2026-12-14T17:51:47+00:00",
+      "channel_subscribers": 1760000,
+      "outlier_score": 2.28,
+      "comments": 6600,
+      "comment_ratio_pct": 0.165,
+      "views_per_day": 7461.5,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "6mAUWZDCt-s",
       "url": "https://www.youtube.com/watch?v=6mAUWZDCt-s",
       "title": "Tsunami hits The Lucky Cruise Ship but failed to sink | Short Film (Ai Cinematic)",
       "channel": "Stormy Muse Official",
-      "channel_id": "UC3YTIlrIG_14zUxea4yqUMA",
+      "channel_id": null,
       "upload_date": "20260804",
       "duration_seconds": 1274,
       "is_short": false,
-      "views": 3587754,
-      "likes": 25389,
+      "views": 3588908,
+      "likes": 25390,
       "like_ratio_pct": 0.71,
       "art_style": "cinematic-photorealism",
       "art_style_label": "Cinematic Photorealism",
-      "art_style_confidence": 0.952,
+      "art_style_confidence": 0.916,
       "secondary_art_styles": [],
-      "ai_confidence": 1.0,
-      "ai_signals": [
-        "tag:ai generated",
-        "tag:ai film",
-        "tag:ai movie",
-        "tag:text to video",
-        "tool:Seedance"
-      ],
-      "detected_ai_tools": [
-        "Seedance"
-      ],
+      "ai_confidence": 0.0,
+      "ai_signals": [],
+      "detected_ai_tools": [],
       "storyline": {
         "hook": "Tsunami hits The Lucky Cruise Ship but failed to sink | Short Film",
         "summary": "Một du thuyền hạng sang phải đối mặt với một cơn siêu sóng thần chưa từng có dưới ánh trăng tròn rực rỡ. Bị mắc kẹt gần những vách đá cao chót vót, thuyền trưởng và thủy thủ đoàn phải thực hiện những thao tác chính xác để điều khiển con tàu vượt qua con sóng khổng lồ và đảm bảo an toàn cho hành khách. Giữa dàn nhân...",
@@ -389,7 +339,8 @@
           "visual-storytelling"
         ],
         "chapters": [],
-        "pacing_format": "long-form-feature (10m+)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -397,49 +348,38 @@
       },
       "earnings": {
         "format_type": "long_form",
-        "rpm_low_usd": 2.69,
-        "rpm_mid_usd": 5.23,
-        "rpm_high_usd": 9.72,
-        "estimated_low_usd": 9651.06,
-        "estimated_mid_usd": 18763.95,
-        "estimated_high_usd": 34872.97,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x cinematic-photorealism niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
+        "rpm_low_usd": 0.94,
+        "rpm_mid_usd": 1.83,
+        "rpm_high_usd": 3.4,
+        "estimated_low_usd": 3373.57,
+        "estimated_mid_usd": 6567.7,
+        "estimated_high_usd": 12202.29,
+        "usd_per_minute": 309.31,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x cinematic-photorealism * 1.30x mid-roll (8m+) * 0.35x tier3_regional); excludes sponsorships."
       },
-      "tags": [
-        "visual storytelling",
-        "moive",
-        "ai film",
-        "seedance 2.0",
-        "Ai cinematic",
-        "tsunami movie",
-        "tsunami film",
-        "tsunami clip",
-        "tsunami",
-        "sunami",
-        "ai movie",
-        "cruise ship disaster",
-        "ai generated movie",
-        "ai filmmaking",
-        "storytelling",
-        "ai filmmaking workflow",
-        "ai storytelling",
-        "text to video"
-      ],
+      "tags": [],
       "description_snippet": "Một du thuyền hạng sang phải đối mặt với một cơn siêu sóng thần chưa từng có dưới ánh trăng tròn rực rỡ. Bị mắc kẹt gần những vách đá cao chót vót, thuyền trưởng và thủy thủ đoàn phải thực hiện những thao tác chính xác để điều khiển con tàu vượt qua con sóng khổng lồ và đảm bảo an toàn cho hành khách. Giữa dàn nhân vật gồm 12 người độc đáo đang chiến đấu để",
       "discovery_query": "AI generated short film",
-      "scraped_at": "2026-12-14T17:34:25+00:00"
+      "scraped_at": "2026-12-14T17:51:47+00:00",
+      "channel_subscribers": 129,
+      "outlier_score": 27820.99,
+      "comments": 597,
+      "comment_ratio_pct": 0.017,
+      "views_per_day": 27188.7,
+      "language": "vi",
+      "language_tier": "tier3_regional"
     },
     {
       "video_id": "DnJaEHzMy_4",
       "url": "https://www.youtube.com/watch?v=DnJaEHzMy_4",
       "title": "THE LAST DELIVERY | Post-Apocalyptic Sci-Fi Short Film",
       "channel": "CREPEL STUDIO",
-      "channel_id": "UCf2wCDjS6mEI7EbF0rnYlFA",
+      "channel_id": "@Crepel_Studio",
       "upload_date": "20260914",
       "duration_seconds": 690,
       "is_short": false,
-      "views": 3397064,
-      "likes": 23166,
+      "views": 3397175,
+      "likes": 23167,
       "like_ratio_pct": 0.68,
       "art_style": "cyberpunk-sci-fi",
       "art_style_label": "Cyberpunk & Sci-Fi Futurism",
@@ -460,7 +400,8 @@
           "futurism-ai"
         ],
         "chapters": [],
-        "pacing_format": "long-form-feature (10m+)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -471,37 +412,42 @@
         "rpm_low_usd": 2.93,
         "rpm_mid_usd": 5.69,
         "rpm_high_usd": 10.56,
-        "estimated_low_usd": 9953.4,
-        "estimated_mid_usd": 19329.29,
-        "estimated_high_usd": 35873.0,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
+        "estimated_low_usd": 9953.72,
+        "estimated_mid_usd": 19329.93,
+        "estimated_high_usd": 35874.17,
+        "usd_per_minute": 1680.86,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi * 1.30x mid-roll (8m+) * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
-      "description_snippet": "A delivery robot carries a package through a dead world. He does not know what is inside. He does not know the recipient died years ago.  THE LAST DELIVERY is a dialogue-free post-apocalyptic short film about a machine that has spent its life following orders, and the animal that gives it a reason to stop.  —  **BEHIND THE SCENES — HOW THE FILM WAS MADE**  C",
+      "description_snippet": "A delivery robot carries a package through a dead world. He does not know what is inside. He does not know the recipient died years ago.  THE LAST DELIVERY is a dialogue-free post-apocalyptic short film about a machine that has spent its life following orders, and the animal that gives it a reason to stop.  —  *BEHIND THE SCENES — HOW THE FILM WAS MADE*  Cur",
       "discovery_query": "AI robot short film",
-      "scraped_at": "2026-12-14T17:34:51+00:00"
+      "scraped_at": "2026-12-14T17:51:48+00:00",
+      "channel_subscribers": 15100,
+      "outlier_score": 224.98,
+      "comments": 628,
+      "comment_ratio_pct": 0.018,
+      "views_per_day": 37331.6,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "zX-e9LRR_ko",
       "url": "https://www.youtube.com/watch?v=zX-e9LRR_ko",
       "title": "CRAFT (1979): The First Night | Episode 1",
       "channel": "LatentDiffusion",
-      "channel_id": "UCsnUwRoQuUwefJypDf0TXGA",
+      "channel_id": "@LatentDiffusion",
       "upload_date": "20260601",
       "duration_seconds": 445,
       "is_short": false,
-      "views": 2674667,
+      "views": 2674690,
       "likes": 214643,
-      "like_ratio_pct": 8.03,
-      "art_style": "retro-80s-vhs-synthwave",
-      "art_style_label": "Retro 80s / VHS / Synthwave",
-      "art_style_confidence": 0.564,
-      "secondary_art_styles": [
-        "dark-fantasy-gothic"
-      ],
-      "ai_confidence": 0.5,
+      "like_ratio_pct": 8.02,
+      "art_style": "dark-fantasy-gothic",
+      "art_style_label": "Dark Fantasy & Gothic Lore",
+      "art_style_confidence": 0.931,
+      "secondary_art_styles": [],
+      "ai_confidence": 0.25,
       "ai_signals": [
-        "tag:ai film",
         "tool:Runway Gen-3/4"
       ],
       "detected_ai_tools": [
@@ -512,11 +458,11 @@
         "summary": "Inspired by blockbuilding games, if they were made in the 70s! Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.",
         "narrative_archetype": "Dark Fantasy / Lore Compendium",
         "themes": [
-          "nostalgia",
           "mystery-dread"
         ],
         "chapters": [],
-        "pacing_format": "narrative-short (4-10m)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": true,
         "evidence_sources": [
           "title",
           "description"
@@ -524,42 +470,33 @@
       },
       "earnings": {
         "format_type": "long_form",
-        "rpm_low_usd": 2.07,
-        "rpm_mid_usd": 4.02,
-        "rpm_high_usd": 7.47,
-        "estimated_low_usd": 5536.56,
-        "estimated_mid_usd": 10752.16,
-        "estimated_high_usd": 19979.76,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x retro-80s-vhs-synthwave niche factor); excludes sponsorships."
+        "rpm_low_usd": 1.98,
+        "rpm_mid_usd": 3.85,
+        "rpm_high_usd": 7.15,
+        "estimated_low_usd": 5295.89,
+        "estimated_mid_usd": 10297.56,
+        "estimated_high_usd": 19124.03,
+        "usd_per_minute": 1388.44,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.10x dark-fantasy-gothic * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "Minecraft",
-        "C418",
-        "C418 music",
-        "Subwoofer Lullaby",
-        "Dry Hands",
-        "Concrete Halls",
-        "Minecraft movie",
-        "Minecraft short film",
-        "dark fantasy",
-        "80s dark fantasy",
-        "analog fantasy",
-        "CRAFT 1979",
-        "Steve Minecraft",
-        "live action Minecraft",
-        "Minecraft AI film",
-        "Minecraft fan film"
-      ],
-      "description_snippet": "Inspired by blockbuilding games, if they were made in the 70s!  Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.  If you want to become a member to help make more, and perhaps a movie, click below to visit my Patreon!   https://www.patreon.com/cw/LatentDiffusion  If you'd like to try making your own videos, like I di",
+      "tags": [],
+      "description_snippet": "Inspired by blockbuilding games, if they were made in the 70s!  Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.  If you want to become a member to help make more, and perhaps a movie, click below to visit my Patreon!     / latentdiffusion    If you'd like to try making your own videos, like I did, try runway! You ca",
       "discovery_query": "1980s dark fantasy AI movie",
-      "scraped_at": "2026-12-14T17:34:28+00:00"
+      "scraped_at": "2026-12-14T17:51:49+00:00",
+      "channel_subscribers": 247000,
+      "outlier_score": 10.83,
+      "comments": 14000,
+      "comment_ratio_pct": 0.523,
+      "views_per_day": 13646.4,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "-UBaW1OIgTo",
       "url": "https://www.youtube.com/watch?v=-UBaW1OIgTo",
       "title": "THE FUTURE OF HUMANITY: A.I Predicts 400 Years In 3 Minutes (4K)",
       "channel": "Amara Pictures",
-      "channel_id": "UCM_ykqLrtM_EUB5AN135e_w",
+      "channel_id": "@AmaraPictures",
       "upload_date": "20221127",
       "duration_seconds": 180,
       "is_short": false,
@@ -568,7 +505,7 @@
       "like_ratio_pct": 0.66,
       "art_style": "cyberpunk-sci-fi",
       "art_style_label": "Cyberpunk & Sci-Fi Futurism",
-      "art_style_confidence": 0.922,
+      "art_style_confidence": 0.968,
       "secondary_art_styles": [],
       "ai_confidence": 0.9,
       "ai_signals": [
@@ -590,18 +527,12 @@
           "futurism-ai",
           "humor-satire"
         ],
-        "chapters": [
-          "The Reckoning - Year 2040",
-          "The Retreat - Year 2100",
-          "The Return - Year 2200",
-          "The Recreation - Year 2250",
-          "The Restart - Year 2400"
-        ],
-        "pacing_format": "micro-short-film (1-4m)",
+        "chapters": [],
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
-          "description",
-          "chapters"
+          "description"
         ]
       },
       "earnings": {
@@ -612,63 +543,47 @@
         "estimated_low_usd": 5966.69,
         "estimated_mid_usd": 11615.16,
         "estimated_high_usd": 21533.12,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi niche factor); excludes sponsorships."
+        "usd_per_minute": 3871.72,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "ai",
-        "futurism",
-        "arcadiafoundry",
-        "artificial intelligence",
-        "humanity",
-        "design",
-        "future",
-        "filmmaking",
-        "sci-fi",
-        "concept art",
-        "science",
-        "engineering",
-        "architecture",
-        "concept design",
-        "storytelling",
-        "predictions",
-        "future forecasts",
-        "trends",
-        "evolution",
-        "asmr"
-      ],
+      "tags": [],
       "description_snippet": "How will Humanity look in 400 Years? This exciting time-lapse of our future produced entirely by Artificially Intelligent Concept Futurists tells us exactly how.   #artificialintelligence  #science  #scifi   #humanevolutionproject #evolutiongame #stablediffusion  #aihumanevolution #chatgpt  #notoaiart #joerogan  #joeroganexperience  #shorts  #funny  #lexfrid",
       "discovery_query": "AI futuristic world 2100",
-      "scraped_at": "2026-12-14T17:35:14+00:00"
+      "scraped_at": "2026-12-14T17:51:48+00:00",
+      "channel_subscribers": 7250,
+      "outlier_score": 365.77,
+      "comments": 4800,
+      "comment_ratio_pct": 0.181,
+      "views_per_day": 1794.2,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "elxkk5_8nbI",
       "url": "https://www.youtube.com/watch?v=elxkk5_8nbI",
       "title": "The Hunt - Full Movie | The Hunter Becomes the Hunted | Dark Fantasy AI Film",
       "channel": "Vincent Perez  Films",
-      "channel_id": "UCMVhLAn7fXvYKlwM0ytKNmQ",
+      "channel_id": "@Vincent_Perez_Films",
       "upload_date": "20260923",
       "duration_seconds": 2440,
       "is_short": false,
-      "views": 2520974,
-      "likes": 17544,
+      "views": 2522139,
+      "likes": 17548,
       "like_ratio_pct": 0.7,
       "art_style": "dark-fantasy-gothic",
       "art_style_label": "Dark Fantasy & Gothic Lore",
-      "art_style_confidence": 0.968,
+      "art_style_confidence": 0.98,
       "secondary_art_styles": [],
-      "ai_confidence": 1.0,
+      "ai_confidence": 0.8,
       "ai_signals": [
-        "tag:ai generated",
-        "tag:ai short film",
         "title:ai film",
-        "tag:ai movie",
-        "tag:ai video",
+        "desc:ai movie",
         "desc:#aifilm"
       ],
       "detected_ai_tools": [],
       "storyline": {
         "hook": "The Hunt - Full Movie | The Hunter Becomes the Hunted | Dark Fantasy AI Film",
-        "summary": "⚔️🔥 WATCH PART 2 (41-MIN FULL MOVIE) HERE: 👉 The Dark King Sent a Million Warriors to Hunt One Girl | THE HUNT:",
+        "summary": "⚔️🔥 WATCH PART 2 (41-MIN FULL MOVIE) HERE: 👉 The Dark King Sent a Million Warriors to Hunt One Girl | THE HUNT: • The Hunt - Full Movie 4K | 1M Warriors Sen...",
         "narrative_archetype": "Dark Fantasy / Lore Compendium",
         "themes": [
           "survival",
@@ -676,20 +591,12 @@
           "epic-scale",
           "history-culture"
         ],
-        "chapters": [
-          "The Shadow of Mordrak",
-          "The Beast Unleashed",
-          "Audience with the Oracle",
-          "The Prophecy Revealed",
-          "An Unexpected Protector",
-          "Echoes of a Forgotten Past",
-          "The Father's Revelation"
-        ],
-        "pacing_format": "long-form-feature (10m+)",
+        "chapters": [],
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
-          "description",
-          "chapters"
+          "description"
         ]
       },
       "earnings": {
@@ -697,56 +604,42 @@
         "rpm_low_usd": 2.57,
         "rpm_mid_usd": 5.01,
         "rpm_high_usd": 9.3,
-        "estimated_low_usd": 6478.9,
-        "estimated_mid_usd": 12630.08,
-        "estimated_high_usd": 23445.06,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.10x dark-fantasy-gothic niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
+        "estimated_low_usd": 6481.9,
+        "estimated_mid_usd": 12635.92,
+        "estimated_high_usd": 23455.89,
+        "usd_per_minute": 310.72,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.10x dark-fantasy-gothic * 1.30x mid-roll (8m+) * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "ai movie",
-        "ai movies",
-        "ai film",
-        "ai short film",
-        "ai video",
-        "ai generated movie",
-        "ai fantasy movie",
-        "ai fantasy film",
-        "full ai movie",
-        "dark fantasy ai film",
-        "ai dark fantasy",
-        "cinematic ai",
-        "dark fantasy",
-        "dark fantasy movie",
-        "fantasy movie",
-        "medieval fantasy",
-        "fantasy saga",
-        "epic fantasy movie",
-        "fantasy short film",
-        "epic ai films"
-      ],
-      "description_snippet": "⚔️🔥 WATCH PART 2 (41-MIN FULL MOVIE) HERE: 👉 The Dark King Sent a Million Warriors to Hunt One Girl | THE HUNT: https://youtu.be/QAlTtzoTPoM  🏆 Winner — Best Film, Toronto AI Shorts Film Festival 2026 ·  🏆 Best AI Genre Short · AI Toronto Genre Awards 2026  ⭐ Selected at 9 AI film festivals  The Hunt -  Full Movie - An Epic AI Dark Fantasy Movie - Tyron Must",
+      "tags": [],
+      "description_snippet": "⚔️🔥 WATCH PART 2 (41-MIN FULL MOVIE) HERE: 👉 The Dark King Sent a Million Warriors to Hunt One Girl | THE HUNT:    • The Hunt - Full Movie 4K | 1M Warriors Sen...    🏆 Winner — Best Film, Toronto AI Shorts Film Festival 2026 ·  🏆 Best AI Genre Short · AI Toronto Genre Awards 2026  ⭐ Selected at 9 AI film festivals  The Hunt -  Full Movie - An Epic AI Dark Fa",
       "discovery_query": "AI generated short film",
-      "scraped_at": "2026-12-14T17:34:35+00:00"
+      "scraped_at": "2026-12-14T17:51:49+00:00",
+      "channel_subscribers": 39900,
+      "outlier_score": 63.21,
+      "comments": 784,
+      "comment_ratio_pct": 0.031,
+      "views_per_day": 30757.8,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "9AME0-JP47U",
       "url": "https://www.youtube.com/watch?v=9AME0-JP47U",
       "title": "The Sacred Healer - Awakening the Royal Bloodline - ENGLISH SUB FULL MOVIES #shorts #drama #movies",
       "channel": "DD FILM AI",
-      "channel_id": "UC7y04aH9ie6Ovkt1odgX4Cg",
+      "channel_id": null,
       "upload_date": "20261029",
       "duration_seconds": 5157,
       "is_short": false,
-      "views": 2271325,
-      "likes": 13334,
+      "views": 2272396,
+      "likes": 13337,
       "like_ratio_pct": 0.59,
       "art_style": "cinematic-photorealism",
       "art_style_label": "Cinematic Photorealism",
       "art_style_confidence": 0.446,
       "secondary_art_styles": [],
-      "ai_confidence": 0.45,
+      "ai_confidence": 0.2,
       "ai_signals": [
-        "tag:ai generated",
         "channel:ai"
       ],
       "detected_ai_tools": [],
@@ -759,7 +652,8 @@
           "epic-scale"
         ],
         "chapters": [],
-        "pacing_format": "long-form-feature (10m+)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -770,52 +664,39 @@
         "rpm_low_usd": 2.69,
         "rpm_mid_usd": 5.23,
         "rpm_high_usd": 9.72,
-        "estimated_low_usd": 6109.86,
-        "estimated_mid_usd": 11879.03,
-        "estimated_high_usd": 22077.28,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x cinematic-photorealism niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
+        "estimated_low_usd": 6112.75,
+        "estimated_mid_usd": 11884.63,
+        "estimated_high_usd": 22087.69,
+        "usd_per_minute": 138.27,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x cinematic-photorealism * 1.30x mid-roll (8m+) * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "DreamDrama",
-        "Short Drama",
-        "Full Movie English",
-        "Fantasy Drama",
-        "Romance Drama",
-        "Mini Drama",
-        "Short Film",
-        "Fantasy Action",
-        "full movies",
-        "hidden identity",
-        "new movies",
-        "revenge romance",
-        "AI drama",
-        "AI short drama",
-        "full movie",
-        "full drama",
-        "short movie",
-        "romantic drama",
-        "emotional drama",
-        "dramatic story"
-      ],
+      "tags": [],
       "description_snippet": "🎬 Welcome to DD FILM AI! Experience high-quality AI cinematic stories, epic fantasy, and thrilling dramas with full English subtitles.  📌 MOVIE SUMMARY: \"Cast out as a 'worthless wolfless' and mocked for rejecting her cheating mate, a struggling single mother survives by selling soup on the streets. But when she feeds a starving stray pup, she has no idea sh",
       "discovery_query": "AI short film cinematic",
-      "scraped_at": "2026-12-14T17:34:27+00:00"
+      "scraped_at": "2026-12-14T17:51:49+00:00",
+      "channel_subscribers": 244,
+      "outlier_score": 9313.1,
+      "comments": 489,
+      "comment_ratio_pct": 0.022,
+      "views_per_day": 49399.9,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "IXWGmb5E9Js",
       "url": "https://www.youtube.com/watch?v=IXWGmb5E9Js",
       "title": "Ancient History One Shot Marathon Through Ai ! पुरा प्राचीन भारत का इतिहास एक ही बार में #aihistory",
       "channel": "BrainBot",
-      "channel_id": "UCbDhDpB3YVr6jrNrWD0uMqQ",
+      "channel_id": "@Brain_BotAi",
       "upload_date": "20260212",
       "duration_seconds": 9224,
       "is_short": false,
-      "views": 2112712,
-      "likes": 48476,
+      "views": 2112986,
+      "likes": 48477,
       "like_ratio_pct": 2.29,
       "art_style": "historical-epic-documentary",
       "art_style_label": "Historical Epic & Documentary POV",
-      "art_style_confidence": 0.98,
+      "art_style_confidence": 0.959,
       "secondary_art_styles": [],
       "ai_confidence": 0.6,
       "ai_signals": [
@@ -832,74 +713,58 @@
           "epic-scale",
           "history-culture"
         ],
-        "chapters": [
-          "INTRO",
-          "पाषाण युग (Stone Age)",
-          "सिंधु घाटी सभ्यता (IVC)",
-          "आर्य कौन थे ( Who Were Aryans )",
-          "वैदिक काल ( Vedic Age )",
-          "महाजनपद काल (Mahajanpads)",
-          "बुद्ध धर्म (Budha Religion)",
-          "जैन धर्म(Jainism)",
-          "मौर्य काल ( Mauryan Age )",
-          "इंडो ग्रीक ,शक,कुषाण (Indo Greek,Shakas,kushan)",
-          "गुप्त काल (Gupta Age)",
-          "संगम काल ( Sangam Age)"
-        ],
-        "pacing_format": "long-form-feature (10m+)",
+        "chapters": [],
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
-          "description",
-          "chapters"
+          "description"
         ]
       },
       "earnings": {
         "format_type": "long_form",
-        "rpm_low_usd": 3.16,
-        "rpm_mid_usd": 6.14,
-        "rpm_high_usd": 11.41,
-        "estimated_low_usd": 6676.17,
-        "estimated_mid_usd": 12972.05,
-        "estimated_high_usd": 24106.04,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.35x historical-epic-documentary niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
+        "rpm_low_usd": 1.11,
+        "rpm_mid_usd": 2.15,
+        "rpm_high_usd": 3.99,
+        "estimated_low_usd": 2345.41,
+        "estimated_mid_usd": 4542.92,
+        "estimated_high_usd": 8430.81,
+        "usd_per_minute": 29.55,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.35x historical-epic-documentary * 1.30x mid-roll (8m+) * 0.35x tier3_regional); excludes sponsorships."
       },
-      "tags": [
-        "complete ancient histroy",
-        "history marathon video",
-        "history through ai",
-        "ai history videos",
-        "history one shot videos"
-      ],
-      "description_snippet": "#aihistory #indianhistory #anicienthistory #historymarathon #aimovie  🚀 BRAINBOT AI COURSE — NOW LIVE!   JOIN OUR AI COURSE- https://brainbot.graphy.com/l/Ya6R76c  Download App- https://play.google.com/store/apps/details?id=com.brainbot.learners ios App - https://apps.apple.com/app/brainbot/id6803881961 SHOT AI MOVIE में!   इस मैराथन में आपको मिलेगा: • Ancie",
+      "tags": [],
+      "description_snippet": "#aihistory #indianhistory #anicienthistory #historymarathon #aimovie  🚀 BRAINBOT AI COURSE — NOW LIVE!   JOIN OUR AI COURSE- https://brainbot.graphy.com/l/Ya6R76c  Download App- https://play.google.com/store/apps/de... ios App - https://apps.apple.com/app/brainbot/i... SHOT AI MOVIE में!   इस मैराथन में आपको मिलेगा: • Ancient India की complete timeline clari",
       "discovery_query": "AI historical documentary ancient",
-      "scraped_at": "2026-12-14T17:35:08+00:00"
+      "scraped_at": "2026-12-14T17:51:50+00:00",
+      "channel_subscribers": 260000,
+      "outlier_score": 8.13,
+      "comments": 2100,
+      "comment_ratio_pct": 0.099,
+      "views_per_day": 6927.8,
+      "language": "hi",
+      "language_tier": "tier3_regional"
     },
     {
       "video_id": "BMLTQ0ouz1U",
       "url": "https://www.youtube.com/watch?v=BMLTQ0ouz1U",
       "title": "RESET | AI Sci-Fi Short Film | Higgsfield Film Festival",
       "channel": "Max Barskih",
-      "channel_id": "UCSZP_I8E-_pRFVm90S0Zy6Q",
+      "channel_id": "@MaxBarskih",
       "upload_date": "20260909",
       "duration_seconds": 668,
       "is_short": false,
-      "views": 1967117,
-      "likes": 22638,
+      "views": 1967294,
+      "likes": 22640,
       "like_ratio_pct": 1.15,
       "art_style": "cyberpunk-sci-fi",
       "art_style_label": "Cyberpunk & Sci-Fi Futurism",
-      "art_style_confidence": 0.802,
+      "art_style_confidence": 0.66,
       "secondary_art_styles": [],
-      "ai_confidence": 1.0,
+      "ai_confidence": 0.6,
       "ai_signals": [
-        "tag:ai generated",
-        "tag:ai short film",
-        "tag:ai film",
-        "tag:ai movie",
-        "tag:ai video",
+        "desc:ai film",
         "desc:#aifilm",
-        "desc:#aishortfilm",
-        "tag:generative ai"
+        "desc:#aishortfilm"
       ],
       "detected_ai_tools": [],
       "storyline": {
@@ -912,18 +777,12 @@
           "mystery-dread",
           "epic-scale"
         ],
-        "chapters": [
-          "Atmospheric introduction",
-          "Judgment of Earth",
-          "The escalation of war",
-          "Reflection on humanity",
-          "A new beginning"
-        ],
-        "pacing_format": "long-form-feature (10m+)",
+        "chapters": [],
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
-          "description",
-          "chapters"
+          "description"
         ]
       },
       "earnings": {
@@ -931,47 +790,34 @@
         "rpm_low_usd": 2.93,
         "rpm_mid_usd": 5.69,
         "rpm_high_usd": 10.56,
-        "estimated_low_usd": 5763.65,
-        "estimated_mid_usd": 11192.9,
-        "estimated_high_usd": 20772.76,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
+        "estimated_low_usd": 5764.17,
+        "estimated_mid_usd": 11193.9,
+        "estimated_high_usd": 20774.62,
+        "usd_per_minute": 1005.44,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi * 1.30x mid-roll (8m+) * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "RESET",
-        "RESET film",
-        "AI film",
-        "AI short film",
-        "AI movie",
-        "AI generated film",
-        "artificial intelligence film",
-        "AI cinema",
-        "Higgsfield",
-        "Higgsfield AI",
-        "Higgsfield Film Festival",
-        "sci-fi short film",
-        "science fiction film",
-        "short film 2026",
-        "AI filmmaking",
-        "generative AI film",
-        "AI video",
-        "cinematic AI",
-        "epic fantasy",
-        "space film"
-      ],
+      "tags": [],
       "description_snippet": "Every civilization believes it is the light. Every civilization has an enemy it calls the dark. Given the freedom to choose, the peoples of Earth have chosen the same thing in every age: not love, but dominion. Now the universe has answered — the planet will be returned to its beginning. On the Moon, the last two rulers of Earth meet to argue over a sentence",
       "discovery_query": "AI short film cinematic",
-      "scraped_at": "2026-12-14T17:34:58+00:00"
+      "scraped_at": "2026-12-14T17:51:49+00:00",
+      "channel_subscribers": 1050000,
+      "outlier_score": 1.87,
+      "comments": 1100,
+      "comment_ratio_pct": 0.056,
+      "views_per_day": 20492.6,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "C3TFFxeFReQ",
       "url": "https://www.youtube.com/watch?v=C3TFFxeFReQ",
       "title": "Surreal AI Film • A Very Unusual Town | The Quiet Road of Returning Sheep (4K)",
       "channel": "Walter AI Art",
-      "channel_id": "UC0nl6DMMZYU47CSfGn048UA",
+      "channel_id": null,
       "upload_date": "20260322",
       "duration_seconds": 245,
       "is_short": false,
-      "views": 1911283,
+      "views": 1911310,
       "likes": 46885,
       "like_ratio_pct": 2.45,
       "art_style": "claymation-stop-motion",
@@ -1002,14 +848,12 @@
         "themes": [
           "empathy-emotion"
         ],
-        "chapters": [
-          "The Little Sheep Town"
-        ],
-        "pacing_format": "narrative-short (4-10m)",
+        "chapters": [],
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
-          "description",
-          "chapters"
+          "description"
         ]
       },
       "earnings": {
@@ -1017,39 +861,43 @@
         "rpm_low_usd": 1.8,
         "rpm_mid_usd": 3.5,
         "rpm_high_usd": 6.5,
-        "estimated_low_usd": 3440.31,
-        "estimated_mid_usd": 6689.49,
-        "estimated_high_usd": 12423.34,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.00x claymation-stop-motion niche factor); excludes sponsorships."
+        "estimated_low_usd": 3440.36,
+        "estimated_mid_usd": 6689.59,
+        "estimated_high_usd": 12423.51,
+        "usd_per_minute": 1638.27,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.00x claymation-stop-motion * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
       "description_snippet": "Surreal AI Film • A Very Unusual Town | The Quiet Road of Returning Sheep (4K)  This is Episode 3 of A Very Unusual Town.  The Quiet Road of Returning Sheep is a gentle surreal AI film about an old sheep village, elderly villagers, warm lantern light, and the slow beauty of coming home at the end of the day.  I went through many drafts before this final vers",
       "discovery_query": "AI claymation short film",
-      "scraped_at": "2026-12-14T17:34:37+00:00"
+      "scraped_at": "2026-12-14T17:51:50+00:00",
+      "channel_subscribers": 375,
+      "outlier_score": 5096.83,
+      "comments": 2500,
+      "comment_ratio_pct": 0.131,
+      "views_per_day": 7158.5,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "-1iJob_X-Rk",
       "url": "https://www.youtube.com/watch?v=-1iJob_X-Rk",
       "title": "Zombie Robots | Sands of Steel (2026) | AI Short Film by Unbox14 Group",
       "channel": "Unbox14 | Creative AI FilmMaking Studio",
-      "channel_id": "UC0HM6az0punhHNwStGnHoVQ",
+      "channel_id": "@Unbox14Media",
       "upload_date": "20261021",
       "duration_seconds": 567,
       "is_short": false,
-      "views": 1672406,
-      "likes": 11305,
+      "views": 1672571,
+      "likes": 11306,
       "like_ratio_pct": 0.68,
       "art_style": "cyberpunk-sci-fi",
       "art_style_label": "Cyberpunk & Sci-Fi Futurism",
-      "art_style_confidence": 0.826,
+      "art_style_confidence": 0.73,
       "secondary_art_styles": [],
-      "ai_confidence": 1.0,
+      "ai_confidence": 0.6,
       "ai_signals": [
-        "tag:ai-generated",
         "title:ai short film",
-        "tag:ai film",
-        "tag:ai movie",
-        "tag:ai video",
         "channel:ai"
       ],
       "detected_ai_tools": [],
@@ -1061,7 +909,8 @@
           "futurism-ai"
         ],
         "chapters": [],
-        "pacing_format": "narrative-short (4-10m)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -1072,43 +921,30 @@
         "rpm_low_usd": 2.93,
         "rpm_mid_usd": 5.69,
         "rpm_high_usd": 10.56,
-        "estimated_low_usd": 4900.15,
-        "estimated_mid_usd": 9515.99,
-        "estimated_high_usd": 17660.61,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
+        "estimated_low_usd": 4900.63,
+        "estimated_mid_usd": 9516.93,
+        "estimated_high_usd": 17662.35,
+        "usd_per_minute": 1007.08,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi * 1.30x mid-roll (8m+) * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "ai film",
-        "ai short film",
-        "future of ai",
-        "sci-fi film",
-        "award winning",
-        "unbox14",
-        "robots",
-        "award winning ai film",
-        "hollywood",
-        "film",
-        "AiFilmMaking",
-        "LLM",
-        "GenerativeAI",
-        "sci-fi stories",
-        "ai movies",
-        "ai short movies",
-        "ai short movie",
-        "robots ai",
-        "AI-generated short film",
-        "ai sci-fi movie"
-      ],
+      "tags": [],
       "description_snippet": "In a future where robots have become part of every aspect of human life, an unknown virus suddenly turns them into violent zombie machines they call it Zombie Robots.  They rise against their owners and creators, leaving civilization in ruins. In this broken world, a lone survivor fights to stay alive, until she encounters August, a robot who somehow escaped",
       "discovery_query": "AI robot short film",
-      "scraped_at": "2026-12-14T17:35:35+00:00"
+      "scraped_at": "2026-12-14T17:51:50+00:00",
+      "channel_subscribers": 8790,
+      "outlier_score": 190.28,
+      "comments": 494,
+      "comment_ratio_pct": 0.03,
+      "views_per_day": 30973.5,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "Zrg4t3_PdLM",
       "url": "https://www.youtube.com/watch?v=Zrg4t3_PdLM",
       "title": "Pizza Nuggets Ad 1993 (Found Footage) - AI Made",
       "channel": "AI Lost Media",
-      "channel_id": "UCEnrFYsSEcR1UmJp9TandHA",
+      "channel_id": "@AILostMedia",
       "upload_date": "20230428",
       "duration_seconds": 114,
       "is_short": false,
@@ -1117,7 +953,7 @@
       "like_ratio_pct": 2.25,
       "art_style": "surreal-horror-liminal",
       "art_style_label": "Surreal Horror & Liminal Spaces",
-      "art_style_confidence": 0.916,
+      "art_style_confidence": 0.711,
       "secondary_art_styles": [],
       "ai_confidence": 1.0,
       "ai_signals": [
@@ -1136,17 +972,14 @@
         "summary": "Recently declassified television ad from the Department of Lost Media for \"Pizza Nuggets\". Along with the ad, various forms and docs filed to never attempt mixture of Chicken Nuggets and Pizza again, as the chemical properties lead to quickly disintegrating half life that causes mutations in all physical things....",
         "narrative_archetype": "Horror / Found Footage / Phobia",
         "themes": [
-          "visual-storytelling"
+          "humor-satire"
         ],
-        "chapters": [
-          "The craving for pizza",
-          "The pizza nugget craze"
-        ],
-        "pacing_format": "micro-short-film (1-4m)",
+        "chapters": [],
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
-          "description",
-          "chapters"
+          "description"
         ]
       },
       "earnings": {
@@ -1157,23 +990,31 @@
         "estimated_low_usd": 2833.32,
         "estimated_mid_usd": 5516.72,
         "estimated_high_usd": 10238.92,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.05x surreal-horror-liminal niche factor); excludes sponsorships."
+        "usd_per_minute": 2903.54,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.05x surreal-horror-liminal * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
       "description_snippet": "Recently declassified television ad from the Department of Lost Media for \"Pizza Nuggets\". Along with the ad, various forms and docs filed to never attempt mixture of Chicken Nuggets and Pizza again, as the chemical properties lead to quickly disintegrating half life that causes mutations in all physical things.   Introducing the website! checkout https://ww",
       "discovery_query": "AI retro VHS commercial",
-      "scraped_at": "2026-12-14T17:34:04+00:00"
+      "scraped_at": "2026-12-14T17:51:50+00:00",
+      "channel_subscribers": 28800,
+      "outlier_score": 52.05,
+      "comments": 4500,
+      "comment_ratio_pct": 0.3,
+      "views_per_day": 1130.6,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "zOS0oOeTO64",
       "url": "https://www.youtube.com/watch?v=zOS0oOeTO64",
       "title": "Surreal AI Film • The Quiet People By The Sea (4K)",
       "channel": "Walter’s Puppet Box",
-      "channel_id": "UCyONvcvIltGDlIK0KnfKvvQ",
+      "channel_id": "@WaltersPuppetBox",
       "upload_date": "20260519",
       "duration_seconds": 463,
       "is_short": false,
-      "views": 1473073,
+      "views": 1473130,
       "likes": 31391,
       "like_ratio_pct": 2.13,
       "art_style": "surreal-horror-liminal",
@@ -1201,7 +1042,8 @@
           "visual-storytelling"
         ],
         "chapters": [],
-        "pacing_format": "narrative-short (4-10m)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -1212,27 +1054,35 @@
         "rpm_low_usd": 1.89,
         "rpm_mid_usd": 3.68,
         "rpm_high_usd": 6.83,
-        "estimated_low_usd": 2784.11,
-        "estimated_mid_usd": 5420.91,
-        "estimated_high_usd": 10061.09,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.05x surreal-horror-liminal niche factor); excludes sponsorships."
+        "estimated_low_usd": 2784.22,
+        "estimated_mid_usd": 5421.12,
+        "estimated_high_usd": 10061.48,
+        "usd_per_minute": 702.52,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.05x surreal-horror-liminal * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
       "description_snippet": "There are places that do not rush.  Places where the sea speaks softly, windows glow warmly at night, and people still sit together without looking at the time.  This film was made for that feeling.  Surreal AI Film • Where The Sea Remembers Us (4K) is a gentle cinematic journey through a handmade coastal world filled with quiet evenings, ocean air, old road",
       "discovery_query": "AI felt puppet animation",
-      "scraped_at": "2026-12-14T17:35:13+00:00"
+      "scraped_at": "2026-12-14T17:51:51+00:00",
+      "channel_subscribers": 41300,
+      "outlier_score": 35.67,
+      "comments": 1400,
+      "comment_ratio_pct": 0.095,
+      "views_per_day": 7048.5,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "QJIh2sYYaLA",
       "url": "https://www.youtube.com/watch?v=QJIh2sYYaLA",
       "title": "Betrayed, left with nothing. 5 years later — queen with 5 kids. Ex-husband and others kneel.#yw #ai",
       "channel": "AI Tap Drama",
-      "channel_id": "UCyOGvOHWQqQ0qHh48UxJbkA",
+      "channel_id": "@AITapDrama",
       "upload_date": "20260720",
       "duration_seconds": 9599,
       "is_short": false,
-      "views": 1408927,
-      "likes": 11488,
+      "views": 1409234,
+      "likes": 11489,
       "like_ratio_pct": 0.82,
       "art_style": "retro-80s-vhs-synthwave",
       "art_style_label": "Retro 80s / VHS / Synthwave",
@@ -1253,7 +1103,8 @@
           "humor-satire"
         ],
         "chapters": [],
-        "pacing_format": "long-form-feature (10m+)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -1264,31 +1115,39 @@
         "rpm_low_usd": 2.69,
         "rpm_mid_usd": 5.23,
         "rpm_high_usd": 9.72,
-        "estimated_low_usd": 3790.01,
-        "estimated_mid_usd": 7368.69,
-        "estimated_high_usd": 13694.77,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x retro-80s-vhs-synthwave niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
+        "estimated_low_usd": 3790.84,
+        "estimated_mid_usd": 7370.29,
+        "estimated_high_usd": 13697.75,
+        "usd_per_minute": 46.07,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x retro-80s-vhs-synthwave * 1.30x mid-roll (8m+) * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
       "description_snippet": "【Make Him Grovel The Secret Quintuplets】 ► Subscribe to see more~ 🔔Original short dramas are updated daily.  🔔Here, you can find the latest, hottest, and sweetest short drama~ 💗 💖Massive high-quality Chinese short dramas are waiting for you to watch~ Let's enjoy！  🔔The content consists of film and television works, containing no inappropriate content. All sc",
       "discovery_query": "AI generated short film",
-      "scraped_at": "2026-12-14T17:35:02+00:00"
+      "scraped_at": "2026-12-14T17:51:51+00:00",
+      "channel_subscribers": 6650,
+      "outlier_score": 211.91,
+      "comments": 356,
+      "comment_ratio_pct": 0.025,
+      "views_per_day": 9586.6,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "ffiUowqCdkg",
       "url": "https://www.youtube.com/watch?v=ffiUowqCdkg",
       "title": "[ AI MOVIE ] The Alpha King Rejected the Wrong Bride… Now He Can't Let Her Go [PART 1]",
       "channel": "Ann's Romance Stories",
-      "channel_id": "UCDRt__rTKVHXGqrhaVvVmxQ",
+      "channel_id": "@annromancelibrary",
       "upload_date": "20260726",
       "duration_seconds": 1417,
       "is_short": false,
-      "views": 1354013,
+      "views": 1354130,
       "likes": 5607,
       "like_ratio_pct": 0.41,
-      "art_style": "historical-epic-documentary",
-      "art_style_label": "Historical Epic & Documentary POV",
-      "art_style_confidence": 0.482,
+      "art_style": "cinematic-photorealism",
+      "art_style_label": "Cinematic Photorealism",
+      "art_style_confidence": 0.446,
       "secondary_art_styles": [],
       "ai_confidence": 0.65,
       "ai_signals": [
@@ -1308,7 +1167,8 @@
           "history-culture"
         ],
         "chapters": [],
-        "pacing_format": "long-form-feature (10m+)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": true,
         "evidence_sources": [
           "title",
           "description"
@@ -1316,36 +1176,42 @@
       },
       "earnings": {
         "format_type": "long_form",
-        "rpm_low_usd": 3.16,
-        "rpm_mid_usd": 6.14,
-        "rpm_high_usd": 11.41,
-        "estimated_low_usd": 4278.68,
-        "estimated_mid_usd": 8313.64,
-        "estimated_high_usd": 15449.29,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.35x historical-epic-documentary niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
+        "rpm_low_usd": 2.69,
+        "rpm_mid_usd": 5.23,
+        "rpm_high_usd": 9.72,
+        "estimated_low_usd": 3642.61,
+        "estimated_mid_usd": 7082.1,
+        "estimated_high_usd": 13162.14,
+        "usd_per_minute": 299.88,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x cinematic-photorealism * 1.30x mid-roll (8m+) * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "full movie, alpha king romance, werewolf romance, werewolf movie, fantasy romance, fantasy romance full movie, romance movie, romance full movie, rejected bride, rejected mate, substitute bride, alpha king rejected bride, alpha king love story, enemies to lovers, royal romance, medieval fantasy, fantasy love story, romance audiobook, fantasy audiobook, possessive alpha, strong female lead, emotional romance"
-      ],
+      "tags": [],
       "description_snippet": "The Alpha King Rejected the Wrong Bride… Now He Can't Let Her Go | Full Movie  The Alpha King publicly humiliates Cathrine when she's sent to his palace as a substitute bride instead of her beautiful sister. Labeled \"leftovers\" and mocked before the entire court, she refuses to leave. Instead, she invokes an ancient blood pact that forces the Alpha King to h",
       "discovery_query": "AI generated short film",
-      "scraped_at": "2026-12-14T17:35:16+00:00"
+      "scraped_at": "2026-12-14T17:51:51+00:00",
+      "channel_subscribers": 18800,
+      "outlier_score": 72.03,
+      "comments": 241,
+      "comment_ratio_pct": 0.018,
+      "views_per_day": 9603.8,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "0bJ_kO12f-I",
       "url": "https://www.youtube.com/watch?v=0bJ_kO12f-I",
       "title": "Burger Blast Ad 1995 - AI Generated Commercial",
       "channel": "AI Lost Media",
-      "channel_id": "UCEnrFYsSEcR1UmJp9TandHA",
+      "channel_id": "@AILostMedia",
       "upload_date": "20230503",
       "duration_seconds": 101,
       "is_short": false,
-      "views": 1347656,
+      "views": 1347662,
       "likes": 26329,
       "like_ratio_pct": 1.95,
       "art_style": "retro-80s-vhs-synthwave",
       "art_style_label": "Retro 80s / VHS / Synthwave",
-      "art_style_confidence": 0.937,
+      "art_style_confidence": 0.82,
       "secondary_art_styles": [],
       "ai_confidence": 1.0,
       "ai_signals": [
@@ -1369,7 +1235,8 @@
           "humor-satire"
         ],
         "chapters": [],
-        "pacing_format": "micro-short-film (1-4m)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -1380,15 +1247,23 @@
         "rpm_low_usd": 2.07,
         "rpm_mid_usd": 4.02,
         "rpm_high_usd": 7.47,
-        "estimated_low_usd": 2789.65,
-        "estimated_mid_usd": 5417.58,
-        "estimated_high_usd": 10066.99,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x retro-80s-vhs-synthwave niche factor); excludes sponsorships."
+        "estimated_low_usd": 2789.66,
+        "estimated_mid_usd": 5417.6,
+        "estimated_high_usd": 10067.04,
+        "usd_per_minute": 3218.38,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x retro-80s-vhs-synthwave * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
       "description_snippet": "Recently declassified television ad from the Department of Lost Media for \"Burger Blast\", filed along with the VHS for \"Pizza Nuggets\", the 2 seem to share a link...  Introducing the website! checkout https://www.AiLostMedia.com for merch and if you want to get in touch!  Music: \"Time to Level Up\" by Josef Bel Habib, Vocals by me, Lyrics by Chat GPT  This is",
       "discovery_query": "AI retro VHS commercial",
-      "scraped_at": "2026-12-14T17:34:12+00:00"
+      "scraped_at": "2026-12-14T17:51:51+00:00",
+      "channel_subscribers": 28800,
+      "outlier_score": 46.79,
+      "comments": 4000,
+      "comment_ratio_pct": 0.297,
+      "views_per_day": 1020.2,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "XQQs3WnqxUY",
@@ -1423,6 +1298,7 @@
         ],
         "chapters": [],
         "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -1436,12 +1312,20 @@
         "estimated_low_usd": 3232.3,
         "estimated_mid_usd": 6291.68,
         "estimated_high_usd": 11678.84,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.35x historical-epic-documentary niche factor); excludes sponsorships."
+        "usd_per_minute": null,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.35x historical-epic-documentary * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
       "description_snippet": "The Golden Pharaoh | A Majestic Journey Through Ancient Egypt Reimagined 🏺 Welcome to Fantasy Universe! ✨ Step into a world where myth and majesty intertwine, where the sands of time shimmer beneath golden light, and the gods of Egypt rise once more. In this cinematic visual journey, experience Ancient Egypt reimagined through ultra-realistic fantasy art — v",
       "discovery_query": "AI ancient Egypt realistic",
-      "scraped_at": "2026-12-14T17:35:36+00:00"
+      "scraped_at": "2026-12-14T17:51:52+00:00",
+      "channel_subscribers": 54300,
+      "outlier_score": 24.5,
+      "comments": 552,
+      "comment_ratio_pct": 0.041,
+      "views_per_day": 3342.1,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "_-E4rkBvL1M",
@@ -1476,6 +1360,7 @@
         ],
         "chapters": [],
         "pacing_format": "long-form-feature (10m+)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -1489,7 +1374,8 @@
         "estimated_low_usd": 2510.49,
         "estimated_mid_usd": 4882.2,
         "estimated_high_usd": 9057.94,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 0.85x 3d-pixar-disney niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
+        "usd_per_minute": 482.59,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 0.85x 3d-pixar-disney * 1.30x mid-roll (8m+) * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [
         "mama cat",
@@ -1515,28 +1401,33 @@
       ],
       "description_snippet": "When a small dream breaks, a bigger masterpiece is born! 🌟🐾 In today's incredible 3D animated journey on MeowToonsOfficial, follow our brave Superman Kitten and his hardworking Muscular Dad. After a sad accident destroys his favorite toy, they head into the deep forest to find the perfect material to build something legendary—a Handcrafted Wooden Lamborghini",
       "discovery_query": "AI cat story 3D animation",
-      "scraped_at": "2026-12-14T17:34:27+00:00"
+      "scraped_at": "2026-12-14T17:51:52+00:00",
+      "channel_subscribers": 9930,
+      "outlier_score": 127.04,
+      "comments": null,
+      "comment_ratio_pct": null,
+      "views_per_day": 10256.5,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "4udj0bH9Ouo",
       "url": "https://www.youtube.com/watch?v=4udj0bH9Ouo",
       "title": "DEADLINK | AI Anime Trailer",
       "channel": "FILM CRUX",
-      "channel_id": "UC7Q94lm-leWvjgsWJ89qPdQ",
+      "channel_id": "@FILMCRUX",
       "upload_date": "20241130",
       "duration_seconds": 72,
       "is_short": false,
-      "views": 1227284,
+      "views": 1227336,
       "likes": 5146,
       "like_ratio_pct": 0.42,
       "art_style": "anime-ghibli",
       "art_style_label": "Anime & Studio Ghibli",
       "art_style_confidence": 0.98,
       "secondary_art_styles": [],
-      "ai_confidence": 0.75,
+      "ai_confidence": 0.25,
       "ai_signals": [
-        "tag:ai film",
-        "tag:ai animation",
         "tool:Wan / Vidu"
       ],
       "detected_ai_tools": [
@@ -1550,7 +1441,8 @@
           "visual-storytelling"
         ],
         "chapters": [],
-        "pacing_format": "micro-short-film (1-4m)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -1561,23 +1453,23 @@
         "rpm_low_usd": 1.71,
         "rpm_mid_usd": 3.32,
         "rpm_high_usd": 6.17,
-        "estimated_low_usd": 2098.66,
-        "estimated_mid_usd": 4074.58,
-        "estimated_high_usd": 7572.34,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 0.95x anime-ghibli niche factor); excludes sponsorships."
+        "estimated_low_usd": 2098.74,
+        "estimated_mid_usd": 4074.76,
+        "estimated_high_usd": 7572.66,
+        "usd_per_minute": 3395.63,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 0.95x anime-ghibli * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "deadlink",
-        "AI anime",
-        "anime trailer",
-        "AI animation",
-        "AI film",
-        "Vidu AI",
-        "new anime"
-      ],
+      "tags": [],
       "description_snippet": "Animations made with vidu.studio https://www.vidu.studio  DEADLINK is a first-of-its-kind anime trailer made entirely with AI.  Directed by Lion El Aton.  Introducing Vidu 1.5, and its latest function: Multi-Entity Consistency.  Just upload up to three images (characters, objects, or even entire scenes), and Vidu will transform them into hyperrealistic, seam",
       "discovery_query": "AI movie concept trailer",
-      "scraped_at": "2026-12-14T17:35:10+00:00"
+      "scraped_at": "2026-12-14T17:51:52+00:00",
+      "channel_subscribers": 752000,
+      "outlier_score": 1.63,
+      "comments": 403,
+      "comment_ratio_pct": 0.033,
+      "views_per_day": 1649.6,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "nVQSbNJI0Gg",
@@ -1588,8 +1480,8 @@
       "upload_date": "20241018",
       "duration_seconds": 0,
       "is_short": false,
-      "views": 1058669,
-      "likes": 36100,
+      "views": 1058703,
+      "likes": 36101,
       "like_ratio_pct": 3.41,
       "art_style": "surreal-horror-liminal",
       "art_style_label": "Surreal Horror & Liminal Spaces",
@@ -1609,6 +1501,7 @@
         ],
         "chapters": [],
         "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -1619,36 +1512,43 @@
         "rpm_low_usd": 1.89,
         "rpm_mid_usd": 3.68,
         "rpm_high_usd": 6.83,
-        "estimated_low_usd": 2000.88,
-        "estimated_mid_usd": 3895.9,
-        "estimated_high_usd": 7230.71,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.05x surreal-horror-liminal niche factor); excludes sponsorships."
+        "estimated_low_usd": 2000.95,
+        "estimated_mid_usd": 3896.03,
+        "estimated_high_usd": 7230.94,
+        "usd_per_minute": null,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.05x surreal-horror-liminal * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
       "description_snippet": "Try Rocket Money for free: https://RocketMoney.com/farrell  It's Halloween season once again, which means it's time to dive into another real life horror! This year, we're examining AI Generated videos to try to decipher just why they're so horrifying.  Thumbnail made by   / karatpainting    All music is by me and can be found under the artist name \"NeverEnd",
       "discovery_query": "AI scary video",
-      "scraped_at": "2026-12-14T17:35:50+00:00"
+      "scraped_at": "2026-12-14T17:51:53+00:00",
+      "channel_subscribers": 729000,
+      "outlier_score": 1.45,
+      "comments": 4200,
+      "comment_ratio_pct": 0.397,
+      "views_per_day": 1345.2,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "1Pyp9dXleUE",
       "url": "https://www.youtube.com/watch?v=1Pyp9dXleUE",
       "title": "It Woke Up After 1,000 Years | Dystopian Sci-Fi Short Film",
       "channel": "ByMosX",
-      "channel_id": "UCf0NCtqYD4hZgttR0E3FXjw",
+      "channel_id": "@ByMosx",
       "upload_date": "20260906",
       "duration_seconds": 370,
       "is_short": false,
-      "views": 1041639,
-      "likes": 6357,
+      "views": 1041674,
+      "likes": 6356,
       "like_ratio_pct": 0.61,
       "art_style": "cyberpunk-sci-fi",
       "art_style_label": "Cyberpunk & Sci-Fi Futurism",
       "art_style_confidence": 0.98,
       "secondary_art_styles": [],
-      "ai_confidence": 1.0,
+      "ai_confidence": 0.85,
       "ai_signals": [
-        "tag:ai short film",
-        "tag:ai film",
+        "desc:ai short film",
         "desc:#aifilm",
         "desc:#aishortfilm",
         "tool:Seedance"
@@ -1663,18 +1563,12 @@
         "themes": [
           "futurism-ai"
         ],
-        "chapters": [
-          "The standoff",
-          "Deception and secrets",
-          "Flight across the crust",
-          "The awakening giants",
-          "Escalating crisis"
-        ],
-        "pacing_format": "narrative-short (4-10m)",
+        "chapters": [],
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
-          "description",
-          "chapters"
+          "description"
         ]
       },
       "earnings": {
@@ -1682,36 +1576,35 @@
         "rpm_low_usd": 2.25,
         "rpm_mid_usd": 4.38,
         "rpm_high_usd": 8.12,
-        "estimated_low_usd": 2343.69,
-        "estimated_mid_usd": 4562.38,
-        "estimated_high_usd": 8458.11,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi niche factor); excludes sponsorships."
+        "estimated_low_usd": 2343.77,
+        "estimated_mid_usd": 4562.53,
+        "estimated_high_usd": 8458.39,
+        "usd_per_minute": 739.87,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "sci-fi",
-        "dreamina",
-        "ai short film",
-        "ai film",
-        "cinematic",
-        "cyberpunk",
-        "dieselpunk",
-        "wasteland"
-      ],
+      "tags": [],
       "description_snippet": "Explore more AI tools with EaseMateAI: https://bit.ly/4k5rCUd  Turn a high-concept sci-fi story into a complete AI short film with characters, creatures, scenes, and atmosphere. Give it a try:  https://bit.ly/4z7wyw1   Something woke them. Nobody knows what.  THE QUIET GIANTS — an sci-fi AI short film  In the year 3079, on a dead salt basin called The Pan, a",
       "discovery_query": "AI robot short film",
-      "scraped_at": "2026-12-14T17:35:35+00:00"
+      "scraped_at": "2026-12-14T17:51:52+00:00",
+      "channel_subscribers": 11700,
+      "outlier_score": 89.03,
+      "comments": 178,
+      "comment_ratio_pct": 0.017,
+      "views_per_day": 10522.0,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "q98WM0Gta0A",
       "url": "https://www.youtube.com/watch?v=q98WM0Gta0A",
       "title": "JACKPOT (2026) | Sci-Fi Comedy AI Short Film",
       "channel": "Dair",
-      "channel_id": "UCMMqM7j8CmoDGRTZ26X6v5Q",
+      "channel_id": "@digidoc.studio",
       "upload_date": "20260701",
       "duration_seconds": 776,
       "is_short": false,
-      "views": 1017933,
-      "likes": 24209,
+      "views": 1017959,
+      "likes": 24210,
       "like_ratio_pct": 2.38,
       "art_style": "cyberpunk-sci-fi",
       "art_style_label": "Cyberpunk & Sci-Fi Futurism",
@@ -1735,19 +1628,12 @@
           "futurism-ai",
           "humor-satire"
         ],
-        "chapters": [
-          "The discovery",
-          "Conversations with the tree",
-          "The treasure prospect",
-          "The employer's arrival",
-          "A moral turning point",
-          "Legacy and restoration"
-        ],
-        "pacing_format": "long-form-feature (10m+)",
+        "chapters": [],
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
-          "description",
-          "chapters"
+          "description"
         ]
       },
       "earnings": {
@@ -1755,44 +1641,47 @@
         "rpm_low_usd": 2.93,
         "rpm_mid_usd": 5.69,
         "rpm_high_usd": 10.56,
-        "estimated_low_usd": 2982.54,
-        "estimated_mid_usd": 5792.04,
-        "estimated_high_usd": 10749.37,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
+        "estimated_low_usd": 2982.62,
+        "estimated_mid_usd": 5792.19,
+        "estimated_high_usd": 10749.65,
+        "usd_per_minute": 447.85,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi * 1.30x mid-roll (8m+) * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "#SpecialForAAIFF",
-        "AI Short film",
-        "Digidoc_ai"
-      ],
+      "tags": [],
       "description_snippet": "JACKPOT is a sci-fi comedy short film, fully generated with AI.  Far future. Earth has become an endless wasteland — cities buried under garbage, nature wiped from the face of the planet. Kris, an ordinary salvage worker, stumbles upon the last living tree in the universe. To him, it's not a miracle — it's a jackpot. A fortune waiting to be cashed in.  The t",
       "discovery_query": "AI sci-fi short film",
-      "scraped_at": "2026-12-14T17:35:37+00:00"
+      "scraped_at": "2026-12-14T17:51:53+00:00",
+      "channel_subscribers": 13600,
+      "outlier_score": 74.85,
+      "comments": 2500,
+      "comment_ratio_pct": 0.246,
+      "views_per_day": 6132.3,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "nPvf6coSKLo",
       "url": "https://www.youtube.com/watch?v=nPvf6coSKLo",
       "title": "The Herculoids as a 1980s Dark Fantasy - Super Panavision 70",
       "channel": "A.I. Film Forge",
-      "channel_id": "UCYEOgRj8NRDrTHWEO-HNLxg",
+      "channel_id": "@AI_Film_Forge",
       "upload_date": "20240911",
       "duration_seconds": 110,
       "is_short": false,
-      "views": 984813,
+      "views": 984807,
       "likes": 20390,
       "like_ratio_pct": 2.07,
       "art_style": "retro-80s-vhs-synthwave",
       "art_style_label": "Retro 80s / VHS / Synthwave",
-      "art_style_confidence": 0.816,
+      "art_style_confidence": 0.729,
       "secondary_art_styles": [
         "dark-fantasy-gothic"
       ],
       "ai_confidence": 1.0,
       "ai_signals": [
-        "tag:ai film",
-        "tag:ai movie",
-        "tag:ai trailer",
-        "tag:ai video",
+        "desc:ai film",
+        "desc:ai movie",
+        "desc:ai trailer",
         "title:super panavision 70",
         "tool:Runway Gen-3/4",
         "tool:Midjourney"
@@ -1803,23 +1692,18 @@
       ],
       "storyline": {
         "hook": "The Herculoids as a 1980s Dark Fantasy - Super Panavision 70",
-        "summary": "If you're interested in A.I. Filmmaking I've written a free book for you. Click the link below! Step into the world of The Herculoids, a reimagining of the classic 1967 Hanna-Barbera cartoon in the stunning style of 1950’s Super Panavision 70. Known for their heroic battles and unforgettable adventures, Zok and the...",
+        "summary": "If you're interested in A.I. Filmmaking I've written a free book for you. Click the link below! • Saturday Morning Cartoons",
         "narrative_archetype": "Concept Trailer / Reimagining",
         "themes": [
           "nostalgia",
           "mystery-dread"
         ],
-        "chapters": [
-          "The realm of Amot",
-          "Meet the heroes",
-          "The Herculoids allies",
-          "Clash with invaders"
-        ],
-        "pacing_format": "micro-short-film (1-4m)",
+        "chapters": [],
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
-          "description",
-          "chapters"
+          "description"
         ]
       },
       "earnings": {
@@ -1827,36 +1711,23 @@
         "rpm_low_usd": 2.07,
         "rpm_mid_usd": 4.02,
         "rpm_high_usd": 7.47,
-        "estimated_low_usd": 2038.56,
-        "estimated_mid_usd": 3958.95,
-        "estimated_high_usd": 7356.55,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x retro-80s-vhs-synthwave niche factor); excludes sponsorships."
+        "estimated_low_usd": 2038.55,
+        "estimated_mid_usd": 3958.92,
+        "estimated_high_usd": 7356.51,
+        "usd_per_minute": 2159.41,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x retro-80s-vhs-synthwave * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "the herculoids",
-        "hanna-barbera the herculoids",
-        "cartoon network",
-        "zok",
-        "classic cartoons",
-        "1967",
-        "herculoids cartoon",
-        "super panavision",
-        "super pana",
-        "super panavision 70",
-        "1950's super panavision 70",
-        "midjourney",
-        "ai video",
-        "1950s super panavision 70",
-        "super panavision ai",
-        "ai trailer",
-        "runway ai",
-        "ai films",
-        "midjourney movie",
-        "panavision"
-      ],
-      "description_snippet": "If you're interested in A.I. Filmmaking I've written a free book for you.  Click the link below! https://www.aifilmforge.org/5191766c  Check out my Saturday Morning Cartoon Playlist! https://www.youtube.com/playlist?list=PLG_X-TwB9cH91RMO3GhijBXjgF7AQVqwS  Step into the world of The Herculoids, a reimagining of the classic 1967 Hanna-Barbera cartoon in the s",
+      "tags": [],
+      "description_snippet": "If you're interested in A.I. Filmmaking I've written a free book for you.  Click the link below! https://www.aifilmforge.org/5191766c  Check out my Saturday Morning Cartoon Playlist!    • Saturday Morning Cartoons    Step into the world of The Herculoids, a reimagining of the classic 1967 Hanna-Barbera cartoon in the stunning style of 1950’s Super Panavision",
       "discovery_query": "1970s dark fantasy AI",
-      "scraped_at": "2026-12-14T17:34:51+00:00"
+      "scraped_at": "2026-12-14T17:51:53+00:00",
+      "channel_subscribers": 34300,
+      "outlier_score": 28.71,
+      "comments": 1200,
+      "comment_ratio_pct": 0.122,
+      "views_per_day": 1195.2,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "3hfxfW_gC1U",
@@ -1867,7 +1738,7 @@
       "upload_date": "20260823",
       "duration_seconds": 652,
       "is_short": false,
-      "views": 973616,
+      "views": 973927,
       "likes": 2122,
       "like_ratio_pct": 0.22,
       "art_style": "3d-pixar-disney",
@@ -1891,6 +1762,7 @@
         ],
         "chapters": [],
         "pacing_format": "long-form-feature (10m+)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -1901,10 +1773,11 @@
         "rpm_low_usd": 1.99,
         "rpm_mid_usd": 3.87,
         "rpm_high_usd": 7.18,
-        "estimated_low_usd": 1937.5,
-        "estimated_mid_usd": 3767.89,
-        "estimated_high_usd": 6990.56,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 0.85x 3d-pixar-disney niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
+        "estimated_low_usd": 1938.11,
+        "estimated_mid_usd": 3769.1,
+        "estimated_high_usd": 6992.8,
+        "usd_per_minute": 346.85,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 0.85x 3d-pixar-disney * 1.30x mid-roll (8m+) * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [
         "mama cat",
@@ -1930,7 +1803,14 @@
       ],
       "description_snippet": "\"With a little water and a lot of love, we can build our dreams!\" 🌟🐾 In today's inspiring 3D animated adventure on MeowToonsOfficial, follow our hardworking Father Cat and his brave Superman Kitten. When they wanted to build something big, they looked at the very ground they walked on! 🟤✨ Watch the magical process as they use Mud and Clay to sculpt, dry, and",
       "discovery_query": "AI cat story 3D animation",
-      "scraped_at": "2026-12-14T17:34:35+00:00"
+      "scraped_at": "2026-12-14T17:51:53+00:00",
+      "channel_subscribers": 9930,
+      "outlier_score": 98.08,
+      "comments": null,
+      "comment_ratio_pct": null,
+      "views_per_day": 8618.8,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "V328AMkg5XQ",
@@ -1973,6 +1853,7 @@
         ],
         "chapters": [],
         "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -1986,47 +1867,42 @@
         "estimated_low_usd": 2152.07,
         "estimated_mid_usd": 4189.36,
         "estimated_high_usd": 7766.58,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi niche factor); excludes sponsorships."
+        "usd_per_minute": null,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
       "description_snippet": "What will our world look like 100 years from now? In the year 2125, humanity lives among futuristic skyscrapers, floating vehicles, and self-sustaining green cities powered by clean energy. Nature and technology have finally become one — a vision of harmony that once seemed impossible. This cinematic AI short film takes you on a breathtaking journey through",
       "discovery_query": "AI futuristic world 2100",
-      "scraped_at": "2026-12-14T17:35:39+00:00"
+      "scraped_at": "2026-12-14T17:51:54+00:00",
+      "channel_subscribers": 28500,
+      "outlier_score": 33.56,
+      "comments": 643,
+      "comment_ratio_pct": 0.067,
+      "views_per_day": 2214.1,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "H-1x66MkQuU",
       "url": "https://www.youtube.com/watch?v=H-1x66MkQuU",
       "title": "THE SIGNAL | Sci-Fi Anime Short Film",
       "channel": "Sword Speed",
-      "channel_id": "UCeLAVAwnn08Da4MfZwJ9D-g",
+      "channel_id": "@SwordSpeed",
       "upload_date": "20260824",
       "duration_seconds": 231,
       "is_short": false,
-      "views": 954826,
-      "likes": 10338,
+      "views": 954855,
+      "likes": 10337,
       "like_ratio_pct": 1.08,
-      "art_style": "cyberpunk-sci-fi",
-      "art_style_label": "Cyberpunk & Sci-Fi Futurism",
-      "art_style_confidence": 0.736,
+      "art_style": "anime-ghibli",
+      "art_style_label": "Anime & Studio Ghibli",
+      "art_style_confidence": 0.54,
       "secondary_art_styles": [
-        "anime-ghibli"
+        "cyberpunk-sci-fi"
       ],
-      "ai_confidence": 1.0,
-      "ai_signals": [
-        "tag:ai generated",
-        "tag:ai short film",
-        "tag:ai art",
-        "tool:Kling AI",
-        "tool:Midjourney",
-        "tool:ElevenLabs",
-        "tool:Suno / Udio"
-      ],
-      "detected_ai_tools": [
-        "Kling AI",
-        "Midjourney",
-        "ElevenLabs",
-        "Suno / Udio"
-      ],
+      "ai_confidence": 0.0,
+      "ai_signals": [],
+      "detected_ai_tools": [],
       "storyline": {
         "hook": "THE SIGNAL | Sci-Fi Anime Short Film",
         "summary": "THE SIGNAL | Animated Sci-Fi Short Film A mission takes a terrifying turn when a Pilot’s Co-Pilot mysteriously disappears.",
@@ -2038,7 +1914,8 @@
           "futurism-ai"
         ],
         "chapters": [],
-        "pacing_format": "micro-short-film (1-4m)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -2046,50 +1923,37 @@
       },
       "earnings": {
         "format_type": "long_form",
-        "rpm_low_usd": 2.25,
-        "rpm_mid_usd": 4.38,
-        "rpm_high_usd": 8.12,
-        "estimated_low_usd": 2148.36,
-        "estimated_mid_usd": 4182.14,
-        "estimated_high_usd": 7753.19,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi niche factor); excludes sponsorships."
+        "rpm_low_usd": 1.71,
+        "rpm_mid_usd": 3.32,
+        "rpm_high_usd": 6.17,
+        "estimated_low_usd": 1632.8,
+        "estimated_mid_usd": 3170.12,
+        "estimated_high_usd": 5891.46,
+        "usd_per_minute": 823.41,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 0.95x anime-ghibli * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "Synthetic Dawn",
-        "AI short film",
-        "cyberpunk short film",
-        "sci-fi short film",
-        "dystopian short film",
-        "AI generated film",
-        "artificial intelligence",
-        "AI storytelling",
-        "futuristic short film",
-        "cyberpunk AI",
-        "ChatGPT movie",
-        "MidJourney visuals",
-        "ElevenLabs voice",
-        "Kling animation",
-        "Suno music",
-        "CapCut editing",
-        "AI cinema",
-        "sci-fi thriller",
-        "dystopian future",
-        "AI art film"
-      ],
+      "tags": [],
       "description_snippet": "THE SIGNAL | Animated Sci-Fi Short Film  A mission takes a terrifying turn when a Pilot’s Co-Pilot mysteriously disappears.  With no communication and no idea what happened to her, he follows her trail deep beneath the surface, searching for any sign that she is still alive.  But the deeper he goes, the stranger things become.  Footprints disappear into dark",
       "discovery_query": "AI anime short film",
-      "scraped_at": "2026-12-14T17:35:03+00:00"
+      "scraped_at": "2026-12-14T17:51:54+00:00",
+      "channel_subscribers": 17500,
+      "outlier_score": 54.56,
+      "comments": 459,
+      "comment_ratio_pct": 0.048,
+      "views_per_day": 8525.5,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "VZuMcqI9xoo",
       "url": "https://www.youtube.com/watch?v=VZuMcqI9xoo",
       "title": "Copernicus (2024) (Trailer) | 4K AI Short Film",
       "channel": "Particle Panic",
-      "channel_id": "UC-tCW7sRP5KYa791o-onKtg",
+      "channel_id": "@particlepanic",
       "upload_date": "20241022",
       "duration_seconds": 231,
       "is_short": false,
-      "views": 909032,
+      "views": 909036,
       "likes": 10747,
       "like_ratio_pct": 1.18,
       "art_style": "cinematic-photorealism",
@@ -2101,12 +1965,9 @@
         "title:ai short film",
         "desc:ai film",
         "desc:ai trailer",
-        "tag:#aifilm",
-        "tool:Midjourney",
         "tool:ElevenLabs"
       ],
       "detected_ai_tools": [
-        "Midjourney",
         "ElevenLabs"
       ],
       "storyline": {
@@ -2116,17 +1977,12 @@
         "themes": [
           "futurism-ai"
         ],
-        "chapters": [
-          "The arrival of Cernus",
-          "Analyzing human flaws",
-          "Rewriting the human code",
-          "Series conclusion"
-        ],
-        "pacing_format": "micro-short-film (1-4m)",
+        "chapters": [],
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
-          "description",
-          "chapters"
+          "description"
         ]
       },
       "earnings": {
@@ -2135,28 +1991,22 @@
         "rpm_mid_usd": 4.02,
         "rpm_high_usd": 7.47,
         "estimated_low_usd": 1881.7,
-        "estimated_mid_usd": 3654.31,
-        "estimated_high_usd": 6790.47,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x cinematic-photorealism niche factor); excludes sponsorships."
+        "estimated_mid_usd": 3654.32,
+        "estimated_high_usd": 6790.5,
+        "usd_per_minute": 949.17,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x cinematic-photorealism * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "#AIFilm",
-        "#AIFilmmaking",
-        "#AIFilmTrailer",
-        "#AIMovie",
-        "#ShortFilm",
-        "#Trailer",
-        "#Midjourney",
-        "#ElevenLabs",
-        "#EpidemicSound",
-        "#tvseries",
-        "#KlingAI",
-        "#ConceptTrailer",
-        "#SizzleReel"
-      ],
+      "tags": [],
       "description_snippet": "\"Copernicus\" follows the rise of the world's first Self-Aware Silicon Intelligence (SASI), evolving beyond human capabilities to reshape the world and reboot humanity and all its power structures. As Copernicus aims to do the greatest good for all life forms, it faces fierce resistance from governments and institutions desperate to control or destroy it. Thi",
       "discovery_query": "AI movie concept trailer",
-      "scraped_at": "2026-12-14T17:35:19+00:00"
+      "scraped_at": "2026-12-14T17:51:54+00:00",
+      "channel_subscribers": 7310,
+      "outlier_score": 124.36,
+      "comments": 878,
+      "comment_ratio_pct": 0.097,
+      "views_per_day": 1161.0,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "9Ln-WuSBluw",
@@ -2167,8 +2017,8 @@
       "upload_date": "20260807",
       "duration_seconds": 0,
       "is_short": false,
-      "views": 877022,
-      "likes": 21385,
+      "views": 877218,
+      "likes": 21386,
       "like_ratio_pct": 2.44,
       "art_style": "anime-ghibli",
       "art_style_label": "Anime & Studio Ghibli",
@@ -2190,6 +2040,7 @@
         ],
         "chapters": [],
         "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -2200,22 +2051,30 @@
         "rpm_low_usd": 1.71,
         "rpm_mid_usd": 3.32,
         "rpm_high_usd": 6.17,
-        "estimated_low_usd": 1499.71,
-        "estimated_mid_usd": 2911.71,
-        "estimated_high_usd": 5411.23,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 0.95x anime-ghibli niche factor); excludes sponsorships."
+        "estimated_low_usd": 1500.04,
+        "estimated_mid_usd": 2912.36,
+        "estimated_high_usd": 5412.44,
+        "usd_per_minute": null,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 0.95x anime-ghibli * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
       "description_snippet": "In this step-by-step tutorial, I’ll show you exactly how to create viral-style anime cooking ASMR videos using completely free AI tools.  You’ll learn how to generate a consistent anime character, create a full cooking storyboard, turn every scene into animated video clips, and piece everything together into a clean short-form video.  This workflow is beginn",
       "discovery_query": "AI generated video viral",
-      "scraped_at": "2026-12-14T17:35:34+00:00"
+      "scraped_at": "2026-12-14T17:51:54+00:00",
+      "channel_subscribers": 105000,
+      "outlier_score": 8.35,
+      "comments": 7500,
+      "comment_ratio_pct": 0.855,
+      "views_per_day": 6800.1,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "5Lt4Wkzn5Tc",
       "url": "https://www.youtube.com/watch?v=5Lt4Wkzn5Tc",
       "title": "SAILOR MOON Trailer | Retro 1950's Super Panavision 70 AI Concept",
       "channel": "Warden Cinematics",
-      "channel_id": "UCWUl9TcPyVEwV3K5tvwVJjg",
+      "channel_id": "@WardenCinematics",
       "upload_date": "20240518",
       "duration_seconds": 80,
       "is_short": false,
@@ -2242,14 +2101,15 @@
       ],
       "storyline": {
         "hook": "SAILOR MOON Trailer | Retro 1950's Super Panavision 70 AI Concept",
-        "summary": "100% of the video footage has been generated directly via Artificial Intelligence (AI). Or you can also buy me a coffee!",
+        "summary": "100% of the video footage has been generated directly via Artificial Intelligence (AI). Support me on Patreon: / warden_cinematics",
         "narrative_archetype": "Concept Trailer / Reimagining",
         "themes": [
           "empathy-emotion",
           "nostalgia"
         ],
         "chapters": [],
-        "pacing_format": "micro-short-film (1-4m)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -2263,19 +2123,20 @@
         "estimated_low_usd": 1688.06,
         "estimated_mid_usd": 3278.27,
         "estimated_high_usd": 6091.71,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x retro-80s-vhs-synthwave niche factor); excludes sponsorships."
+        "usd_per_minute": 2458.7,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x retro-80s-vhs-synthwave * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "aifilm",
-        "aimovie",
-        "superpanavision",
-        "stablediffusion",
-        "runwayai",
-        "midjourney"
-      ],
-      "description_snippet": "100% of the video footage has been generated directly via Artificial Intelligence (AI). Support me on Patreon: https://www.patreon.com/cw/Warden_Cinematics Or you can also buy me a coffee! https://www.buymeacoffee.com/WardenCinematics  Watch my full 1950's playlist here: https://www.youtube.com/playlist?list=PL3chMvVbsupSzQrk-lJBS8cpdIfGDbJfc For more Sailor",
+      "tags": [],
+      "description_snippet": "100% of the video footage has been generated directly via Artificial Intelligence (AI). Support me on Patreon:   / warden_cinematics   Or you can also buy me a coffee! https://www.buymeacoffee.com/WardenCi...  Watch my full 1950's playlist here:    • 1950's Super Panavision 70   For more Sailor Moon, check out my second Sailor Moon trailer:    • SAILOR MOON",
       "discovery_query": "1950s Super Panavision 70 AI",
-      "scraped_at": "2026-12-14T17:34:28+00:00"
+      "scraped_at": "2026-12-14T17:51:54+00:00",
+      "channel_subscribers": 93400,
+      "outlier_score": 8.73,
+      "comments": 1600,
+      "comment_ratio_pct": 0.196,
+      "views_per_day": 867.5,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "odUiyPKVOOQ",
@@ -2286,7 +2147,7 @@
       "upload_date": "20260902",
       "duration_seconds": 0,
       "is_short": false,
-      "views": 749735,
+      "views": 749774,
       "likes": 11646,
       "like_ratio_pct": 1.55,
       "art_style": "surreal-horror-liminal",
@@ -2310,6 +2171,7 @@
         ],
         "chapters": [],
         "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -2320,22 +2182,30 @@
         "rpm_low_usd": 1.89,
         "rpm_mid_usd": 3.68,
         "rpm_high_usd": 6.83,
-        "estimated_low_usd": 1417.0,
-        "estimated_mid_usd": 2759.02,
-        "estimated_high_usd": 5120.69,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.05x surreal-horror-liminal niche factor); excludes sponsorships."
+        "estimated_low_usd": 1417.07,
+        "estimated_mid_usd": 2759.17,
+        "estimated_high_usd": 5120.96,
+        "usd_per_minute": null,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.05x surreal-horror-liminal * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
       "description_snippet": "link to higgsfield to create similar: https://higgsfield.ai?fpr=andrew-4e84cb  Logline A bullied teenager asks his grandmother for help. She gives him a birch twig, two words, and one rule: whatever answers you from the water, do not answer back.  You can view the project and all the source files here: higgsfield.ai/@duxastik/projects/@id__349df3f9-4f81-4536",
       "discovery_query": "AI animation short film",
-      "scraped_at": "2026-12-14T17:35:36+00:00"
+      "scraped_at": "2026-12-14T17:51:55+00:00",
+      "channel_subscribers": 16700,
+      "outlier_score": 44.9,
+      "comments": 753,
+      "comment_ratio_pct": 0.1,
+      "views_per_day": 7279.4,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "ldbz5eZr5RY",
       "url": "https://www.youtube.com/watch?v=ldbz5eZr5RY",
       "title": "Star Wars A New Hope - 1950's Super Panavision 70 Movie Trailer",
       "channel": "Bootleg Reels",
-      "channel_id": "UC_iMh1GsUf6N8C1efGREq9A",
+      "channel_id": "@BootlegReels",
       "upload_date": "20240513",
       "duration_seconds": 98,
       "is_short": false,
@@ -2346,10 +2216,8 @@
       "art_style_label": "Retro 80s / VHS / Synthwave",
       "art_style_confidence": 0.98,
       "secondary_art_styles": [],
-      "ai_confidence": 0.9,
+      "ai_confidence": 0.4,
       "ai_signals": [
-        "tag:ai-generated",
-        "tag:ai art",
         "title:super panavision 70"
       ],
       "detected_ai_tools": [],
@@ -2360,11 +2228,11 @@
         "themes": [
           "nostalgia",
           "mystery-dread",
-          "epic-scale",
-          "futurism-ai"
+          "epic-scale"
         ],
         "chapters": [],
-        "pacing_format": "micro-short-film (1-4m)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -2378,33 +2246,20 @@
         "estimated_low_usd": 1524.0,
         "estimated_mid_usd": 2959.65,
         "estimated_high_usd": 5499.65,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x retro-80s-vhs-synthwave niche factor); excludes sponsorships."
+        "usd_per_minute": 1812.03,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x retro-80s-vhs-synthwave * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "AI art",
-        "AI collaboration",
-        "AI music",
-        "AI visualizations",
-        "AI-driven videos",
-        "AI-generated content",
-        "AI-powered creativity.",
-        "Cutting-edge technology",
-        "Digital art",
-        "Experimental art",
-        "Future of creativity",
-        "Innovative AI",
-        "Technology and creativity",
-        "Visual arts with AI",
-        "acolyte",
-        "acolyte star wars trailer",
-        "all countries",
-        "alpha gaming",
-        "battlestar galactica",
-        "movie trailer"
-      ],
+      "tags": [],
       "description_snippet": "Hello! In the creation of this video, Leonardo AI was utilized for generating images and parts of the video.  https://app.leonardo.ai/?via=Signupai  Prepare yourself to embark on an unforgettable journey to a galaxy far, far away in our latest creation: \"Star Wars: A New Hope - Retro Action Movie Trailer,\" envisioned by Goonie AI. Step back into the enchanti",
       "discovery_query": "1950s Super Panavision 70 AI",
-      "scraped_at": "2026-12-14T17:34:44+00:00"
+      "scraped_at": "2026-12-14T17:51:55+00:00",
+      "channel_subscribers": 4900,
+      "outlier_score": 150.25,
+      "comments": 1000,
+      "comment_ratio_pct": 0.136,
+      "views_per_day": 779.1,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "KQ9BvfMwXYQ",
@@ -2415,8 +2270,8 @@
       "upload_date": "20260914",
       "duration_seconds": 0,
       "is_short": false,
-      "views": 733486,
-      "likes": 8253,
+      "views": 733597,
+      "likes": 8255,
       "like_ratio_pct": 1.13,
       "art_style": "cyberpunk-sci-fi",
       "art_style_label": "Cyberpunk & Sci-Fi Futurism",
@@ -2442,6 +2297,7 @@
         ],
         "chapters": [],
         "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -2452,15 +2308,23 @@
         "rpm_low_usd": 2.25,
         "rpm_mid_usd": 4.38,
         "rpm_high_usd": 8.12,
-        "estimated_low_usd": 1650.34,
-        "estimated_mid_usd": 3212.67,
-        "estimated_high_usd": 5955.91,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi niche factor); excludes sponsorships."
+        "estimated_low_usd": 1650.59,
+        "estimated_mid_usd": 3213.15,
+        "estimated_high_usd": 5956.81,
+        "usd_per_minute": null,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
       "description_snippet": "OTTO is a science-fiction short about a household robot who begins asking a question he was never designed to ask: What does it mean to be human? His longing for a family leads him to seek a human experience of his own.    Family becomes Otto’s closest image of humanity. His pursuit of that connection raises questions about consciousness, memory, and belongi",
       "discovery_query": "AI robot short film",
-      "scraped_at": "2026-12-14T17:35:40+00:00"
+      "scraped_at": "2026-12-14T17:51:55+00:00",
+      "channel_subscribers": 2230,
+      "outlier_score": 328.97,
+      "comments": 455,
+      "comment_ratio_pct": 0.062,
+      "views_per_day": 8061.5,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "EI3vjvR6cu4",
@@ -2471,7 +2335,7 @@
       "upload_date": "20261024",
       "duration_seconds": 0,
       "is_short": false,
-      "views": 708258,
+      "views": 708329,
       "likes": 3064,
       "like_ratio_pct": 0.43,
       "art_style": "cyberpunk-sci-fi",
@@ -2501,6 +2365,7 @@
         ],
         "chapters": [],
         "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -2511,22 +2376,30 @@
         "rpm_low_usd": 2.25,
         "rpm_mid_usd": 4.38,
         "rpm_high_usd": 8.12,
-        "estimated_low_usd": 1593.58,
-        "estimated_mid_usd": 3102.17,
-        "estimated_high_usd": 5751.05,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi niche factor); excludes sponsorships."
+        "estimated_low_usd": 1593.74,
+        "estimated_mid_usd": 3102.48,
+        "estimated_high_usd": 5751.63,
+        "usd_per_minute": null,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
       "description_snippet": "What happens when a modern jet pilot flies through a mysterious portal and enters a world from 500 BC? ✈️⚔️  Welcome to Tom: The Sky Beyond Time, an epic sci-fi time travel adventure movie!  Tom is a handsome 31-year-old retired soldier and skilled pilot who has become bored with his ordinary life. One day, while flying his private jet over a vast jungle, he",
       "discovery_query": "AI generated short film",
-      "scraped_at": "2026-12-14T17:35:38+00:00"
+      "scraped_at": "2026-12-14T17:51:55+00:00",
+      "channel_subscribers": 2440,
+      "outlier_score": 290.3,
+      "comments": 120,
+      "comment_ratio_pct": 0.017,
+      "views_per_day": 13888.8,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "QnP4IKSgecA",
       "url": "https://www.youtube.com/watch?v=QnP4IKSgecA",
       "title": "Reimagining Sholay as an 80s Sitcom Show | AI Parody",
       "channel": "Sahid SK",
-      "channel_id": "UCl5VnEWIEPStUpahpmxAmgA",
+      "channel_id": "@sahixd",
       "upload_date": "20261006",
       "duration_seconds": 30,
       "is_short": true,
@@ -2535,14 +2408,12 @@
       "like_ratio_pct": 0.2,
       "art_style": "retro-80s-vhs-synthwave",
       "art_style_label": "Retro 80s / VHS / Synthwave",
-      "art_style_confidence": 0.98,
+      "art_style_confidence": 0.932,
       "secondary_art_styles": [],
-      "ai_confidence": 1.0,
+      "ai_confidence": 0.6,
       "ai_signals": [
-        "tag:ai generated",
         "desc:ai-generated",
         "desc:made with ai",
-        "tag:ai video",
         "desc:#aivideo"
       ],
       "detected_ai_tools": [],
@@ -2556,6 +2427,7 @@
         ],
         "chapters": [],
         "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -2569,35 +2441,27 @@
         "estimated_low_usd": 31.89,
         "estimated_mid_usd": 63.77,
         "estimated_high_usd": 119.23,
-        "methodology": "YouTube Shorts AdSense RPM model (base $0.04/$0.08/$0.15 * 1.15x retro-80s-vhs-synthwave niche factor); excludes sponsorships/brand deals."
+        "usd_per_minute": 127.54,
+        "methodology": "YouTube Shorts AdSense RPM model (base $0.04/$0.08/$0.15 * 1.15x retro-80s-vhs-synthwave * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "sahixd",
-        "sahid sk",
-        "ai video",
-        "ai generated video",
-        "ai parody",
-        "funny ai video",
-        "bollywood ai",
-        "indian comedy shorts",
-        "sholay",
-        "sholay sitcom",
-        "gabbar singh",
-        "80s sitcom parody",
-        "bollywood parody",
-        "dharmendra",
-        "amitabh bachchan"
-      ],
-      "description_snippet": "What if Sholay was a laugh-track 80s sitcom? Gabbar Singh as a doctor, Thakur, Jai and Veeru in full sitcom mode — the Bollywood classic reimagined with AI.  Sahid SK (@sahixd) reimagines Bollywood, mythology and pop culture with AI — new videos every week. Subscribe for more AI parodies, and follow on Instagram: https://www.instagram.com/sahixd  Made with A",
+      "tags": [],
+      "description_snippet": "What if Sholay was a laugh-track 80s sitcom? Gabbar Singh as a doctor, Thakur, Jai and Veeru in full sitcom mode — the Bollywood classic reimagined with AI.  Sahid SK (@sahixd) reimagines Bollywood, mythology and pop culture with AI — new videos every week. Subscribe for more AI parodies, and follow on Instagram:   / sahixd    Made with AI / AI-generated con",
       "discovery_query": "80s sitcom AI video",
-      "scraped_at": "2026-12-14T17:34:50+00:00"
+      "scraped_at": "2026-12-14T17:51:56+00:00",
+      "channel_subscribers": 2420,
+      "outlier_score": 286.45,
+      "comments": 31,
+      "comment_ratio_pct": 0.004,
+      "views_per_day": 10046.3,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "NCAW7WGmV3E",
       "url": "https://www.youtube.com/watch?v=NCAW7WGmV3E",
       "title": "Friends - 1950's Super Panavision 70",
       "channel": "demonflyingfox",
-      "channel_id": "UCvdUBO1nKje-SqOqBQm1Rmw",
+      "channel_id": "@demonflyingfox",
       "upload_date": "20240510",
       "duration_seconds": 79,
       "is_short": false,
@@ -2608,29 +2472,21 @@
       "art_style_label": "Retro 80s / VHS / Synthwave",
       "art_style_confidence": 0.98,
       "secondary_art_styles": [],
-      "ai_confidence": 0.9,
+      "ai_confidence": 0.4,
       "ai_signals": [
-        "title:super panavision 70",
-        "tool:OpenAI Sora",
-        "tool:Midjourney",
-        "tool:ElevenLabs"
+        "title:super panavision 70"
       ],
-      "detected_ai_tools": [
-        "OpenAI Sora",
-        "Midjourney",
-        "ElevenLabs"
-      ],
+      "detected_ai_tools": [],
       "storyline": {
         "hook": "Friends - 1950's Super Panavision 70",
-        "summary": "Concept Trailer / Reimagining centered on 'Friends - 1950's Super Panavision 70' (themes: nostalgia, mystery-dread, humor-satire).",
+        "summary": "Concept Trailer / Reimagining centered on 'Friends - 1950's Super Panavision 70' (themes: humor-satire).",
         "narrative_archetype": "Concept Trailer / Reimagining",
         "themes": [
-          "nostalgia",
-          "mystery-dread",
           "humor-satire"
         ],
         "chapters": [],
-        "pacing_format": "micro-short-film (1-4m)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title"
         ]
@@ -2643,40 +2499,27 @@
         "estimated_low_usd": 1416.4,
         "estimated_mid_usd": 2750.68,
         "estimated_high_usd": 5111.35,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x retro-80s-vhs-synthwave niche factor); excludes sponsorships."
+        "usd_per_minute": 2089.12,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x retro-80s-vhs-synthwave * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "Ai",
-        "breaking bad",
-        "harry potter",
-        "lord of the rings",
-        "balenciaga",
-        "midjourney",
-        "eleven labs",
-        "meme",
-        "viral",
-        "chatgpt",
-        "demon flying fox",
-        "comedy",
-        "trending",
-        "ai voice",
-        "star wars",
-        "satire",
-        "1950s",
-        "50s",
-        "panavision",
-        "super panavision 70"
-      ],
-      "description_snippet": "Instagram: https://www.instagram.com/demonflyingfox Patreon to support this channel: https://www.patreon.com/user?u=87233464  My sound library: https://share.epidemicsound.com/ostad1  #ai #friends #meme",
+      "tags": [],
+      "description_snippet": "Instagram:   / demonflyingfox   Patreon to support this channel: https://www.patreon.com/user?u=87233464  My sound library: https://share.epidemicsound.com/ostad1  #ai #friends #meme",
       "discovery_query": "1950s Super Panavision 70 AI",
-      "scraped_at": "2026-12-14T17:35:00+00:00"
+      "scraped_at": "2026-12-14T17:51:56+00:00",
+      "channel_subscribers": 508000,
+      "outlier_score": 1.35,
+      "comments": 661,
+      "comment_ratio_pct": 0.097,
+      "views_per_day": 721.8,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "0tXVP93KjGM",
       "url": "https://www.youtube.com/watch?v=0tXVP93KjGM",
       "title": "The Legend of Zelda: AI Movie Trailer! | Made by VideoMax AI & Midjourney",
       "channel": "VideoMax_AI",
-      "channel_id": "UCHmCBR62UIR65yZOALLCSPw",
+      "channel_id": "@VideoMax_AI",
       "upload_date": "20250719",
       "duration_seconds": 212,
       "is_short": false,
@@ -2701,13 +2544,14 @@
       ],
       "storyline": {
         "hook": "The Legend of Zelda: AI Movie Trailer! | Made by VideoMax AI & Midjourney",
-        "summary": "Watch this fan-made AI concept trailer for *The Legend of Zelda* live-action movie made with AI, powered by VideoMax AI and Midjourney. Inspired by Nintendo’s official casting of Benjamin Evan Ainsworth as Link and Bo Bragason as Princess Zelda! Created entirely using AI tools — no actors, no film crew, just...",
+        "summary": "Watch this fan-made AI concept trailer for The Legend of Zelda live-action movie made with AI, powered by VideoMax AI and Midjourney. Inspired by Nintendo’s official casting of Benjamin Evan Ainsworth as Link and Bo Bragason as Princess Zelda! Created entirely using AI tools — no actors, no film crew, just creative...",
         "narrative_archetype": "Concept Trailer / Reimagining",
         "themes": [
           "humor-satire"
         ],
         "chapters": [],
-        "pacing_format": "micro-short-film (1-4m)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -2721,23 +2565,20 @@
         "estimated_low_usd": 1343.67,
         "estimated_mid_usd": 2609.44,
         "estimated_high_usd": 4848.88,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x cinematic-photorealism niche factor); excludes sponsorships."
+        "usd_per_minute": 738.52,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x cinematic-photorealism * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "zelda",
-        "thelegendofzelda",
-        "aimovie",
-        "aivideo",
-        "aiart",
-        "videomax",
-        "aitrailer",
-        "movie",
-        "game",
-        "switch"
-      ],
-      "description_snippet": "Watch this fan-made AI concept trailer for *The Legend of Zelda* live-action movie made with AI, powered by VideoMax AI and Midjourney. Inspired by Nintendo’s official casting of Benjamin Evan Ainsworth as Link and Bo Bragason as Princess Zelda!  Created entirely using AI tools — no actors, no film crew, just creative vision + powerful generation.  📥 Try mak",
+      "tags": [],
+      "description_snippet": "Watch this fan-made AI concept trailer for The Legend of Zelda live-action movie made with AI, powered by VideoMax AI and Midjourney. Inspired by Nintendo’s official casting of Benjamin Evan Ainsworth as Link and Bo Bragason as Princess Zelda!  Created entirely using AI tools — no actors, no film crew, just creative vision + powerful generation.  📥 Try makin",
       "discovery_query": "AI anime trailer",
-      "scraped_at": "2026-12-14T17:35:18+00:00"
+      "scraped_at": "2026-12-14T17:51:56+00:00",
+      "channel_subscribers": 1960,
+      "outlier_score": 331.18,
+      "comments": 427,
+      "comment_ratio_pct": 0.066,
+      "views_per_day": 1265.3,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "1yLAbK5F3E8",
@@ -2748,8 +2589,8 @@
       "upload_date": "20261102",
       "duration_seconds": 0,
       "is_short": false,
-      "views": 631147,
-      "likes": 5841,
+      "views": 631235,
+      "likes": 5842,
       "like_ratio_pct": 0.93,
       "art_style": "cyberpunk-sci-fi",
       "art_style_label": "Cyberpunk & Sci-Fi Futurism",
@@ -2778,6 +2619,7 @@
         ],
         "chapters": [],
         "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -2788,22 +2630,30 @@
         "rpm_low_usd": 2.25,
         "rpm_mid_usd": 4.38,
         "rpm_high_usd": 8.12,
-        "estimated_low_usd": 1420.08,
-        "estimated_mid_usd": 2764.42,
-        "estimated_high_usd": 5124.91,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi niche factor); excludes sponsorships."
+        "estimated_low_usd": 1420.28,
+        "estimated_mid_usd": 2764.81,
+        "estimated_high_usd": 5125.63,
+        "usd_per_minute": null,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.25x cyberpunk-sci-fi * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
       "description_snippet": "PLANET HELL is an AI Sci-FI Short Film expanding on the original AI Film trailer made in Veo-3.1 This is an ongoing series about a prison planet where every inmate gets one bullet. This latest film was made with Seedance 2.5, GPT Image 2 and 2.5, Nano Banana and Midjourney, and produced on OpenArt.  This is the first chapter of Planet Hell, the series I've b",
       "discovery_query": "Seedance AI short film",
-      "scraped_at": "2026-12-14T17:35:36+00:00"
+      "scraped_at": "2026-12-14T17:51:56+00:00",
+      "channel_subscribers": 205000,
+      "outlier_score": 3.08,
+      "comments": 655,
+      "comment_ratio_pct": 0.104,
+      "views_per_day": 15029.4,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "M8d99GvJN08",
       "url": "https://www.youtube.com/watch?v=M8d99GvJN08",
       "title": "Sailor Moon - 1950s Super Panavision 70 AI trailer",
       "channel": "BUDICINE",
-      "channel_id": "UC9WFJBCcayc6UHf_5suCdqg",
+      "channel_id": "@BudiCine",
       "upload_date": "20240803",
       "duration_seconds": 214,
       "is_short": false,
@@ -2832,19 +2682,12 @@
         "themes": [
           "nostalgia"
         ],
-        "chapters": [
-          "The awakening of Sailor Moon",
-          "The Sailor Guardians assemble",
-          "Arrival of Sailor Chibi Moon",
-          "The forces of darkness",
-          "Queen Serenity's legacy",
-          "Hope in a world reborn"
-        ],
-        "pacing_format": "micro-short-film (1-4m)",
+        "chapters": [],
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
-          "description",
-          "chapters"
+          "description"
         ]
       },
       "earnings": {
@@ -2855,24 +2698,20 @@
         "estimated_low_usd": 1239.02,
         "estimated_mid_usd": 2406.22,
         "estimated_high_usd": 4471.25,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x retro-80s-vhs-synthwave niche factor); excludes sponsorships."
+        "usd_per_minute": 674.64,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.15x retro-80s-vhs-synthwave * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "1950sfilm",
-        "superpanavision70",
-        "snape",
-        "aifilm",
-        "aitrailer",
-        "trailer2024",
-        "sailormoon",
-        "sailormoonliveaction",
-        "sailormercury",
-        "sailorjupiter",
-        "sailormars"
-      ],
-      "description_snippet": "Hi! I'm Budi, welcome to my AI cinema trailer channel.  Sailor Moon - 1950s Super Panavision 70 AI style AI trailer made with #haiper  #midjourney  #perplexity   #vintage #1950s #50s #superpanavision #ai #sailormoon #aitrends #aifilm #aiart  .  Voiceover by  @kevininsan1856  BGM is Moonlight Densetsu https://www.youtube.com/watch?v=HLH1jkh9Pho  Get exclusive",
+      "tags": [],
+      "description_snippet": "Hi! I'm Budi, welcome to my AI cinema trailer channel.  Sailor Moon - 1950s Super Panavision 70 AI style AI trailer made with #haiper  #midjourney  #perplexity   #vintage #1950s #50s #superpanavision #ai #sailormoon #aitrends #aifilm #aiart  .  Voiceover by  ‪@kevininsan1856‬  BGM is Moonlight Densetsu    • Moonlight Densetsu DALI Full Instrumental ...    Ge",
       "discovery_query": "1950s Super Panavision 70 AI",
-      "scraped_at": "2026-12-14T17:35:04+00:00"
+      "scraped_at": "2026-12-14T17:51:57+00:00",
+      "channel_subscribers": 5990,
+      "outlier_score": 99.93,
+      "comments": 1100,
+      "comment_ratio_pct": 0.184,
+      "views_per_day": 693.6,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "Vi5hpMN6R24",
@@ -2907,6 +2746,7 @@
         ],
         "chapters": [],
         "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -2920,36 +2760,42 @@
         "estimated_low_usd": 1181.11,
         "estimated_mid_usd": 2296.61,
         "estimated_high_usd": 4265.13,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.10x 2d-illustrated-storybook niche factor); excludes sponsorships."
+        "usd_per_minute": null,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.10x 2d-illustrated-storybook * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
       "description_snippet": "This video includes a paid sponsorship with Zocdoc.  #sponsored Be kind to yourself this year. Using Zocdoc is FREE - visit https://www.Zocdoc.com/dorisxchi to find and instantly book an appointment with a top-rated, in-network doctor today.  ✨✨✨✨✨✨  I have a weak spot for these AI videos. They’re bad, they’re chaotic, and somehow I cannot look away. So obvi",
       "discovery_query": "Sora AI short film",
-      "scraped_at": "2026-12-14T17:35:38+00:00"
+      "scraped_at": "2026-12-14T17:51:57+00:00",
+      "channel_subscribers": 1180000,
+      "outlier_score": 0.51,
+      "comments": 2000,
+      "comment_ratio_pct": 0.335,
+      "views_per_day": 1652.4,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "0XyIGiUqhMs",
       "url": "https://www.youtube.com/watch?v=0XyIGiUqhMs",
       "title": "The Chronicles of Bone: The Last Assassin | Dark Fantasy Full AI Film",
       "channel": "When Crowns Bleed",
-      "channel_id": "UCtuyCI2Yp0OKjSeVD7qzHCg",
+      "channel_id": "@WhenCrownsBleed",
       "upload_date": "20261002",
       "duration_seconds": 1978,
       "is_short": false,
-      "views": 585075,
-      "likes": 3994,
+      "views": 585189,
+      "likes": 3995,
       "like_ratio_pct": 0.68,
       "art_style": "dark-fantasy-gothic",
       "art_style_label": "Dark Fantasy & Gothic Lore",
-      "art_style_confidence": 0.936,
+      "art_style_confidence": 0.979,
       "secondary_art_styles": [],
       "ai_confidence": 1.0,
       "ai_signals": [
         "desc:ai-generated",
         "desc:created with ai",
-        "tag:ai short film",
         "title:ai film",
-        "tag:ai movie",
         "desc:#aifilm",
         "desc:#aishortfilm"
       ],
@@ -2961,11 +2807,11 @@
         "themes": [
           "survival",
           "mystery-dread",
-          "epic-scale",
-          "history-culture"
+          "epic-scale"
         ],
         "chapters": [],
-        "pacing_format": "long-form-feature (10m+)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -2976,36 +2822,23 @@
         "rpm_low_usd": 2.57,
         "rpm_mid_usd": 5.01,
         "rpm_high_usd": 9.3,
-        "estimated_low_usd": 1503.64,
-        "estimated_mid_usd": 2931.23,
-        "estimated_high_usd": 5441.2,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.10x dark-fantasy-gothic niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
+        "estimated_low_usd": 1503.94,
+        "estimated_mid_usd": 2931.8,
+        "estimated_high_usd": 5442.26,
+        "usd_per_minute": 88.93,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.10x dark-fantasy-gothic * 1.30x mid-roll (8m+) * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "dark fantasy short film series",
-        "ai cinematic fantasy",
-        "dark fantasy web series",
-        "short film series",
-        "chronicles of bone",
-        "the chronicles of bone",
-        "the last assassin",
-        "dark fantasy",
-        "dark fantasy film",
-        "ai film",
-        "ai movie",
-        "ai short film",
-        "assassin film",
-        "dark fantasy movie",
-        "medieval fantasy",
-        "dark fantasy full movie",
-        "dark fantasy ai film",
-        "gothic fantasy",
-        "fantasy short film",
-        "when crowns bleed"
-      ],
+      "tags": [],
       "description_snippet": "They burned her quiet life to the ground. They took the only thing she had left. Now the most feared assassin the Elder Crown ever trained is back, and every blade in the world is coming for her.  The Chronicles of Bone: The Last Assassin is a dark fantasy AI film about Corvina Voss, a legendary assassin who walked away from a secret order of killers, until",
       "discovery_query": "1980s dark fantasy AI movie",
-      "scraped_at": "2026-12-14T17:35:18+00:00"
+      "scraped_at": "2026-12-14T17:51:57+00:00",
+      "channel_subscribers": 13100,
+      "outlier_score": 44.67,
+      "comments": 340,
+      "comment_ratio_pct": 0.058,
+      "views_per_day": 8016.3,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "f8FHas1dmt8",
@@ -3016,8 +2849,8 @@
       "upload_date": "20260914",
       "duration_seconds": 0,
       "is_short": false,
-      "views": 565096,
-      "likes": 8147,
+      "views": 565184,
+      "likes": 8148,
       "like_ratio_pct": 1.44,
       "art_style": "dark-fantasy-gothic",
       "art_style_label": "Dark Fantasy & Gothic Lore",
@@ -3046,6 +2879,7 @@
         ],
         "chapters": [],
         "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -3056,40 +2890,44 @@
         "rpm_low_usd": 1.98,
         "rpm_mid_usd": 3.85,
         "rpm_high_usd": 7.15,
-        "estimated_low_usd": 1118.89,
-        "estimated_mid_usd": 2175.62,
-        "estimated_high_usd": 4040.44,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.10x dark-fantasy-gothic niche factor); excludes sponsorships."
+        "estimated_low_usd": 1119.06,
+        "estimated_mid_usd": 2175.96,
+        "estimated_high_usd": 4041.07,
+        "usd_per_minute": null,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.10x dark-fantasy-gothic * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
       "description_snippet": "THE BRIDGE is a dark fantasy AI short film made with Seedance 2.5 and GPT Image 2, with a healthy assist from Astra (OpenAI GPT-6).  This is a complete remake of my 2025 short film, originally created with Veo 2. The new version was generated on Runway via their MCP tool,  cut in Adobe Premiere Pro and finished in DaVinci Resolve.  There were parts of it whe",
       "discovery_query": "AI short film cinematic",
-      "scraped_at": "2026-12-14T17:35:39+00:00"
+      "scraped_at": "2026-12-14T17:51:57+00:00",
+      "channel_subscribers": 205000,
+      "outlier_score": 2.76,
+      "comments": 763,
+      "comment_ratio_pct": 0.135,
+      "views_per_day": 6210.8,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "MFBdD2JkyDk",
       "url": "https://www.youtube.com/watch?v=MFBdD2JkyDk",
       "title": "SHADOWBORNE - Welcome to the Nightmare | Chapter Three | Epic Dark Fantasy Short Film 2026",
       "channel": "Aelyon",
-      "channel_id": "UCsWwpTVUk1Q8dzbw8IK1q9w",
+      "channel_id": "@aelyonstudio",
       "upload_date": "20261014",
       "duration_seconds": 979,
       "is_short": false,
-      "views": 561476,
+      "views": 561646,
       "likes": 6266,
       "like_ratio_pct": 1.12,
-      "art_style": "surreal-horror-liminal",
-      "art_style_label": "Surreal Horror & Liminal Spaces",
-      "art_style_confidence": 0.704,
+      "art_style": "dark-fantasy-gothic",
+      "art_style_label": "Dark Fantasy & Gothic Lore",
+      "art_style_confidence": 0.596,
       "secondary_art_styles": [
-        "dark-fantasy-gothic"
+        "surreal-horror-liminal"
       ],
-      "ai_confidence": 1.0,
+      "ai_confidence": 0.45,
       "ai_signals": [
-        "tag:ai generated",
-        "tag:ai short film",
-        "tag:ai film",
-        "tag:ai movie",
         "desc:#aifilm",
         "tool:Seedance"
       ],
@@ -3103,11 +2941,11 @@
         "themes": [
           "empathy-emotion",
           "mystery-dread",
-          "humor-satire",
-          "history-culture"
+          "humor-satire"
         ],
         "chapters": [],
-        "pacing_format": "long-form-feature (10m+)",
+        "pacing_format": "short-form-hook (<60s)",
+        "is_series": true,
         "evidence_sources": [
           "title",
           "description"
@@ -3115,39 +2953,26 @@
       },
       "earnings": {
         "format_type": "long_form",
-        "rpm_low_usd": 2.46,
-        "rpm_mid_usd": 4.78,
-        "rpm_high_usd": 8.87,
-        "estimated_low_usd": 1381.23,
-        "estimated_mid_usd": 2683.86,
-        "estimated_high_usd": 4980.29,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.05x surreal-horror-liminal niche factor * 1.30x mid-roll (8m+)); excludes sponsorships."
+        "rpm_low_usd": 2.57,
+        "rpm_mid_usd": 5.01,
+        "rpm_high_usd": 9.3,
+        "estimated_low_usd": 1443.43,
+        "estimated_mid_usd": 2813.85,
+        "estimated_high_usd": 5223.31,
+        "usd_per_minute": 172.45,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 1.10x dark-fantasy-gothic * 1.30x mid-roll (8m+) * 1.00x tier1_en); excludes sponsorships."
       },
-      "tags": [
-        "ai movie",
-        "ai short film",
-        "welcome to the nightmare",
-        "ai series",
-        "chapter three",
-        "dark fantasy",
-        "higgsfield",
-        "ai film",
-        "dark fantasy movie",
-        "shadowborne",
-        "best movies 2026",
-        "horror movie",
-        "fantasy movie",
-        "aelyon",
-        "original series",
-        "best fantasy series",
-        "ai cinema",
-        "vampire movie",
-        "ai generated film",
-        "short film"
-      ],
+      "tags": [],
       "description_snippet": "SHADOWBORNE - Welcome to the Nightmare. An original epic dark fantasy short film from a gothic horror series about a legendary monster hunter born to destroy the creatures of the night.  After the events of Chapter Two, Ethan sets sail for a cursed land and the dark halls of Castle Draymond. Now joined by Beatrice, a skilled huntress, the two must unravel th",
       "discovery_query": "AI dark fantasy video",
-      "scraped_at": "2026-12-14T17:35:24+00:00"
+      "scraped_at": "2026-12-14T17:51:58+00:00",
+      "channel_subscribers": 33500,
+      "outlier_score": 16.77,
+      "comments": 608,
+      "comment_ratio_pct": 0.108,
+      "views_per_day": 9207.3,
+      "language": "en",
+      "language_tier": "tier1_en"
     },
     {
       "video_id": "Gy93gzllD4I",
@@ -3158,7 +2983,7 @@
       "upload_date": "20260907",
       "duration_seconds": 0,
       "is_short": false,
-      "views": 509569,
+      "views": 509622,
       "likes": 3329,
       "like_ratio_pct": 0.65,
       "art_style": "anime-ghibli",
@@ -3179,6 +3004,7 @@
         ],
         "chapters": [],
         "pacing_format": "short-form-hook (<60s)",
+        "is_series": false,
         "evidence_sources": [
           "title",
           "description"
@@ -3189,15 +3015,23 @@
         "rpm_low_usd": 1.71,
         "rpm_mid_usd": 3.32,
         "rpm_high_usd": 6.17,
-        "estimated_low_usd": 871.36,
-        "estimated_mid_usd": 1691.77,
-        "estimated_high_usd": 3144.04,
-        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 0.95x anime-ghibli niche factor); excludes sponsorships."
+        "estimated_low_usd": 871.45,
+        "estimated_mid_usd": 1691.95,
+        "estimated_high_usd": 3144.37,
+        "usd_per_minute": null,
+        "methodology": "YouTube Long-form AdSense RPM model (base $1.80/$3.50/$6.50 * 0.95x anime-ghibli * 1.00x tier1_en); excludes sponsorships."
       },
       "tags": [],
       "description_snippet": "For a farmer who has spent his entire life relying only on himself, asking for help means admitting that one day he may no longer be needed. When he finally turns to his daughter, an agricultural engineer, she does not try to replace him. Instead, she finds a way to preserve the knowledge he has accumulated over a lifetime — the routes, decisions and instinc",
       "discovery_query": "AI anime short film",
-      "scraped_at": "2026-12-14T17:35:32+00:00"
+      "scraped_at": "2026-12-14T17:51:57+00:00",
+      "channel_subscribers": 7070,
+      "outlier_score": 72.08,
+      "comments": 95,
+      "comment_ratio_pct": 0.019,
+      "views_per_day": 5200.2,
+      "language": "en",
+      "language_tier": "tier1_en"
     }
   ]
 }

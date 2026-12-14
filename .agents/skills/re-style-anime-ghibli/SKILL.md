@@ -90,5 +90,6 @@ Audit both the reference video (for model fingerprinting) and your reconstructed
 | Evidence ID | Title | Views | Likes | Est. Earnings (Mid) | Storyline Archetype | Detected Tools |
 | --- | --- | ---: | ---: | ---: | --- | --- |
 | `EV-REF-01` | [DEADLINK \| AI Anime Trailer](https://www.youtube.com/watch?v=4udj0bH9Ouo) | 1.23M | 5.1K | $4,075 | Concept Trailer / Reimagining | Wan / Vidu |
-| `EV-REF-02` | [Create This New Ai Niche & Go Viral In 48hrs \| 100% FREE Tools](https://www.youtube.com/watch?v=9Ln-WuSBluw) | 877.0K | 21.4K | $2,912 | Visual Showcase / Short Film | Inferred |
-| `EV-REF-03` | [The Next Shift \| AI Short Film \| #SpecialForAAIFF](https://www.youtube.com/watch?v=Gy93gzllD4I) | 509.6K | 3.3K | $1,692 | Visual Showcase / Short Film | Inferred |
+| `EV-REF-02` | [THE SIGNAL \| Sci-Fi Anime Short Film](https://www.youtube.com/watch?v=H-1x66MkQuU) | 954.9K | 10.3K | $3,170 | Sci-Fi / Dystopian World-Building | Inferred |
+| `EV-REF-03` | [Create This New Ai Niche & Go Viral In 48hrs \| 100% FREE Tools](https://www.youtube.com/watch?v=9Ln-WuSBluw) | 877.2K | 21.4K | $2,912 | Visual Showcase / Short Film | Inferred |
+| `EV-REF-04` | [The Next Shift \| AI Short Film \| #SpecialForAAIFF](https://www.youtube.com/watch?v=Gy93gzllD4I) | 509.6K | 3.3K | $1,692 | Visual Showcase / Short Film | Inferred |

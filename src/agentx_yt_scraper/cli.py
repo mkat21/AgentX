@@ -10,6 +10,7 @@ from pathlib import Path
 from rich.console import Console
 from rich.table import Table
 
+from .dashboard import export_dashboard_html
 from .exporters import export_csv, export_json, export_markdown_report
 from .models import EarningsEstimate, StorylineAnalysis, VideoRecord
 from .scraper import ScrapeConfig, YouTubeAIVideoScraper
@@ -52,6 +53,13 @@ def _load_records_from_json(path: Path) -> list[VideoRecord]:
                 description_snippet=item.get("description_snippet", ""),
                 discovery_query=item.get("discovery_query", ""),
                 scraped_at=item.get("scraped_at", ""),
+                channel_subscribers=item.get("channel_subscribers"),
+                outlier_score=item.get("outlier_score"),
+                comments=item.get("comments"),
+                comment_ratio_pct=item.get("comment_ratio_pct"),
+                views_per_day=item.get("views_per_day"),
+                language=item.get("language", "en"),
+                language_tier=item.get("language_tier", "tier1_en"),
             )
         )
     return records
@@ -93,29 +101,24 @@ def _cmd_scrape(args: argparse.Namespace) -> int:
     json_path = export_json(records, out_dir / "videos.json")
     csv_path = export_csv(records, out_dir / "videos.csv")
     md_path = export_markdown_report(records, out_dir / "report.md")
+    dash_path = export_dashboard_html(records, out_dir / "dashboard.html")
 
     table = Table(title=f"Scraped {len(records)} Qualifying AI Videos (>= {config.min_views:,} views)")
     table.add_column("Style", style="cyan")
-    table.add_column("Title", max_width=46)
+    table.add_column("Title", max_width=40)
     table.add_column("Views", justify="right", style="green")
-    table.add_column("Likes", justify="right")
+    table.add_column("Outlier", justify="right")
     table.add_column("Est. Mid USD", justify="right", style="yellow")
-    table.add_column("Archetype", max_width=28)
+    table.add_column("$/Min", justify="right")
 
     for r in records[:25]:
         mid = f"${r.earnings.estimated_mid_usd:,.0f}" if r.earnings else "N/A"
-        arch = r.storyline.narrative_archetype if r.storyline else ""
-        table.add_row(
-            r.art_style,
-            r.title[:45],
-            f"{r.views:,}",
-            f"{r.likes:,}" if r.likes is not None else "N/A",
-            mid,
-            arch[:28],
-        )
+        roi = f"${r.earnings.usd_per_minute:,.0f}" if (r.earnings and r.earnings.usd_per_minute is not None) else "—"
+        out = f"{r.outlier_score:.1f}x" if r.outlier_score is not None else "—"
+        table.add_row(r.art_style, r.title[:39], f"{r.views:,}", out, mid, roi)
 
     console.print(table)
-    console.print(f"[green]Saved:[/green] {json_path}, {csv_path}, {md_path}")
+    console.print(f"[green]Saved:[/green] {json_path}, {csv_path}, {md_path}, {dash_path}")
 
     if args.update_skills:
         skills_dir = Path(args.skills_dir)

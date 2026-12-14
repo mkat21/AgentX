@@ -90,11 +90,11 @@ Audit both the reference video (for model fingerprinting) and your reconstructed
 
 | Evidence ID | Title | Views | Likes | Est. Earnings (Mid) | Storyline Archetype | Detected Tools |
 | --- | --- | ---: | ---: | ---: | --- | --- |
-| `EV-REF-01` | [CRAFT (1979): The First Night \| Episode 1](https://www.youtube.com/watch?v=zX-e9LRR_ko) | 2.67M | 214.6K | $10,752 | Dark Fantasy / Lore Compendium | Runway Gen-3/4 |
-| `EV-REF-02` | [Betrayed, left with nothing. 5 years later — queen with 5 kids. Ex-husband and others kneel.#yw #ai](https://www.youtube.com/watch?v=QJIh2sYYaLA) | 1.41M | 11.5K | $7,369 | Visual Showcase / Short Film | Inferred |
-| `EV-REF-03` | [Burger Blast Ad 1995 - AI Generated Commercial](https://www.youtube.com/watch?v=0bJ_kO12f-I) | 1.35M | 26.3K | $5,418 | Visual Showcase / Short Film | Runway Gen-3/4, Midjourney |
-| `EV-REF-04` | [The Herculoids as a 1980s Dark Fantasy - Super Panavision 70](https://www.youtube.com/watch?v=nPvf6coSKLo) | 984.8K | 20.4K | $3,959 | Concept Trailer / Reimagining | Runway Gen-3/4, Midjourney |
-| `EV-REF-05` | [SAILOR MOON Trailer \| Retro 1950's Super Panavision 70 AI Concept](https://www.youtube.com/watch?v=5Lt4Wkzn5Tc) | 815.5K | 26.4K | $3,278 | Concept Trailer / Reimagining | Midjourney, ElevenLabs, Suno / Udio |
-| `EV-REF-06` | [Star Wars A New Hope - 1950's Super Panavision 70 Movie Trailer](https://www.youtube.com/watch?v=ldbz5eZr5RY) | 736.2K | 10.0K | $2,960 | Concept Trailer / Reimagining | Inferred |
-| `EV-REF-07` | [Reimagining Sholay as an 80s Sitcom Show \| AI Parody](https://www.youtube.com/watch?v=QnP4IKSgecA) | 693.2K | 1.4K | $64 | Concept Trailer / Reimagining | Inferred |
-| `EV-REF-08` | [Friends - 1950's Super Panavision 70](https://www.youtube.com/watch?v=NCAW7WGmV3E) | 684.2K | 9.5K | $2,751 | Concept Trailer / Reimagining | OpenAI Sora, Midjourney, ElevenLabs |
+| `EV-REF-01` | [Betrayed, left with nothing. 5 years later — queen with 5 kids. Ex-husband and others kneel.#yw #ai](https://www.youtube.com/watch?v=QJIh2sYYaLA) | 1.41M | 11.5K | $7,370 | Visual Showcase / Short Film | Inferred |
+| `EV-REF-02` | [Burger Blast Ad 1995 - AI Generated Commercial](https://www.youtube.com/watch?v=0bJ_kO12f-I) | 1.35M | 26.3K | $5,418 | Visual Showcase / Short Film | Runway Gen-3/4, Midjourney |
+| `EV-REF-03` | [The Herculoids as a 1980s Dark Fantasy - Super Panavision 70](https://www.youtube.com/watch?v=nPvf6coSKLo) | 984.8K | 20.4K | $3,959 | Concept Trailer / Reimagining | Runway Gen-3/4, Midjourney |
+| `EV-REF-04` | [SAILOR MOON Trailer \| Retro 1950's Super Panavision 70 AI Concept](https://www.youtube.com/watch?v=5Lt4Wkzn5Tc) | 815.5K | 26.4K | $3,278 | Concept Trailer / Reimagining | Midjourney, ElevenLabs, Suno / Udio |
+| `EV-REF-05` | [Star Wars A New Hope - 1950's Super Panavision 70 Movie Trailer](https://www.youtube.com/watch?v=ldbz5eZr5RY) | 736.2K | 10.0K | $2,960 | Concept Trailer / Reimagining | Inferred |
+| `EV-REF-06` | [Reimagining Sholay as an 80s Sitcom Show \| AI Parody](https://www.youtube.com/watch?v=QnP4IKSgecA) | 693.2K | 1.4K | $64 | Concept Trailer / Reimagining | Inferred |
+| `EV-REF-07` | [Friends - 1950's Super Panavision 70](https://www.youtube.com/watch?v=NCAW7WGmV3E) | 684.2K | 9.5K | $2,751 | Concept Trailer / Reimagining | Inferred |
+| `EV-REF-08` | [Sailor Moon - 1950s Super Panavision 70 AI trailer](https://www.youtube.com/watch?v=M8d99GvJN08) | 598.6K | 17.8K | $2,406 | Concept Trailer / Reimagining | Midjourney |
