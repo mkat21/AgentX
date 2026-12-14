@@ -89,4 +89,4 @@ Audit both the reference video (for model fingerprinting) and your reconstructed
 
 | Evidence ID | Title | Views | Likes | Est. Earnings (Mid) | Storyline Archetype | Detected Tools |
 | --- | --- | ---: | ---: | ---: | --- | --- |
-| `EV-REF-01` | [Sora AI is getting out of hand bro..](https://www.youtube.com/watch?v=Vi5hpMN6R24) | 596.5K | 29.5K | $52 | Visual Showcase / Short Film | OpenAI Sora |
+| `EV-REF-01` | [Sora AI is getting out of hand bro..](https://www.youtube.com/watch?v=Vi5hpMN6R24) | 596.5K | 29.5K | $2,297 | Visual Showcase / Short Film | OpenAI Sora |

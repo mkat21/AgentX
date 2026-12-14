@@ -95,6 +95,6 @@ Audit both the reference video (for model fingerprinting) and your reconstructed
 | `EV-REF-03` | [You’re in an AI video](https://www.youtube.com/watch?v=rHDf2DCnBKw) | 4.01M | 95.8K | $337 | Visual Showcase / Short Film | Inferred |
 | `EV-REF-04` | [Pizza Nuggets Ad 1993 (Found Footage) - AI Made](https://www.youtube.com/watch?v=Zrg4t3_PdLM) | 1.50M | 33.7K | $5,517 | Horror / Found Footage / Phobia | Runway Gen-3/4, Midjourney |
 | `EV-REF-05` | [Surreal AI Film • The Quiet People By The Sea (4K)](https://www.youtube.com/watch?v=zOS0oOeTO64) | 1.47M | 31.4K | $5,421 | Visual Showcase / Short Film | Google Veo, Midjourney, Suno / Udio |
-| `EV-REF-06` | [Why Old AI Generated Videos Are So Terrifying](https://www.youtube.com/watch?v=nVQSbNJI0Gg) | 1.06M | 36.1K | $89 | Horror / Found Footage / Phobia | Inferred |
-| `EV-REF-07` | [MARCO POLO \| Short AI movie\| Higgsfield Film Festival](https://www.youtube.com/watch?v=odUiyPKVOOQ) | 749.7K | 11.6K | $63 | Horror / Found Footage / Phobia | Inferred |
+| `EV-REF-06` | [Why Old AI Generated Videos Are So Terrifying](https://www.youtube.com/watch?v=nVQSbNJI0Gg) | 1.06M | 36.1K | $3,896 | Horror / Found Footage / Phobia | Inferred |
+| `EV-REF-07` | [MARCO POLO \| Short AI movie\| Higgsfield Film Festival](https://www.youtube.com/watch?v=odUiyPKVOOQ) | 749.7K | 11.6K | $2,759 | Horror / Found Footage / Phobia | Inferred |
 | `EV-REF-08` | [SHADOWBORNE - Welcome to the Nightmare \| Chapter Three \| Epic Dark Fantasy Short Film 2026](https://www.youtube.com/watch?v=MFBdD2JkyDk) | 561.5K | 6.3K | $2,684 | Horror / Found Footage / Phobia | Seedance |

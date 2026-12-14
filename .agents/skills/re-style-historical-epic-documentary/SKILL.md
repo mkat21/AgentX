@@ -92,4 +92,4 @@ Audit both the reference video (for model fingerprinting) and your reconstructed
 | --- | --- | ---: | ---: | ---: | --- | --- |
 | `EV-REF-01` | [Ancient History One Shot Marathon Through Ai ! पुरा प्राचीन भारत का इतिहास एक ही बार में #aihistory](https://www.youtube.com/watch?v=IXWGmb5E9Js) | 2.11M | 48.5K | $12,972 | Historical / Mythological Epic | Inferred |
 | `EV-REF-02` | [[ AI MOVIE ] The Alpha King Rejected the Wrong Bride… Now He Can't Let Her Go [PART 1]](https://www.youtube.com/watch?v=ffiUowqCdkg) | 1.35M | 5.6K | $8,314 | Visual Showcase / Short Film | ElevenLabs |
-| `EV-REF-03` | [The Golden Pharaoh \| A Majestic Journey Through Ancient Egypt Reimagined](https://www.youtube.com/watch?v=XQQs3WnqxUY) | 1.33M | 9.3K | $144 | Historical / Mythological Epic | Inferred |
+| `EV-REF-03` | [The Golden Pharaoh \| A Majestic Journey Through Ancient Egypt Reimagined](https://www.youtube.com/watch?v=XQQs3WnqxUY) | 1.33M | 9.3K | $6,292 | Historical / Mythological Epic | Inferred |

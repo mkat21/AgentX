@@ -2,7 +2,7 @@
 
 - **Total Qualifying Videos:** 47
 - **Combined Views:** 88.13M
-- **Combined Mid-Point Est. AdSense Earnings:** $358,882
+- **Combined Mid-Point Est. AdSense Earnings:** $393,366
 - **Art Styles Covered:** 10 / 10
 
 ## Summary by Art Style
@@ -11,14 +11,14 @@
 | --- | ---: | ---: | ---: | ---: | --- |
 | **Cinematic Photorealism** (`cinematic-photorealism`) | 4 | 7.42M | 14.1K | $36,907 | `.agents/skills/re-style-cinematic-photorealism/SKILL.md` |
 | **3D Pixar / Disney Animation** (`3d-pixar-disney`) | 2 | 2.24M | 1.9K | $8,650 | `.agents/skills/re-style-3d-pixar-disney/SKILL.md` |
-| **Anime & Studio Ghibli** (`anime-ghibli`) | 3 | 2.61M | 10.0K | $4,180 | `.agents/skills/re-style-anime-ghibli/SKILL.md` |
-| **Dark Fantasy & Gothic Lore** (`dark-fantasy-gothic`) | 4 | 18.68M | 32.2K | $90,823 | `.agents/skills/re-style-dark-fantasy-gothic/SKILL.md` |
+| **Anime & Studio Ghibli** (`anime-ghibli`) | 3 | 2.61M | 10.0K | $8,678 | `.agents/skills/re-style-anime-ghibli/SKILL.md` |
+| **Dark Fantasy & Gothic Lore** (`dark-fantasy-gothic`) | 4 | 18.68M | 32.2K | $92,948 | `.agents/skills/re-style-dark-fantasy-gothic/SKILL.md` |
 | **Retro 80s / VHS / Synthwave** (`retro-80s-vhs-synthwave`) | 9 | 9.94M | 37.5K | $38,956 | `.agents/skills/re-style-retro-80s-vhs-synthwave/SKILL.md` |
 | **Claymation & Stop-Motion** (`claymation-stop-motion`) | 1 | 1.91M | 46.9K | $6,689 | `.agents/skills/re-style-claymation-stop-motion/SKILL.md` |
-| **Cyberpunk & Sci-Fi Futurism** (`cyberpunk-sci-fi`) | 12 | 20.25M | 14.8K | $92,202 | `.agents/skills/re-style-cyberpunk-sci-fi/SKILL.md` |
-| **Surreal Horror & Liminal Spaces** (`surreal-horror-liminal`) | 8 | 19.68M | 40.0K | $58,993 | `.agents/skills/re-style-surreal-horror-liminal/SKILL.md` |
-| **Historical Epic & Documentary POV** (`historical-epic-documentary`) | 3 | 4.80M | 21.1K | $21,429 | `.agents/skills/re-style-historical-epic-documentary/SKILL.md` |
-| **2D Illustrated & Storybook Motion** (`2d-illustrated-storybook`) | 1 | 596.5K | 29.5K | $52 | `.agents/skills/re-style-2d-illustrated-storybook/SKILL.md` |
+| **Cyberpunk & Sci-Fi Futurism** (`cyberpunk-sci-fi`) | 12 | 20.25M | 14.8K | $105,167 | `.agents/skills/re-style-cyberpunk-sci-fi/SKILL.md` |
+| **Surreal Horror & Liminal Spaces** (`surreal-horror-liminal`) | 8 | 19.68M | 40.0K | $65,496 | `.agents/skills/re-style-surreal-horror-liminal/SKILL.md` |
+| **Historical Epic & Documentary POV** (`historical-epic-documentary`) | 3 | 4.80M | 21.1K | $27,577 | `.agents/skills/re-style-historical-epic-documentary/SKILL.md` |
+| **2D Illustrated & Storybook Motion** (`2d-illustrated-storybook`) | 1 | 596.5K | 29.5K | $2,297 | `.agents/skills/re-style-2d-illustrated-storybook/SKILL.md` |
 
 ## Cinematic Photorealism (`cinematic-photorealism`)
 
@@ -77,8 +77,8 @@
 | Title | Channel | Format | Views | Likes | Est. Earnings (Low–High) | Storyline Archetype |
 | --- | --- | --- | ---: | ---: | ---: | --- |
 | [DEADLINK \| AI Anime Trailer](https://www.youtube.com/watch?v=4udj0bH9Ouo) | FILM CRUX | Long (1m12s) | 1.23M | 5.1K | $2,099–$7,572 | Concept Trailer / Reimagining |
-| [Create This New Ai Niche & Go Viral In 48hrs \| 100% FREE Tools](https://www.youtube.com/watch?v=9Ln-WuSBluw) | Mark Ai Guy | Long (0m00s) | 877.0K | 21.4K | $33–$125 | Visual Showcase / Short Film |
-| [The Next Shift \| AI Short Film \| #SpecialForAAIFF](https://www.youtube.com/watch?v=Gy93gzllD4I) | ИИчница \| Нейросети и ИИ | Long (0m00s) | 509.6K | 3.3K | $19–$72 | Visual Showcase / Short Film |
+| [Create This New Ai Niche & Go Viral In 48hrs \| 100% FREE Tools](https://www.youtube.com/watch?v=9Ln-WuSBluw) | Mark Ai Guy | Long (0m00s) | 877.0K | 21.4K | $1,500–$5,411 | Visual Showcase / Short Film |
+| [The Next Shift \| AI Short Film \| #SpecialForAAIFF](https://www.youtube.com/watch?v=Gy93gzllD4I) | ИИчница \| Нейросети и ИИ | Long (0m00s) | 509.6K | 3.3K | $871–$3,144 | Visual Showcase / Short Film |
 
 ### Top Storyline Breakdowns
 
@@ -104,7 +104,7 @@
 | [THE LOST KIND \| FULL MOVIE \| 4K Epic Dark Fantasy Film (Complete Story)](https://www.youtube.com/watch?v=6pbhGtHRTwA) | VeylornStudios | Long (108m03s) | 15.01M | 99.2K | $38,582–$139,614 | Dark Fantasy / Lore Compendium |
 | [The Hunt - Full Movie \| The Hunter Becomes the Hunted \| Dark Fantasy AI Film](https://www.youtube.com/watch?v=elxkk5_8nbI) | Vincent Perez  Films | Long (40m40s) | 2.52M | 17.5K | $6,479–$23,445 | Dark Fantasy / Lore Compendium |
 | [The Chronicles of Bone: The Last Assassin \| Dark Fantasy Full AI Film](https://www.youtube.com/watch?v=0XyIGiUqhMs) | When Crowns Bleed | Long (32m58s) | 585.1K | 4.0K | $1,504–$5,441 | Dark Fantasy / Lore Compendium |
-| [The Most Epic AI Short Film You'll See Today (Seedance 2.5 & Astra)](https://www.youtube.com/watch?v=f8FHas1dmt8) | Theoretically Media | Long (0m00s) | 565.1K | 8.1K | $25–$93 | Dark Fantasy / Lore Compendium |
+| [The Most Epic AI Short Film You'll See Today (Seedance 2.5 & Astra)](https://www.youtube.com/watch?v=f8FHas1dmt8) | Theoretically Media | Long (0m00s) | 565.1K | 8.1K | $1,119–$4,040 | Dark Fantasy / Lore Compendium |
 
 ### Top Storyline Breakdowns
 
@@ -192,11 +192,11 @@
 | [Zombie Robots \| Sands of Steel (2026) \| AI Short Film by Unbox14 Group](https://www.youtube.com/watch?v=-1iJob_X-Rk) | Unbox14 \| Creative AI FilmMaking Studio | Long (9m27s) | 1.67M | 11.3K | $4,900–$17,661 | Sci-Fi / Dystopian World-Building |
 | [It Woke Up After 1,000 Years \| Dystopian Sci-Fi Short Film](https://www.youtube.com/watch?v=1Pyp9dXleUE) | ByMosX | Long (6m10s) | 1.04M | 6.4K | $2,344–$8,458 | Sci-Fi / Dystopian World-Building |
 | [JACKPOT (2026) \| Sci-Fi Comedy AI Short Film](https://www.youtube.com/watch?v=q98WM0Gta0A) | Dair | Long (12m56s) | 1.02M | 24.2K | $2,983–$10,749 | Sci-Fi / Dystopian World-Building |
-| [Future City 2125: 100 Years From Now \| Sci-fi AI Short Film (4K)](https://www.youtube.com/watch?v=V328AMkg5XQ) | Modern Life Studio | Long (0m00s) | 956.5K | 12.0K | $48–$180 | Sci-Fi / Dystopian World-Building |
+| [Future City 2125: 100 Years From Now \| Sci-fi AI Short Film (4K)](https://www.youtube.com/watch?v=V328AMkg5XQ) | Modern Life Studio | Long (0m00s) | 956.5K | 12.0K | $2,152–$7,767 | Sci-Fi / Dystopian World-Building |
 | [THE SIGNAL \| Sci-Fi Anime Short Film](https://www.youtube.com/watch?v=H-1x66MkQuU) | Sword Speed | Long (3m51s) | 954.8K | 10.3K | $2,148–$7,753 | Sci-Fi / Dystopian World-Building |
-| [OTTO \|  Higgsfield Global Film Festival \| AI Short Film](https://www.youtube.com/watch?v=KQ9BvfMwXYQ) | Hasbroki | Long (0m00s) | 733.5K | 8.3K | $37–$138 | Sci-Fi / Dystopian World-Building |
-| [2500 Years Back in Time! A Man Accidentally Lands His Jet in 500 BC \| AI Time Travel Short Film](https://www.youtube.com/watch?v=EI3vjvR6cu4) | Nebula Nexus Global Entertainment | Long (0m00s) | 708.3K | 3.1K | $35–$133 | Sci-Fi / Dystopian World-Building |
-| [The Most Insane AI Film You'll See Today (Seedance 2.5)](https://www.youtube.com/watch?v=1yLAbK5F3E8) | Theoretically Media | Long (0m00s) | 631.1K | 5.8K | $32–$119 | Sci-Fi / Dystopian World-Building |
+| [OTTO \|  Higgsfield Global Film Festival \| AI Short Film](https://www.youtube.com/watch?v=KQ9BvfMwXYQ) | Hasbroki | Long (0m00s) | 733.5K | 8.3K | $1,650–$5,956 | Sci-Fi / Dystopian World-Building |
+| [2500 Years Back in Time! A Man Accidentally Lands His Jet in 500 BC \| AI Time Travel Short Film](https://www.youtube.com/watch?v=EI3vjvR6cu4) | Nebula Nexus Global Entertainment | Long (0m00s) | 708.3K | 3.1K | $1,594–$5,751 | Sci-Fi / Dystopian World-Building |
+| [The Most Insane AI Film You'll See Today (Seedance 2.5)](https://www.youtube.com/watch?v=1yLAbK5F3E8) | Theoretically Media | Long (0m00s) | 631.1K | 5.8K | $1,420–$5,125 | Sci-Fi / Dystopian World-Building |
 
 ### Top Storyline Breakdowns
 
@@ -232,8 +232,8 @@
 | [You’re in an AI video](https://www.youtube.com/watch?v=rHDf2DCnBKw) | Jaydaddy | Short | 4.01M | 95.8K | $168–$633 | Visual Showcase / Short Film |
 | [Pizza Nuggets Ad 1993 (Found Footage) - AI Made](https://www.youtube.com/watch?v=Zrg4t3_PdLM) | AI Lost Media | Long (1m54s) | 1.50M | 33.7K | $2,833–$10,239 | Horror / Found Footage / Phobia |
 | [Surreal AI Film • The Quiet People By The Sea (4K)](https://www.youtube.com/watch?v=zOS0oOeTO64) | Walter’s Puppet Box | Long (7m43s) | 1.47M | 31.4K | $2,784–$10,061 | Visual Showcase / Short Film |
-| [Why Old AI Generated Videos Are So Terrifying](https://www.youtube.com/watch?v=nVQSbNJI0Gg) | Farrell McGuire | Long (0m00s) | 1.06M | 36.1K | $44–$167 | Horror / Found Footage / Phobia |
-| [MARCO POLO \| Short AI movie\| Higgsfield Film Festival](https://www.youtube.com/watch?v=odUiyPKVOOQ) | Andrew Permikin | Long (0m00s) | 749.7K | 11.6K | $31–$118 | Horror / Found Footage / Phobia |
+| [Why Old AI Generated Videos Are So Terrifying](https://www.youtube.com/watch?v=nVQSbNJI0Gg) | Farrell McGuire | Long (0m00s) | 1.06M | 36.1K | $2,001–$7,231 | Horror / Found Footage / Phobia |
+| [MARCO POLO \| Short AI movie\| Higgsfield Film Festival](https://www.youtube.com/watch?v=odUiyPKVOOQ) | Andrew Permikin | Long (0m00s) | 749.7K | 11.6K | $1,417–$5,121 | Horror / Found Footage / Phobia |
 | [SHADOWBORNE - Welcome to the Nightmare \| Chapter Three \| Epic Dark Fantasy Short Film 2026](https://www.youtube.com/watch?v=MFBdD2JkyDk) | Aelyon | Long (16m19s) | 561.5K | 6.3K | $1,381–$4,980 | Horror / Found Footage / Phobia |
 
 ### Top Storyline Breakdowns
@@ -267,7 +267,7 @@
 | --- | --- | --- | ---: | ---: | ---: | --- |
 | [Ancient History One Shot Marathon Through Ai ! पुरा प्राचीन भारत का इतिहास एक ही बार में #aihistory](https://www.youtube.com/watch?v=IXWGmb5E9Js) | BrainBot | Long (153m44s) | 2.11M | 48.5K | $6,676–$24,106 | Historical / Mythological Epic |
 | [[ AI MOVIE ] The Alpha King Rejected the Wrong Bride… Now He Can't Let Her Go [PART 1]](https://www.youtube.com/watch?v=ffiUowqCdkg) | Ann's Romance Stories | Long (23m37s) | 1.35M | 5.6K | $4,279–$15,449 | Visual Showcase / Short Film |
-| [The Golden Pharaoh \| A Majestic Journey Through Ancient Egypt Reimagined](https://www.youtube.com/watch?v=XQQs3WnqxUY) | Fantasy Universe | Long (0m00s) | 1.33M | 9.3K | $72–$270 | Historical / Mythological Epic |
+| [The Golden Pharaoh \| A Majestic Journey Through Ancient Egypt Reimagined](https://www.youtube.com/watch?v=XQQs3WnqxUY) | Fantasy Universe | Long (0m00s) | 1.33M | 9.3K | $3,232–$11,679 | Historical / Mythological Epic |
 
 ### Top Storyline Breakdowns
 
@@ -290,7 +290,7 @@
 
 | Title | Channel | Format | Views | Likes | Est. Earnings (Low–High) | Storyline Archetype |
 | --- | --- | --- | ---: | ---: | ---: | --- |
-| [Sora AI is getting out of hand bro..](https://www.youtube.com/watch?v=Vi5hpMN6R24) | dorisxchi | Long (0m00s) | 596.5K | 29.5K | $26–$98 | Visual Showcase / Short Film |
+| [Sora AI is getting out of hand bro..](https://www.youtube.com/watch?v=Vi5hpMN6R24) | dorisxchi | Long (0m00s) | 596.5K | 29.5K | $1,181–$4,265 | Visual Showcase / Short Film |
 
 ### Top Storyline Breakdowns
 

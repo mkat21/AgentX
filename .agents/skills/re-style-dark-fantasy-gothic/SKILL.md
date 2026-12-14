@@ -93,4 +93,4 @@ Audit both the reference video (for model fingerprinting) and your reconstructed
 | `EV-REF-01` | [THE LOST KIND \| FULL MOVIE \| 4K Epic Dark Fantasy Film (Complete Story)](https://www.youtube.com/watch?v=6pbhGtHRTwA) | 15.01M | 99.2K | $75,212 | Dark Fantasy / Lore Compendium | Inferred |
 | `EV-REF-02` | [The Hunt - Full Movie \| The Hunter Becomes the Hunted \| Dark Fantasy AI Film](https://www.youtube.com/watch?v=elxkk5_8nbI) | 2.52M | 17.5K | $12,630 | Dark Fantasy / Lore Compendium | Inferred |
 | `EV-REF-03` | [The Chronicles of Bone: The Last Assassin \| Dark Fantasy Full AI Film](https://www.youtube.com/watch?v=0XyIGiUqhMs) | 585.1K | 4.0K | $2,931 | Dark Fantasy / Lore Compendium | Inferred |
-| `EV-REF-04` | [The Most Epic AI Short Film You'll See Today (Seedance 2.5 & Astra)](https://www.youtube.com/watch?v=f8FHas1dmt8) | 565.1K | 8.1K | $50 | Dark Fantasy / Lore Compendium | Google Veo, Runway Gen-3/4, Seedance |
+| `EV-REF-04` | [The Most Epic AI Short Film You'll See Today (Seedance 2.5 & Astra)](https://www.youtube.com/watch?v=f8FHas1dmt8) | 565.1K | 8.1K | $2,176 | Dark Fantasy / Lore Compendium | Google Veo, Runway Gen-3/4, Seedance |

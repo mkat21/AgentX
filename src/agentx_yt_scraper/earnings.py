@@ -32,7 +32,7 @@ def estimate_earnings(
     style_spec = ART_STYLES.get(art_style)
     niche_mult = style_spec.rpm_multiplier if style_spec else 1.0
 
-    if is_short or duration_seconds <= 60:
+    if is_short or (0 < duration_seconds <= 60):
         format_type = "short"
         rpm_low = round(SHORTS_RPM_LOW * niche_mult, 3)
         rpm_mid = round(SHORTS_RPM_MID * niche_mult, 3)

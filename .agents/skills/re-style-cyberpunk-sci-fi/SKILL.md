@@ -97,4 +97,4 @@ Audit both the reference video (for model fingerprinting) and your reconstructed
 | `EV-REF-05` | [Zombie Robots \| Sands of Steel (2026) \| AI Short Film by Unbox14 Group](https://www.youtube.com/watch?v=-1iJob_X-Rk) | 1.67M | 11.3K | $9,516 | Sci-Fi / Dystopian World-Building | Inferred |
 | `EV-REF-06` | [It Woke Up After 1,000 Years \| Dystopian Sci-Fi Short Film](https://www.youtube.com/watch?v=1Pyp9dXleUE) | 1.04M | 6.4K | $4,562 | Sci-Fi / Dystopian World-Building | Seedance |
 | `EV-REF-07` | [JACKPOT (2026) \| Sci-Fi Comedy AI Short Film](https://www.youtube.com/watch?v=q98WM0Gta0A) | 1.02M | 24.2K | $5,792 | Sci-Fi / Dystopian World-Building | Seedance |
-| `EV-REF-08` | [Future City 2125: 100 Years From Now \| Sci-fi AI Short Film (4K)](https://www.youtube.com/watch?v=V328AMkg5XQ) | 956.5K | 12.0K | $96 | Sci-Fi / Dystopian World-Building | Google Veo, Runway Gen-3/4, Midjourney |
+| `EV-REF-08` | [Future City 2125: 100 Years From Now \| Sci-fi AI Short Film (4K)](https://www.youtube.com/watch?v=V328AMkg5XQ) | 956.5K | 12.0K | $4,189 | Sci-Fi / Dystopian World-Building | Google Veo, Runway Gen-3/4, Midjourney |
